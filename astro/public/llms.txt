@@ -1,11 +1,22 @@
 # WebCanvas
 
-> WebCanvas to agencja tworzenia stron internetowych działająca zdalnie, obsługująca firmy z całej Polski ze szczególnym naciskiem na lokalny rynek Wielkopolski (Konin, Turek, Koło, Słupca, Poznań). Specjalizuje się w projektowaniu i wdrażaniu stron www, sklepów e-commerce, pozycjonowaniu lokalnym (SEO) oraz kampaniach Google Ads i Meta Ads. Każdy projekt realizowany jest z myślą o szybkim ładowaniu, SEO od pierwszego dnia i długoterminowym wsparciu po starcie.
+> WebCanvas (web-canvas.pl) to jednoosobowa działalność Adama Kubiaka: projektowanie i tworzenie stron internetowych, sklepów internetowych (WooCommerce), pozycjonowanie lokalne (SEO) oraz kampanie Google Ads i Meta Ads dla małych i średnich firm. Siedziba w gminie Sompolno (Wielkopolska). Klienci głównie z Konina, Turku, Koła, Słupcy, Ślesina, Sompolna i Poznania, a zdalnie z całej Polski.
 
-Właściciel: Adam
-Kontakt: kontakt@web-canvas.pl
-Telefon: +48 739 043 596
-Adres: Biele 126, 62-610 Sompolno
+Ostatnia aktualizacja: 2026-11-28
+
+## Fakty o firmie
+
+- Nazwa: WebCanvas (domena web-canvas.pl; webcanvas.pl to inna, niepowiązana domena)
+- Kto wykonuje projekty: Adam Kubiak, osobiście od wyceny do wdrożenia, bez podwykonawców
+- E-mail: kontakt@web-canvas.pl
+- Telefon: +48 739 043 596
+- Adres: Biele 126, 62-610 Sompolno
+- Godziny: poniedziałek–piątek 9:00–17:00
+- Obszar działania: Konin, Turek, Koło, Słupca, Ślesin, Sompolno, Poznań i okolice; spotkania na miejscu w regionie konińskim, z resztą Polski zdalnie
+- Opinie Google: 5,0 na podstawie 7 opinii (stan na 2026-11-28): https://www.google.com/maps?kgmid=/g/11hzn4j607
+- Technologia: strony z panelem do samodzielnej edycji (WordPress), sklepy na WooCommerce
+- Facebook: https://www.facebook.com/webcanvaspl
+- Instagram: https://www.instagram.com/_webcanvas/
 
 ## Usługi
 

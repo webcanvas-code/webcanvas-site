@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "publish": "astro build && node scripts/publish.mjs"
+    "publish": "astro build && node scripts/publish.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@fontsource-variable/onest": "^5.3.1",

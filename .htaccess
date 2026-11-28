@@ -1,5 +1,6 @@
 DirectoryIndex index.html
 Options -Indexes
+ErrorDocument 404 /404.html
 
 # Security: the site is static, the only PHP script is contact.php.
 # Any other PHP file (e.g. a webshell dropped on the server) is refused.

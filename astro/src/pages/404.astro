@@ -1,0 +1,38 @@
+---
+// Strona błędu 404 (serwer: ErrorDocument 404 /404.html w .htaccess). Bez indeksowania.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { serviceGroups } from '../data/site';
+
+const links = serviceGroups.flatMap((g) => g.items);
+---
+<Base title="Nie znaleziono strony | WebCanvas" description="Ta strona nie istnieje. Przejdź do strony głównej albo wybierz usługę." path="/404.html" robots="noindex, follow">
+  <section class="nf">
+    <div class="wrap nf__inner">
+      <p class="nf__code" aria-hidden="true">404</p>
+      <h1>Tej strony <span>tu nie ma.</span></h1>
+      <p class="nf__lead">Adres mógł się zmienić albo zawiera literówkę. Zacznij od strony głównej albo wybierz usługę poniżej.</p>
+      <div class="btn-row nf__btns">
+        <a class="btn btn--primary" href="/">Strona główna <Icon name="arrow" /></a>
+        <a class="btn btn--ghost" href="/#kontakt">Kontakt</a>
+      </div>
+      <ul class="nf__links">
+        {links.map((l) => <li><a href={l.href}><Icon name={l.icon} size={18} />{l.label}</a></li>)}
+      </ul>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .nf { background: var(--paper); }
+  .nf__inner { min-height: calc(100svh - var(--nav-h)); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-block: 64px; }
+  .nf__code { font-size: clamp(5rem, 3rem + 8vw, 9rem); font-weight: 700; letter-spacing: -0.06em; line-height: 1; color: transparent; -webkit-text-stroke: 2px rgb(225 29 72 / 0.55); }
+  .nf h1 { margin-top: 16px; font-size: clamp(2rem, 1.3rem + 2.6vw, 3.4rem); letter-spacing: -0.04em; }
+  .nf h1 span { color: var(--rose); }
+  .nf__lead { margin-top: 18px; max-width: 52ch; color: var(--fg-muted); font-size: var(--t-lead); }
+  .nf__btns { margin-top: 32px; justify-content: center; }
+  .nf__links { margin-top: 40px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .nf__links a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); text-decoration: none; font-weight: 520; }
+  .nf__links a:hover { border-color: var(--rose); color: var(--rose-strong); }
+  .nf__links :global(svg) { color: var(--accent-fg); }
+</style>

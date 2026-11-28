@@ -96,12 +96,37 @@ export const serviceLinks = [
   { label: 'Dla biur rachunkowych', href: '/program-partnerski.html' },
 ];
 
+// Panel „Usługi” w nagłówku: grupy z ikoną i krótkim opisem.
+export const serviceGroups = [
+  {
+    label: 'Strony i sklepy',
+    items: [
+      { label: 'Strony internetowe', text: 'Strony firmowe i landing page', icon: 'browser', href: '/tworzenie-stron-internetowych.html' },
+      { label: 'Sklepy internetowe', text: 'WooCommerce z płatnościami online', icon: 'cart', href: '/tworzenie-sklepow-internetowych.html' },
+    ],
+  },
+  {
+    label: 'Widoczność w Google',
+    items: [
+      { label: 'Pozycjonowanie lokalne', text: 'Wizytówka Google i Mapy', icon: 'pin', href: '/pozycjonowanie-lokalne.html' },
+      { label: 'Pozycjonowanie stron', text: 'Ruch z Google w całej Polsce', icon: 'search', href: '/pozycjonowanie-stron.html' },
+    ],
+  },
+  {
+    label: 'Reklamy',
+    items: [
+      { label: 'Kampanie Google Ads', text: 'Wyszukiwarka, Performance Max', icon: 'target', href: '/kampanie-google-ads.html' },
+      { label: 'Kampanie Meta Ads', text: 'Facebook i Instagram', icon: 'megaphone', href: '/kampanie-meta-ads.html' },
+    ],
+  },
+];
+
 export const mainNav = [
   { label: 'Usługi', href: '/#uslugi', children: serviceLinks },
   { label: 'Realizacje', href: '/realizacje.html' },
-  { label: 'Proces', href: '/#proces' },
   { label: 'Cennik', href: '/#cennik' },
   { label: 'Blog', href: '/blog.html' },
+  { label: 'Kontakt', href: '/#kontakt' },
 ];
 
 export const cityLinks = [

@@ -1,7 +1,7 @@
 ---
 // Strona usługi (kind: "service"): pozycjonowanie, kampanie, tworzenie stron.
 // Treść w src/content/pages/<slug>.json. Każda sekcja ma pole `type`, kolejność ustala JSON.
-// Typy: problems, areas, mock, anatomy, work, compare, setup, expect, pricing, timeline, reviews, faq, links, cta.
+// Typy: problems, areas, mock, anatomy, work, principles, compare, setup, expect, pricing, timeline, reviews, faq, links, cta.
 import { Image } from 'astro:assets';
 import Icon from './Icon.astro';
 import Faq from './Faq.astro';
@@ -160,6 +160,12 @@ const id = (s: any, i: number) => s.id ?? `s${i}`;
                     <p class="s-panel__no" aria-hidden="true">{String(n + 1).padStart(2, '0')} / {String(s.items.length).padStart(2, '0')}</p>
                     <h3>{it.title}</h3>
                     <div class="s-panel__lead prose" set:html={it.html} />
+                    {(it.price || it.href) && (
+                      <div class="s-panel__foot">
+                        {it.price && <p class="s-panel__price">{it.price}</p>}
+                        {it.href && <a class="btn btn--ghost" href={it.href}>{it.more ?? 'Szczegóły usługi'} <Icon name="arrow" /></a>}
+                      </div>
+                    )}
                   </div>
                   <div class="s-panel__side">
                     {(it.lists ?? []).map((l: any) => (
@@ -222,8 +228,27 @@ const id = (s: any, i: number) => s.id ?? `s${i}`;
     );
   }
 
+  if (t === 'principles') {
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap s-princ">
+          <div>
+            {s.eyebrow && <p class="eyebrow">{s.eyebrow}</p>}
+            <h2 class="h2" id={`${id(s, i)}-h`} set:html={s.h2} />
+            {(s.intro ?? []).map((p: string) => <p class="lead s-princ__lead" set:html={p} />)}
+          </div>
+          <ol class="s-princ__list">
+            {s.items.map((it: any) => <li><h3>{it.title}</h3><p set:html={it.html} /></li>)}
+          </ol>
+        </div>
+      </section>
+    );
+  }
+
   if (t === 'work') {
-    const work = (s.names ? s.names.map((n: string) => projects.find((p) => p.name === n)).filter(Boolean) : projects.filter((p) => p.home !== false)).slice(0, s.limit ?? 3);
+    const pool = s.names ? s.names.map((n: string) => projects.find((p) => p.name === n)).filter(Boolean) : projects.filter((p) => p.home !== false);
+    const feature = s.feature ? pool[0] : null;
+    const work = (s.feature ? pool.slice(1) : pool).slice(0, s.limit ?? 3);
     return (
       <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
         <div class="wrap">
@@ -237,7 +262,20 @@ const id = (s: any, i: number) => s.id ?? `s${i}`;
               <a class="link" href="/realizacje.html">Wszystkie realizacje <Icon name="arrow" /></a>
             </div>
           </div>
-          <ul class="s-work">
+          {s.feature && feature && (
+            <a class="s-feature" href={feature.href}>
+              <div class="s-feature__img">
+                <Image src={feature.image} alt={feature.alt} widths={[640, 960, 1400]} sizes="(min-width: 1000px) 60vw, 100vw" />
+              </div>
+              <div class="s-feature__body">
+                <p class="s-work__trade">{feature.trade}</p>
+                <h3>{feature.name}</h3>
+                <p>{feature.summary}</p>
+                <span class="link">Przeczytaj case study <Icon name="arrow" /></span>
+              </div>
+            </a>
+          )}
+          <ul class:list={['s-work', { 's-work--mosaic': s.feature && work.length === 5 }]}>
             {work.map((p: any) => (
               <li>
                 <a class="s-work__card" href={p.href}>
@@ -352,7 +390,7 @@ const id = (s: any, i: number) => s.id ?? `s${i}`;
             </div>
             <p class="lead"><a class="link" href={company.googleReviews} target="_blank" rel="noopener">{company.rating} w Google, {company.reviewCount} opinii <Icon name="arrow-up-right" /></a></p>
           </div>
-          <ul class="s-reviews">
+          <ul class:list={['s-reviews', { 's-reviews--masonry': list.length > 3 }]}>
             {list.map((r) => (
               <li class="s-review">
                 <span class="stars" aria-label="Ocena 5 na 5">{[1,2,3,4,5].map(() => <Icon name="star" size={16} />)}</span>
@@ -521,6 +559,8 @@ const id = (s: any, i: number) => s.id ?? `s${i}`;
   .s-panel__no { font-size: var(--t-label); color: var(--fg-muted); font-variant-numeric: tabular-nums; margin-bottom: 14px; }
   .s-panel h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); }
   .s-panel__lead { margin-top: 18px; color: var(--fg-muted); }
+  .s-panel__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 28px; }
+  .s-panel__price { font-size: 1.35rem; font-weight: 660; letter-spacing: -0.02em; color: var(--rose-strong); }
   .s-panel__side { display: grid; gap: 24px; align-content: start; }
   .s-panel__label { font-size: var(--t-label); font-weight: 600; letter-spacing: .02em; color: var(--accent-fg); margin-bottom: 10px; }
   .s-panel__list ul { display: grid; gap: 10px; }
@@ -562,7 +602,40 @@ const id = (s: any, i: number) => s.id ?? `s${i}`;
 
   /* ---------- realizacje ---------- */
   .sec-head__side { display: grid; gap: 16px; align-content: end; justify-items: start; }
+  .s-feature {
+    display: grid; grid-template-columns: minmax(0, 1fr); margin-bottom: 56px; text-decoration: none;
+    background: var(--white); border: 1px solid var(--line-light); border-radius: var(--r-lg); overflow: hidden;
+    transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+  }
+  @media (min-width: 1000px) { .s-feature { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
+  .s-feature:hover { transform: translateY(-3px); box-shadow: 0 30px 60px -30px rgb(26 21 19 / 0.35); }
+  .s-feature__img { overflow: hidden; background: var(--paper-2); aspect-ratio: 16 / 10; }
+  .s-feature__img :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .6s var(--ease); }
+  .s-feature:hover .s-feature__img :global(img) { transform: scale(1.03); }
+  .s-feature__body { padding: clamp(28px, 3.5vw, 56px); display: flex; flex-direction: column; gap: 18px; justify-content: center; align-items: flex-start; color: var(--ink); }
+  .s-feature h3 { font-size: clamp(1.75rem, 1.3rem + 1.4vw, 2.5rem); letter-spacing: -0.035em; line-height: 1.05; }
+  .s-feature__body > p:not(.s-work__trade) { color: var(--ink-muted); font-size: 1.05rem; }
+
+  /* ---------- zasady ---------- */
+  .s-princ { display: grid; gap: 56px; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 1000px) { .s-princ { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 80px; } }
+  .s-princ__lead { margin-top: 28px; }
+  .s-princ__lead :global(a) { color: inherit; text-decoration: underline; text-decoration-color: var(--rose); text-underline-offset: 3px; }
+  .s-princ__lead :global(a:hover) { color: var(--accent-fg); }
+  .s-princ__list { counter-reset: p; display: grid; }
+  .s-princ__list li { counter-increment: p; display: grid; grid-template-columns: 56px 1fr; gap: 4px 0; padding: 28px 0; border-top: 1px solid var(--line); }
+  .s-princ__list li:last-child { border-bottom: 1px solid var(--line); }
+  .s-princ__list li::before { content: counter(p, decimal-leading-zero); grid-row: span 2; font-size: var(--t-label); color: var(--accent-fg); padding-top: 6px; }
+  .s-princ__list h3 { font-size: var(--t-h3); }
+  .s-princ__list p { color: var(--fg-muted); margin-top: 6px; grid-column: 2; }
+
   .s-work { display: grid; gap: 40px 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+  @media (min-width: 1000px) {
+    .s-work--mosaic { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .s-work--mosaic > li { grid-column: span 2; }
+    .s-work--mosaic > li:nth-child(-n+2) { grid-column: span 3; }
+    .s-work--mosaic > li:nth-child(-n+2) .s-work__img { aspect-ratio: 16 / 10; }
+  }
   .s-work__card { display: flex; flex-direction: column; gap: 10px; text-decoration: none; }
   .s-work__img {
     aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--r-md); margin-bottom: 10px;
@@ -639,6 +712,8 @@ const id = (s: any, i: number) => s.id ?? `s${i}`;
 
   /* ---------- opinie ---------- */
   .s-reviews { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+  .s-reviews--masonry { display: block; columns: 3 320px; column-gap: 24px; }
+  .s-reviews--masonry .s-review { break-inside: avoid; margin-bottom: 24px; }
   .s-review { padding: 28px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); display: grid; gap: 18px; align-content: start; }
   .s-review blockquote { margin: 0; font-size: 1.05rem; line-height: 1.6; }
   .s-review__who { display: flex; align-items: center; gap: 12px; font-weight: 580; margin-top: auto; }

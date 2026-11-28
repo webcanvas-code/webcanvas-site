@@ -260,6 +260,7 @@ const opt = (name: string, values: string[], type: 'radio' | 'checkbox' = 'radio
   // Orientacyjne ceny (PLN netto) spójne z cennikiem na stronie głównej.
   // Zmień tutaj, jeśli zmieni się cennik. null = wycena indywidualna.
   import { getTracking, trackingText, trackMetaLead } from '../scripts/tracking';
+  import { armForm, protectedData } from '../scripts/antispam';
 
   const PRICES = {
     pro: 1500,     // landing page (Pakiet Pro)
@@ -271,6 +272,7 @@ const opt = (name: string, values: string[], type: 'radio' | 'checkbox' = 'radio
   const STEP_TITLES = ['Usługa', 'Zakres', 'Materiały i termin', 'Kontakt'];
 
   const form = document.querySelector<HTMLFormElement>('[data-wizard]');
+  if (form) armForm(form);
   if (form) {
     const steps = [...form.querySelectorAll<HTMLFieldSetElement>('[data-step]')];
     const back = form.querySelector<HTMLButtonElement>('[data-back]')!;
@@ -472,7 +474,7 @@ const opt = (name: string, values: string[], type: 'radio' | 'checkbox' = 'radio
       submit.disabled = true;
       const t = setTimeout(() => { status.dataset.state = ''; status.textContent = 'Wysyłanie…'; }, 300);
       try {
-        const res = await fetch(form.action, { method: 'POST', body: new FormData(form) });
+        const res = await fetch(form.action, { method: 'POST', body: await protectedData(form) });
         const data = await res.json().catch(() => ({}));
         clearTimeout(t);
         if (res.ok && data.success !== 'false') {

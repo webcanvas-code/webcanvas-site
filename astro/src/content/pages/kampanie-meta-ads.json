@@ -1,9 +1,9 @@
 {
   "slug": "kampanie-meta-ads",
-  "kind": "kampanie-meta-ads",
+  "kind": "service",
   "title": "Kampanie Facebook Ads i Instagram Ads (Meta Ads) dla firm | WebCanvas",
-  "description": "Kampanie Facebook Ads i Instagram Ads (Meta Ads) dla firm z całej Polski. Konfiguracja, optymalizacja i miesięczne raportowanie. Budżet płacisz bezpośrednio do Meta. Bezpłatna analiza konta.",
-  "ogTitle": "Kampanie Facebook Ads i Instagram Ads dla firm | WebCanvas",
+  "description": "Kampanie Facebook Ads i Instagram Ads (Meta Ads) dla firm z całej Polski: pozyskiwanie kontaktów, wiadomości, sprzedaż, remarketing i rolki. Obsługa od 600 zł netto miesięcznie, budżet płacisz bezpośrednio do Meta.",
+  "ogTitle": "Kampanie Facebook Ads i Instagram Ads (Meta Ads) dla firm | WebCanvas",
   "ogImage": "/img/og-image.png",
   "path": "/kampanie-meta-ads.html",
   "schema": [
@@ -11,12 +11,20 @@
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Kampanie Facebook Ads i Instagram Ads (Meta Ads)",
-      "description": "Kompleksowa obsługa kampanii reklamowych na Facebooku i Instagramie: konfiguracja, targetowanie grup odbiorców, tworzenie kreacji, zarządzanie budżetem i miesięczne raportowanie wyników.",
+      "serviceType": "Prowadzenie kampanii Meta Ads",
+      "description": "Obsługa kampanii reklamowych na Facebooku i Instagramie: kampanie na pozyskiwanie kontaktów i wiadomości, sprzedażowe, remarketing katalogowy oraz zasięgowe z rolkami. Konfiguracja Meta Piksela, kreacje, optymalizacja i miesięczne raportowanie.",
       "url": "https://web-canvas.pl/kampanie-meta-ads.html",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "PLN",
+        "price": "600",
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "600", "priceCurrency": "PLN", "unitText": "miesiąc", "valueAddedTaxIncluded": false }
+      },
       "provider": {
         "@type": "ProfessionalService",
         "name": "WebCanvas",
         "url": "https://web-canvas.pl/",
+        "telephone": "+48 739 043 596",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Biele 126",
@@ -25,282 +33,271 @@
           "addressCountry": "PL"
         }
       },
-      "areaServed": {
-        "@type": "Country",
-        "name": "Polska"
-      }
+      "areaServed": { "@type": "Country", "name": "Polska" }
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Strona główna",
-          "item": "https://web-canvas.pl/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Kampanie Meta Ads",
-          "item": "https://web-canvas.pl/kampanie-meta-ads.html"
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Ile kosztuje reklama na Facebooku i Instagramie?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Koszty składają się z dwóch części: budżetu reklamowego płatnego bezpośrednio do Meta i miesięcznej opłaty za obsługę. Obsługa kampanii Meta Ads w WebCanvas zaczyna się od 600 zł netto miesięcznie. Minimalny rekomendowany budżet reklamowy to 800 zł miesięcznie."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Kiedy pojawią się pierwsze wyniki kampanii Meta Ads?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Reklamy na Facebooku i Instagramie są aktywne niemal od razu po akceptacji przez Meta. Algorytm Meta potrzebuje zazwyczaj 7 do 14 dni na wyjście z fazy uczenia się i stabilizację wyników. Pełna ocena efektywności kampanii jest możliwa po 4 do 6 tygodniach zbierania danych."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Czy muszę mieć konto reklamowe Meta?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Mogę założyć konto reklamowe w Meta Business Suite lub pracować na istniejącym. Konto zawsze pozostaje Twoje i masz do niego pełny dostęp przez cały czas trwania współpracy i po jej zakończeniu."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Czy tworzycie kreacje graficzne do reklam?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tak. W ramach obsługi przygotowuję grafiki i teksty reklamowe dopasowane do formatu i grupy docelowej. W planie Rozwój i Zaawansowany tworzę kilka wariantów kreacji i testuję, które przynoszą najlepsze wyniki."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Czym różnią się kampanie Meta Ads od Google Ads?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Google Ads trafia do osób, które aktywnie szukają danego produktu lub usługi. Meta Ads (Facebook, Instagram) dociera do osób na podstawie zainteresowań, demografii i zachowań, zanim zaczną szukać. Meta jest szczególnie skuteczne w budowaniu świadomości marki, remarkietingu i kampaniach sprzedażowych dla firm B2C."
-          }
-        }
+        { "@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://web-canvas.pl/" },
+        { "@type": "ListItem", "position": 2, "name": "Kampanie Meta Ads", "item": "https://web-canvas.pl/kampanie-meta-ads.html" }
       ]
     }
   ],
   "hero": {
     "crumbs": [
-      {
-        "label": "Strona główna",
-        "href": "/"
-      },
-      {
-        "label": "Kampanie Meta Ads"
-      }
+      { "label": "Strona główna", "href": "/" },
+      { "label": "Kampanie Meta Ads" }
     ],
     "h1": "Kampanie Facebook Ads i Instagram Ads dla firm",
-    "accent": "Facebook Ads",
-    "badge": "Usługa",
-    "metaLine": "Dla firm z całej Polski",
+    "accent": "Facebook Ads i Instagram Ads",
     "lead": [
-      "\n Reklamy na Facebooku i Instagramie docierają do Twoich potencjalnych klientów, zanim zaczną szukać.\n Buduję kampanie oparte na precyzyjnym targetowaniu grup odbiorców i skutecznych kreacjach.\n Budżet trafia bezpośrednio do Meta, bez prowizji z mojej strony.\n "
+      "Reklamy na Facebooku i Instagramie docierają do Twoich potencjalnych klientów, zanim zaczną szukać. Buduję kampanie oparte na precyzyjnym targetowaniu grup odbiorców i skutecznych kreacjach. Budżet trafia bezpośrednio do Meta, bez prowizji z mojej strony."
+    ],
+    "bullets": [
+      "Grafiki i teksty reklam przygotowuję w ramach obsługi",
+      "Meta Piksel i pomiar zapytań ustawione przed startem",
+      "Konto reklamowe i kreacje zostają u Ciebie"
     ],
     "buttons": [
-      {
-        "label": "Bezpłatna analiza konta",
-        "href": "/#kontakt",
-        "primary": true
-      },
-      {
-        "label": "Zadzwoń: 739 043 596",
-        "href": "tel:+48739043596",
-        "primary": false
-      }
-    ]
+      { "label": "Bezpłatna analiza konta", "href": "/#kontakt", "primary": true },
+      { "label": "Zadzwoń: 739 043 596", "href": "tel:+48739043596", "primary": false }
+    ],
+    "visual": {
+      "kind": "orbit",
+      "label": "Grafika: Twoja marka w środku, a wokół niej Facebook, Instagram, rolki, wiadomości, polubienia i sklep, czyli miejsca, w których reklama trafia do klientów.",
+      "center": { "icon": "megaphone", "label": "Twoja marka" },
+      "satellites": [
+        { "icon": "facebook", "label": "Facebook" },
+        { "icon": "chat", "label": "Wiadomości" },
+        { "icon": "instagram", "label": "Instagram" },
+        { "icon": "cart", "label": "Sprzedaż" },
+        { "icon": "play", "label": "Rolki" },
+        { "icon": "heart", "label": "Reakcje" }
+      ]
+    }
   },
   "sections": [
     {
-      "eyebrow": "Zakres usługi",
-      "h2": "Rodzaje kampanii Facebook Ads i Meta Ads, które prowadzę",
-      "intro": [
-        "Dobieram format i cel kampanii do branży i etapu lejka sprzedażowego klienta."
+      "type": "problems",
+      "id": "problemy",
+      "eyebrow": "Skąd ten problem",
+      "h2": "Promowane posty dają lajki, <span class=\"accent\">a nie klientów</span>",
+      "intro": ["Przycisk „Promuj” jest wygodny, ale rzadko przynosi zapytania. Najczęściej przeszkadzają trzy rzeczy."],
+      "items": [
+        {
+          "title": "Zły cel kampanii",
+          "html": "<p>Post promowany na zasięg albo reakcje trafia do osób, które chętnie klikają serduszka. Meta robi dokładnie to, o co ją poproszono, tylko nie o to chodziło.</p>",
+          "fix": "Dobieram cel kampanii do tego, czego potrzebujesz: zapytań, wiadomości albo sprzedaży."
+        },
+        {
+          "title": "Brak Piksela i pomiaru",
+          "html": "<p>Bez Meta Piksela system nie wie, kto wysłał formularz albo kupił. Nie ma też z czego zbudować remarketingu ani podobnych odbiorców.</p>",
+          "fix": "Ustawiam konto reklamowe, Meta Piksel i śledzenie zdarzeń, zanim wydasz pierwszą złotówkę."
+        },
+        {
+          "title": "Jedna grafika na wszystko",
+          "html": "<p>Ta sama grafika od miesięcy, bez wersji na rolki i relacje. Odbiorcy przestają ją zauważać, a koszt kontaktu rośnie.</p>",
+          "fix": "Przygotowuję kilka wariantów kreacji w różnych formatach i regularnie wymieniam te, które słabną."
+        }
+      ]
+    },
+    {
+      "type": "mock",
+      "id": "jak-dziala",
+      "eyebrow": "Jak to działa",
+      "h2": "Docierasz do klientów, <span class=\"accent\">zanim zaczną szukać</span>",
+      "before": "<p>Google Ads dociera do osób, które aktywnie szukają danego produktu. Meta Ads trafia do odbiorców na podstawie zainteresowań, demografii i zachowań, zanim zaczną szukać. Dlatego tu najważniejsza jest kreacja: musi zatrzymać kciuk.</p>",
+      "points": [
+        { "icon": "heart", "title": "Kreacja, która zatrzymuje", "html": "Grafika albo krótkie wideo z jasnym komunikatem w pierwszej sekundzie, przygotowane osobno na feed, relacje i rolki." },
+        { "icon": "target", "title": "Właściwi odbiorcy", "html": "Zainteresowania, okolica, osoby, które odwiedziły stronę, i podobni do Twoich klientów (Lookalike)." },
+        { "icon": "chat", "title": "Łatwy kontakt", "html": "Formularz w reklamie, wiadomość na Messengerze albo przejście na stronę z pomiarem zapytania." }
       ],
+      "mock": "insta"
+    },
+    {
+      "type": "areas",
+      "id": "rodzaje",
+      "eyebrow": "Zakres usługi",
+      "h2": "Rodzaje kampanii Facebook Ads i Meta Ads, <span class=\"accent\">które prowadzę</span>",
+      "intro": ["Dobieram format i cel kampanii do branży i etapu lejka sprzedażowego klienta."],
+      "tabsLabel": "Rodzaje kampanii Meta Ads",
       "items": [
         {
-          "title": "Reklamy graficzne i wideo (Feed i Stories)",
-          "html": "<p>Reklamy obrazkowe i wideo w feedzie Facebooka i Instagrama oraz w relacjach Stories. Najczęściej stosowany format do budowania zasięgu, pozyskiwania leadów i ruchu na stronę.</p>\n <p>Dla kogo: firmy usługowe, sklepy, marki lokalne i ogólnopolskie</p>"
+          "icon": "mail",
+          "title": "Kontakty i wiadomości",
+          "html": "<p>Reklamy z wbudowanym formularzem kontaktowym, który wypełnia się danymi z profilu Facebooka bez opuszczania aplikacji, albo reklamy, które otwierają rozmowę na Messengerze lub WhatsAppie. Obniżają koszt pozyskania kontaktu w porównaniu do przekierowania na stronę.</p>",
+          "lists": [
+            { "label": "Dla kogo", "items": ["Firmy usługowe nastawione na pozyskiwanie zapytań", "Branże, w których klient chce najpierw dopytać: remonty, meble, beauty"] },
+            { "label": "Jak prowadzę", "items": ["Formularz z 1–2 pytaniami, które odsiewają przypadkowe osoby", "Kampanie kierujące do rozmowy na Messengerze albo WhatsAppie"] }
+          ],
+          "care": "formularz bez żadnego pytania daje dużo tanich kontaktów, z których mało kto odbiera telefon. Wolę mniej, a lepszych."
         },
         {
-          "title": "Kampanie karuzelowe (Carousel Ads)",
-          "html": "<p>Format z kilkoma slajdami w jednej reklamie. Idealny do prezentacji portfolio, usług lub kilku produktów w jednym miejscu. Wyższe zaangażowanie niż standardowe reklamy graficzne.</p>\n <p>Dla kogo: sklepy, agencje, firmy z szeroką ofertą produktów lub usług</p>"
+          "icon": "cart",
+          "title": "Sprzedaż",
+          "html": "<p>Kampanie sprzedażowe dla sklepów internetowych, optymalizowane pod zakupy, a nie kliknięcia. Meta szuka osób, które najchętniej kupują.</p>",
+          "lists": [
+            { "label": "Dla kogo", "items": ["Sklepy internetowe, także na WooCommerce", "Firmy sprzedające usługi z płatnością online"] },
+            { "label": "Jak prowadzę", "items": ["Piksel ze zdarzeniami: dodanie do koszyka, zakup, wartość", "Kilka wersji kreacji dla bestsellerów", "Przesuwanie budżetu na produkty, które się sprzedają"] }
+          ],
+          "care": "kampania sprzedażowa potrzebuje działającego pomiaru zakupów. Sprawdzam go, zanim uruchomię reklamy."
         },
         {
-          "title": "Kampanie generowania leadów (Lead Ads)",
-          "html": "<p>Reklamy z wbudowanym formularzem kontaktowym, który wypełnia się danymi z profilu Facebooka bez opuszczania aplikacji. Obniżają koszt pozyskania kontaktu w porównaniu do przekierowania na stronę.</p>\n <p>Dla kogo: firmy usługowe nastawione na pozyskiwanie zapytań i baz kontaktów</p>"
+          "icon": "list",
+          "title": "Remarketing z katalogu",
+          "html": "<p>Dynamiczne reklamy produktowe dla sklepów internetowych oraz remarketing do osób, które odwiedziły stronę lub profil, ale nie dokonały zakupu. Wysoka skuteczność przy stosunkowo niskich kosztach.</p>",
+          "lists": [
+            { "label": "Dla kogo", "items": ["Sklepy e-commerce z katalogiem produktów", "Firmy z długim procesem decyzyjnym klienta"] },
+            { "label": "Jak prowadzę", "items": ["Podłączam katalog produktów ze sklepu", "Osobne reklamy dla porzuconych koszyków", "Wykluczam osoby, które już kupiły"] }
+          ]
         },
         {
-          "title": "Kampanie katalogowe i remarketingowe",
-          "html": "<p>Dynamiczne reklamy produktowe dla sklepów internetowych oraz remarketing do osób, które odwiedziły stronę lub profil, ale nie dokonały zakupu. Wysoka skuteczność przy stosunkowo niskich kosztach.</p>\n <p>Dla kogo: sklepy e-commerce, firmy z długim procesem decyzyjnym klienta</p>"
+          "icon": "play",
+          "title": "Zasięg i rolki",
+          "html": "<p>Reklamy obrazkowe i wideo w feedzie Facebooka i Instagrama, w relacjach i w rolkach. Najczęściej stosowany format do budowania zasięgu i rozpoznawalności, szczególnie dla nowych firm i lokalnych marek.</p>",
+          "lists": [
+            { "label": "Dla kogo", "items": ["Nowe firmy, które muszą dać o sobie znać", "Lokalne marki: restauracje, gabinety, salony", "Firmy, które chcą potem robić remarketing"] },
+            { "label": "Jak prowadzę", "items": ["Krótkie rolki w formacie pionowym", "Karuzele z realizacjami albo kilkoma produktami", "Zasięg zawężony do okolicy firmy"] }
+          ],
+          "care": "kampania zasięgowa sama nie przyniesie zapytań. Buduje grupę osób, do których potem kieruję remarketing."
         }
       ]
     },
     {
+      "type": "compare",
+      "id": "roznica",
+      "eyebrow": "Różnica",
+      "h2": "Promowany post <span class=\"accent\">a prowadzona kampania</span>",
+      "rowHeads": true,
+      "columns": ["", "Przycisk „Promuj”", "Kampania ze mną"],
+      "rows": [
+        ["Cel", "Zasięg i reakcje", "Zapytania, wiadomości albo sprzedaż"],
+        ["Pomiar", "Brak, widać tylko polubienia", "Meta Piksel i zdarzenia: formularz, wiadomość, zakup"],
+        ["Kreacje", "Jedna grafika z profilu", "Kilka wariantów na feed, relacje i rolki, testowanych i wymienianych"],
+        ["Odbiorcy", "Szeroko albo „znajomi fanów”", "Zainteresowania, okolica, odwiedzający stronę i Lookalike"],
+        ["Raport", "Liczba wyświetleń", "Koszt pozyskania kontaktu i plan na kolejny miesiąc"]
+      ]
+    },
+    {
+      "type": "setup",
+      "id": "zakres-obslugi",
       "eyebrow": "Zakres obsługi",
-      "h2": "Co wchodzi w miesięczną obsługę Meta Ads",
-      "intro": [],
+      "h2": "Co wchodzi w <span class=\"accent\">miesięczną obsługę Meta Ads</span>",
       "items": [
-        {
-          "title": "Konfiguracja Meta Business Suite",
-          "html": "<p>Ustawiam konto reklamowe, Meta Piksel i śledzenie zdarzeń na stronie. Właściwe śledzenie konwersji jest podstawą skutecznej optymalizacji kampanii.</p>"
-        },
-        {
-          "title": "Targetowanie grup odbiorców",
-          "html": "<p>Buduję grupy docelowe oparte na zainteresowaniach, demografii, podobnych odbiorcach (Lookalike) i odwiedzających stronę. Trafne targetowanie decyduje o koszcie wyświetlenia i kliknięcia.</p>"
-        },
-        {
-          "title": "Tworzenie kreacji reklamowych",
-          "html": "<p>Przygotowuję grafiki i teksty do reklam w różnych formatach: feed, Stories, Reels. Testuję kilka wariantów kreacji i zostawiam te, które przynoszą najniższy koszt wymaganego działania.</p>"
-        },
-        {
-          "title": "Zarządzanie budżetem",
-          "html": "<p>Monitoruję wydatki i efektywność zestawów reklam. Przesuwam budżet na zestawy z najlepszymi wynikami i wstrzymuję te, które nie przynoszą zwrotu.</p>"
-        },
-        {
-          "title": "Optymalizacja i testy A/B",
-          "html": "<p>Regularnie testuję nowe grupy odbiorców, kreacje i teksty reklamowe. Algorytm Meta uczy się na podstawie danych, a ja pomagam mu w tym przez właściwie zbudowaną strukturę kampanii.</p>"
-        },
-        {
-          "title": "Miesięczne raportowanie",
-          "html": "<p>Co miesiąc dostajesz raport z kluczowymi metrykami: zasięg, wyświetlenia, kliknięcia, leady, koszt pozyskania kontaktu i plan działań na kolejny miesiąc.</p>"
-        }
+        { "icon": "app", "tag": "Na start", "title": "Konfiguracja Meta Business Suite", "html": "<p>Ustawiam konto reklamowe, Meta Piksel i śledzenie zdarzeń na stronie. Właściwe śledzenie konwersji jest podstawą skutecznej optymalizacji kampanii.</p>" },
+        { "icon": "target", "tag": "Na start", "title": "Targetowanie grup odbiorców", "html": "<p>Buduję grupy docelowe oparte na zainteresowaniach, demografii, podobnych odbiorcach (Lookalike) i odwiedzających stronę. Trafne targetowanie decyduje o koszcie wyświetlenia i kliknięcia.</p>" },
+        { "icon": "pen", "tag": "Co miesiąc", "title": "Tworzenie kreacji reklamowych", "html": "<p>Przygotowuję grafiki i teksty do reklam w różnych formatach: feed, Stories, Reels. Testuję kilka wariantów kreacji i zostawiam te, które przynoszą najniższy koszt wymaganego działania.</p>" },
+        { "icon": "chart", "tag": "Co miesiąc", "title": "Zarządzanie budżetem", "html": "<p>Monitoruję wydatki i efektywność zestawów reklam. Przesuwam budżet na zestawy z najlepszymi wynikami i wstrzymuję te, które nie przynoszą zwrotu.</p>" },
+        { "icon": "sparkle", "tag": "Co miesiąc", "title": "Optymalizacja i testy A/B", "html": "<p>Regularnie testuję nowe grupy odbiorców, kreacje i teksty reklamowe. Algorytm Meta uczy się na podstawie danych, a ja pomagam mu w tym przez właściwie zbudowaną strukturę kampanii.</p>" },
+        { "icon": "report", "tag": "Co miesiąc", "title": "Miesięczne raportowanie", "html": "<p>Co miesiąc dostajesz raport z kluczowymi metrykami: zasięg, wyświetlenia, kliknięcia, leady, koszt pozyskania kontaktu i plan działań na kolejny miesiąc.</p>" }
       ]
     },
     {
-      "eyebrow": "Jak pracuję",
-      "h2": "Proces współpracy Meta Ads krok po kroku",
-      "intro": [],
+      "type": "expect",
+      "id": "efekty",
+      "eyebrow": "Czego się spodziewać",
+      "h2": "Kiedy pojawią się <span class=\"accent\">pierwsze wyniki?</span>",
       "items": [
-        {
-          "title": "Analiza i strategia",
-          "html": "<p>Analizuję Twoją branżę, konkurencję i dotychczasowe działania na Facebooku lub Instagramie. Ustalamy cel kampanii, grupy docelowe i strukturę zestawów reklam.</p>"
-        },
-        {
-          "title": "Konfiguracja i kreacje",
-          "html": "<p>Konfiguruję konto, Meta Piksel i śledzenie zdarzeń. Tworzę kreacje graficzne i teksty reklamowe, po czym uruchamiam kampanie i obserwuję fazę uczenia algorytmu.</p>"
-        },
-        {
-          "title": "Optymalizacja",
-          "html": "<p>Po zebraniu pierwszych danych optymalizuję grupy odbiorców, stawki i kreacje. Wstrzymuję zestawy bez wyników i skaluję te, które przynoszą konwersje.</p>"
-        },
-        {
-          "title": "Raport i planowanie",
-          "html": "<p>Co miesiąc omawiamy wyniki i ustalamy plan działań na kolejny miesiąc. Testuję nowe formaty, grupy odbiorców i komunikaty reklamowe.</p>"
-        }
+        { "when": "Dni 1–2", "title": "Start", "html": "Reklamy są aktywne niemal od razu po akceptacji przez Meta." },
+        { "when": "7–14 dni", "title": "Faza uczenia", "html": "Algorytm potrzebuje zazwyczaj 7 do 14 dni na wyjście z fazy uczenia. Wtedy nie zmieniam kampanii co chwilę." },
+        { "when": "4–6 tyg.", "title": "Pełna ocena", "html": "Pełną ocenę efektywności kampanii można przeprowadzić po 4 do 6 tygodniach zbierania danych." },
+        { "when": "Co miesiąc", "title": "Nowe kreacje", "html": "Wymieniam reklamy, które słabną, i testuję nowe komunikaty, żeby koszt kontaktu nie rósł." }
       ]
     },
     {
+      "type": "pricing",
+      "id": "cennik",
       "eyebrow": "Inwestycja",
       "h2": "Ile kosztuje obsługa kampanii Meta Ads?",
-      "intro": [
-        "Opłata za obsługę to koszt mojej pracy. Budżet reklamowy płacisz osobno, bezpośrednio do Meta. Konto zawsze pozostaje Twoje."
-      ],
+      "intro": ["Opłata za obsługę to koszt mojej pracy. Budżet reklamowy płacisz osobno, bezpośrednio do Meta. Konto zawsze pozostaje Twoje."],
       "items": [
         {
-          "price": {
-            "featured": false,
-            "note": "Dla firm stawiających pierwsze kroki w reklamach Meta.",
-            "amount": "od 600",
-            "unit": "PLN / mies. netto",
-            "list": [
-              "1 kampania (Facebook lub Instagram)",
-              "Konfiguracja Meta Piksela",
-              "Kreacje graficzne (2 warianty)",
-              "Miesięczny raport"
-            ],
-            "cta": "Zapytaj o wycenę"
-          },
-          "title": "Start",
-          "html": "<p>Dla firm stawiających pierwsze kroki w reklamach Meta.</p>\n od 600\n PLN / mies. netto\n <p>+ budżet reklamowy min. 800 PLN / mies.</p>\n <ul>\n <li> 1 kampania (Facebook lub Instagram)</li>\n <li> Konfiguracja Meta Piksela</li>\n <li> Kreacje graficzne (2 warianty)</li>\n <li> Miesięczny raport</li>\n </ul>\n Zapytaj o wycenę",
-          "href": "/#kontakt"
+          "name": "Start",
+          "note": "Abonament miesięczny",
+          "who": "Dla firm stawiających pierwsze kroki w reklamach Meta.",
+          "amount": "od 600 zł",
+          "unit": "netto / mies.",
+          "items": ["1 kampania (Facebook lub Instagram)", "Konfiguracja Meta Piksela", "Kreacje graficzne (2 warianty)", "Miesięczny raport"],
+          "cta": "Zapytaj o wycenę",
+          "featured": false
         },
         {
-          "price": {
-            "featured": true,
-            "note": "Dla firm chcących skalować wyniki na Facebooku i Instagramie.",
-            "amount": "od 1200",
-            "unit": "PLN / mies. netto",
-            "list": [
-              "Do 3 kampanii (Feed, Stories, Remarketing)",
-              "Testy A/B kreacji i grup odbiorców",
-              "Grupy Lookalike i zaawansowany remarketing",
-              "Raport z omówieniem wyników"
-            ],
-            "cta": "Zapytaj o wycenę"
-          },
-          "title": "Rozwój",
-          "html": "Polecany\n <p>Dla firm chcących skalować wyniki na Facebooku i Instagramie.</p>\n od 1200\n PLN / mies. netto\n <p>+ budżet reklamowy min. 2000 PLN / mies.</p>\n <ul>\n <li> Do 3 kampanii (Feed, Stories, Remarketing)</li>\n <li> Testy A/B kreacji i grup odbiorców</li>\n <li> Grupy Lookalike i zaawansowany remarketing</li>\n <li> Raport z omówieniem wyników</li>\n </ul>\n Zapytaj o wycenę",
-          "href": "/#kontakt"
+          "name": "Rozwój",
+          "note": "Abonament miesięczny",
+          "who": "Dla firm chcących skalować wyniki na Facebooku i Instagramie.",
+          "amount": "od 1 200 zł",
+          "unit": "netto / mies.",
+          "items": ["Do 3 kampanii (Feed, Stories, Remarketing)", "Testy A/B kreacji i grup odbiorców", "Grupy Lookalike i zaawansowany remarketing", "Raport z omówieniem wyników"],
+          "cta": "Zapytaj o wycenę",
+          "featured": true
         },
         {
-          "price": {
-            "featured": false,
-            "note": "Dla firm z dużym budżetem, wieloma kampaniami i katalogiem produktów.",
-            "amount": "od 2000",
-            "unit": "PLN / mies. netto",
-            "list": [
-              "Nieograniczona liczba kampanii",
-              "Kampanie katalogowe (sklepy e-commerce)",
-              "Dedykowany opiekun konta",
-              "Raport + call strategiczny co miesiąc"
-            ],
-            "cta": "Zapytaj o wycenę"
-          },
-          "title": "Zaawansowany",
-          "html": "<p>Dla firm z dużym budżetem, wieloma kampaniami i katalogiem produktów.</p>\n od 2000\n PLN / mies. netto\n <p>+ budżet reklamowy min. 5000 PLN / mies.</p>\n <ul>\n <li> Nieograniczona liczba kampanii</li>\n <li> Kampanie katalogowe (sklepy e-commerce)</li>\n <li> Dedykowany opiekun konta</li>\n <li> Raport + call strategiczny co miesiąc</li>\n </ul>\n Zapytaj o wycenę",
-          "href": "/#kontakt"
+          "name": "Zaawansowany",
+          "note": "Abonament miesięczny",
+          "who": "Dla firm z dużym budżetem, wieloma kampaniami i katalogiem produktów.",
+          "amount": "od 2 000 zł",
+          "unit": "netto / mies.",
+          "items": ["Nieograniczona liczba kampanii", "Kampanie katalogowe (sklepy e-commerce)", "Stały, bezpośredni kontakt ze mną", "Raport + call strategiczny co miesiąc"],
+          "cta": "Zapytaj o wycenę",
+          "featured": false
         }
       ],
-      "after": "<p><strong>Ważne:</strong> Budżet reklamowy trafia bezpośrednio na Twoje konto Meta Ads. Nie pobieram prowizji od wydanego budżetu. Konto Meta Business Suite jest zawsze Twoje i masz do niego pełny dostęp przez cały czas.</p>"
+      "note": "Ceny netto, doliczam 23% VAT. Minimalny rekomendowany budżet reklamowy to 800 zł miesięcznie, płatny bezpośrednio do Meta."
     },
     {
-      "eyebrow": "Pytania",
-      "h2": "Najczęstsze pytania o kampanie Meta Ads",
-      "intro": [],
+      "type": "timeline",
+      "id": "jak-pracuje",
+      "eyebrow": "Jak pracuję",
+      "h2": "Proces współpracy Meta Ads <span class=\"accent\">krok po kroku</span>",
       "items": [
-        {
-          "title": "Ile kosztuje reklama na Facebooku i Instagramie?",
-          "html": "<p>Koszty składają się z dwóch części: budżetu reklamowego płatnego bezpośrednio do Meta i miesięcznej opłaty za obsługę od 600 zł netto. Minimalny rekomendowany budżet reklamowy to 800 zł miesięcznie. Całkowity koszt ustalamy po analizie celów i branży.</p>"
-        },
-        {
-          "title": "Kiedy pojawią się pierwsze wyniki kampanii?",
-          "html": "<p>Reklamy są aktywne niemal od razu po akceptacji przez Meta. Algorytm potrzebuje zazwyczaj 7 do 14 dni na wyjście z fazy uczenia. Pełną ocenę efektywności kampanii można przeprowadzić po 4 do 6 tygodniach zbierania danych.</p>"
-        },
-        {
-          "title": "Czy tworzycie grafiki do reklam?",
-          "html": "<p>Tak. W ramach obsługi przygotowuję grafiki i teksty reklamowe. W planach Rozwój i Zaawansowany tworzę kilka wariantów kreacji i testuję, które przynoszą najlepsze wyniki przy najniższym koszcie.</p>"
-        },
-        {
-          "title": "Czym różni się Meta Ads od Google Ads?",
-          "html": "<p>Google Ads dociera do osób, które aktywnie szukają danego produktu. Meta Ads trafia do odbiorców na podstawie zainteresowań, demografii i zachowań, zanim zaczną szukać. Oba kanały uzupełniają się i wiele firm prowadzi kampanie równolegle w obu systemach.</p>"
-        },
-        {
-          "title": "Czy prowadzicie kampanie dla firm spoza Konina?",
-          "html": "<p>Tak, obsługuję firmy z całej Polski. Całą współpracę prowadzę zdalnie. Lokalizacja klienta nie ma znaczenia dla jakości i zakresu działań.</p>"
-        }
+        { "title": "Analiza i strategia", "time": "1–3 dni", "html": "<p>Analizuję Twoją branżę, konkurencję i dotychczasowe działania na Facebooku lub Instagramie. Ustalamy cel kampanii, grupy docelowe i strukturę zestawów reklam.</p>" },
+        { "title": "Konfiguracja i kreacje", "time": "około tygodnia", "html": "<p>Konfiguruję konto, Meta Piksel i śledzenie zdarzeń. Tworzę kreacje graficzne i teksty reklamowe, po czym uruchamiam kampanie i obserwuję fazę uczenia algorytmu.</p>" },
+        { "title": "Optymalizacja", "time": "od 2. tygodnia", "html": "<p>Po zebraniu pierwszych danych optymalizuję grupy odbiorców, stawki i kreacje. Wstrzymuję zestawy bez wyników i skaluję te, które przynoszą konwersje.</p>" },
+        { "title": "Raport i planowanie", "time": "co miesiąc", "html": "<p>Co miesiąc omawiamy wyniki i ustalamy plan działań na kolejny miesiąc. Testuję nowe formaty, grupy odbiorców i komunikaty reklamowe.</p>" }
       ]
     },
     {
-      "eyebrow": "Kolejny krok",
-      "h2": "Zacznijmy od bezpłatnej analizy konta",
-      "intro": [],
-      "before": "<p>\n Masz już konto reklamowe w Meta i chcesz sprawdzić, czy jest dobrze skonfigurowane? Przeprowadzę bezpłatną analizę i wskażę co można poprawić. Dopiero zaczynasz? Opowiem jak zacząć.\n </p>\n<a href=\"/#kontakt\">\n Zamów bezpłatną analizę\n </a>\n <a href=\"/kampanie-google-ads.html\">\n Zobacz też ofertę Google Ads\n </a>"
+      "type": "reviews",
+      "id": "opinie",
+      "eyebrow": "Opinie",
+      "h2": "Co mówią <span class=\"accent\">klienci</span>",
+      "limit": 3,
+      "note": "Opinie dotyczą głównie stron internetowych, które dla tych firm zrobiłem."
+    },
+    {
+      "type": "faq",
+      "id": "pytania",
+      "eyebrow": "Pytania",
+      "h2": "Najczęstsze pytania o kampanie Meta Ads",
+      "items": [
+        { "q": "Ile kosztuje reklama na Facebooku i Instagramie?", "a": "<p>Koszty składają się z dwóch części: budżetu reklamowego płatnego bezpośrednio do Meta i miesięcznej opłaty za obsługę od 600 zł netto. Minimalny rekomendowany budżet reklamowy to 800 zł miesięcznie. Całkowity koszt ustalamy po analizie celów i branży.</p>" },
+        { "q": "Kiedy pojawią się pierwsze wyniki kampanii?", "a": "<p>Reklamy są aktywne niemal od razu po akceptacji przez Meta. Algorytm potrzebuje zazwyczaj 7 do 14 dni na wyjście z fazy uczenia. Pełną ocenę efektywności kampanii można przeprowadzić po 4 do 6 tygodniach zbierania danych.</p>" },
+        { "q": "Czy tworzysz grafiki do reklam?", "a": "<p>Tak. W ramach obsługi przygotowuję grafiki i teksty reklamowe. W planach Rozwój i Zaawansowany tworzę kilka wariantów kreacji i testuję, które przynoszą najlepsze wyniki przy najniższym koszcie.</p>" },
+        { "q": "Nie mam profesjonalnych zdjęć. Czy to problem?", "a": "<p>Nie. Często lepiej działają zwykłe zdjęcia z telefonu z realizacji albo krótkie nagrania z pracy niż stockowe obrazki. Podpowiem, co nagrać, i przygotuję z tego kreacje.</p>" },
+        { "q": "Formularz w reklamie czy formularz na stronie?", "a": "<p>Formularz w reklamie daje więcej kontaktów i taniej, bo klient nie wychodzi z Facebooka. Formularz na stronie daje mniej, ale zwykle lepszych zapytań. Często zaczynam od formularza w reklamie z jednym pytaniem, które odsiewa przypadkowe osoby.</p>" },
+        { "q": "Czym różni się Meta Ads od Google Ads?", "a": "<p>Google Ads dociera do osób, które aktywnie szukają danego produktu. Meta Ads trafia do odbiorców na podstawie zainteresowań, demografii i zachowań, zanim zaczną szukać. Oba kanały uzupełniają się i wiele firm prowadzi kampanie równolegle w obu systemach. Zobacz też <a href=\"/kampanie-google-ads.html\">kampanie Google Ads</a>.</p>" },
+        { "q": "Czy Meta Ads działa w B2B?", "a": "<p>Tak, choć inaczej niż w sprzedaży do klientów indywidualnych. W B2B lepiej sprawdza się remarketing do osób, które były na stronie, i reklamy z konkretną ofertą dla określonej branży niż szerokie kampanie zasięgowe.</p>" },
+        { "q": "Czy podpisujemy umowę na rok?", "a": "<p>Nie. Rozliczamy się co miesiąc i możesz zrezygnować w dowolnym momencie.</p>" },
+        { "q": "Co dzieje się z kontem i kreacjami po zakończeniu współpracy?", "a": "<p>Wszystko zostaje u Ciebie: konto reklamowe, Piksel, grupy odbiorców i przygotowane kreacje.</p>" },
+        { "q": "Czy prowadzisz kampanie dla firm spoza Konina?", "a": "<p>Tak, obsługuję firmy z całej Polski. Całą współpracę prowadzę zdalnie. Lokalizacja klienta nie ma znaczenia dla jakości i zakresu działań.</p>" }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "wiecej",
+      "eyebrow": "Więcej",
+      "h2": "Połącz Meta Ads z innymi kanałami",
+      "items": [
+        { "tag": "Usługa", "title": "Kampanie Google Ads", "text": "Reklamy w wyszukiwarce dla osób, które właśnie szukają Twojej usługi.", "href": "/kampanie-google-ads.html", "more": "Zobacz ofertę" },
+        { "tag": "Usługa", "title": "Tworzenie stron internetowych", "text": "Strona albo landing page, na który reklama prowadzi klientów, z pomiarem zapytań.", "href": "/tworzenie-stron-internetowych.html", "more": "Zobacz ofertę" },
+        { "tag": "Usługa", "title": "Pozycjonowanie lokalne", "text": "Wizytówka Google i Mapy dla firm, które obsługują klientów z okolicy.", "href": "/pozycjonowanie-lokalne.html", "more": "Zobacz ofertę" },
+        { "tag": "Poradnik", "title": "Strona www czy Facebook?", "text": "Porównanie narzędzi dla lokalnej firmy w internecie.", "href": "/blog-strona-www-czy-facebook.html" }
+      ]
+    },
+    {
+      "type": "cta",
+      "h2": "Zacznijmy od bezpłatnej analizy konta"
     }
   ]
 }

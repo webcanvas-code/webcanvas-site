@@ -7,6 +7,7 @@ import PageHero from '../components/PageHero.astro';
 import Sections from '../components/Sections.astro';
 import ArticleBody from '../components/ArticleBody.astro';
 import CityPage from '../components/CityPage.astro';
+import ServicePage from '../components/ServicePage.astro';
 
 export async function getStaticPaths() {
   // te podstrony mają własne pliki w src/pages
@@ -22,8 +23,23 @@ export async function getStaticPaths() {
 const { type, entry } = Astro.props as any;
 const d = entry.data;
 const localContact = (href: string) => (href === '/#kontakt' ? '#kontakt' : href);
+
+// strony usług: FAQPage budowany z tej samej treści, którą widać na stronie
+const plainText = (h = '') => h.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+const faqSection = d?.kind === 'service' ? (d.sections ?? []).find((s: any) => s.type === 'faq') : null;
+const serviceSchema = faqSection
+  ? [...d.schema, {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqSection.items.map((f: any) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plainText(f.a) } })),
+    }]
+  : d?.schema;
 ---
-{type === 'page' && d.kind === 'city' ? (
+{type === 'page' && d.kind === 'service' ? (
+  <Base title={d.title} description={d.description} ogTitle={d.ogTitle} ogImage={d.ogImage} path={d.path} schema={serviceSchema} robots={d.robots}>
+    <ServicePage data={d} />
+  </Base>
+) : type === 'page' && d.kind === 'city' ? (
   <Base title={d.title} description={d.description} ogTitle={d.ogTitle} ogImage={d.ogImage} path={d.path} schema={d.schema} robots={d.robots}>
     <CityPage data={d} />
   </Base>

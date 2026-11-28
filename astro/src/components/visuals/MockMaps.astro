@@ -1,0 +1,81 @@
+---
+// Makieta wyników w Mapach Google (przykład, nie zrzut). Pierwsza pozycja to „Twoja firma”.
+import Icon from '../Icon.astro';
+
+interface Props { query?: string; trade?: string }
+const { query = 'mechanik w pobliżu', trade = 'Warsztat samochodowy' } = Astro.props;
+const others = [
+  { name: 'Firma konkurencyjna A', rating: '4,3', count: 18 },
+  { name: 'Firma konkurencyjna B', rating: '4,1', count: 9 },
+];
+---
+<figure class="mm">
+  <div class="mm__search" aria-hidden="true"><Icon name="search" size={18} /><span>{query}</span></div>
+  <div class="mm__map" aria-hidden="true">
+    <span class="mm__pin mm__pin--you"><Icon name="pin" size={30} /></span>
+    <span class="mm__pin mm__pin--a"><Icon name="pin" size={22} /></span>
+    <span class="mm__pin mm__pin--b"><Icon name="pin" size={22} /></span>
+  </div>
+  <ol class="mm__list">
+    <li class="mm__item mm__item--you">
+      <div>
+        <p class="mm__name">Twoja firma <span class="mm__tag">1.</span></p>
+        <p class="mm__meta"><strong>5,0</strong> <span class="mm__stars" aria-label="5 gwiazdek">{[1,2,3,4,5].map(() => <Icon name="star" size={13} />)}</span> (42) · {trade}</p>
+        <p class="mm__meta"><span class="mm__open">Otwarte</span> · Zamknięcie: 17:00</p>
+      </div>
+      <div class="mm__actions" aria-hidden="true">
+        <span><Icon name="phone" size={16} />Zadzwoń</span>
+        <span><Icon name="map" size={16} />Trasa</span>
+      </div>
+    </li>
+    {others.map((o) => (
+      <li class="mm__item">
+        <p class="mm__name">{o.name}</p>
+        <p class="mm__meta"><strong>{o.rating}</strong> ({o.count}) · {trade}</p>
+      </li>
+    ))}
+  </ol>
+  <figcaption>Przykład: tak klient z okolicy widzi Twoją firmę w Mapach.</figcaption>
+</figure>
+
+<style>
+  .mm {
+    margin: 0; padding: 14px; border-radius: var(--r-lg); background: var(--white);
+    border: 1px solid var(--line-light); box-shadow: 0 40px 80px -48px rgb(26 21 19 / 0.5);
+    color: var(--ink); max-width: 460px; width: 100%; justify-self: center;
+  }
+  .mm__search {
+    display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 999px;
+    background: var(--paper); font-size: 0.95rem; color: var(--ink-muted);
+  }
+  .mm__map {
+    position: relative; height: 150px; margin: 12px 0; border-radius: var(--r-md); overflow: hidden;
+    background:
+      linear-gradient(115deg, transparent 46%, rgb(255 255 255 / 0.9) 46% 50%, transparent 50%),
+      linear-gradient(20deg, transparent 60%, rgb(255 255 255 / 0.8) 60% 63%, transparent 63%),
+      repeating-linear-gradient(0deg, transparent 0 34px, rgb(26 21 19 / 0.05) 34px 35px),
+      repeating-linear-gradient(90deg, transparent 0 34px, rgb(26 21 19 / 0.05) 34px 35px),
+      #e9efe4;
+  }
+  .mm__pin { position: absolute; color: var(--ink-muted); }
+  .mm__pin :global(svg) { fill: currentColor; stroke: #fff; }
+  .mm__pin--you { left: 44%; top: 26%; color: var(--rose); }
+  .mm__pin--a { left: 18%; top: 58%; }
+  .mm__pin--b { left: 74%; top: 46%; }
+  .mm__list { display: grid; }
+  .mm__item { padding: 14px 8px; border-top: 1px solid var(--line-light); display: grid; gap: 4px; }
+  .mm__item--you { grid-template-columns: 1fr auto; align-items: center; gap: 12px; border-top: 0; background: rgb(225 29 72 / 0.06); border-radius: var(--r-sm); padding: 14px 12px; }
+  .mm__name { font-weight: 620; display: flex; align-items: center; gap: 8px; }
+  .mm__tag { font-size: var(--t-label); background: var(--rose); color: #fff; border-radius: 999px; padding: 1px 8px; }
+  .mm__meta { font-size: var(--t-small); color: var(--ink-muted); display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+  .mm__meta strong { color: var(--ink); font-weight: 600; }
+  .mm__stars { display: inline-flex; color: var(--amber); }
+  .mm__open { color: #15803d; font-weight: 560; }
+  .mm__actions { display: grid; gap: 6px; }
+  .mm__actions span {
+    display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px;
+    border: 1px solid var(--line-light); font-size: var(--t-label); font-weight: 560; color: var(--rose-strong); background: var(--white);
+  }
+  figcaption { margin-top: 10px; font-size: var(--t-label); color: var(--ink-muted); text-align: center; }
+  @media (max-width: 420px) { .mm__item--you { grid-template-columns: 1fr; } .mm__actions { display: flex; } }
+</style>

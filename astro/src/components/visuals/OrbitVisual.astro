@@ -1,0 +1,148 @@
+---
+// Grafika w hero stron usług: środek (firma klienta) i ikony kanałów krążące po orbitach.
+// Sam CSS: obroty orbit, pulsujące pierścienie, unoszące się kropki. Przy
+// prefers-reduced-motion wszystko stoi. Treść ikon jest dekoracyjna, opis daje `label`.
+import Icon from '../Icon.astro';
+
+interface Satellite { icon: string; label: string }
+interface Props {
+  center: { icon: string; label: string };
+  /** 3–6 ikon; rozkładane kolejno na orbitę wewnętrzną i zewnętrzną */
+  satellites: Satellite[];
+  /** opis grafiki dla czytników ekranu */
+  label: string;
+}
+const { center, satellites, label } = Astro.props;
+
+// dwie orbity: nieparzyste na wewnętrzną, parzyste na zewnętrzną
+const inner = satellites.filter((_, i) => i % 2 === 0);
+const outer = satellites.filter((_, i) => i % 2 === 1);
+const place = (list: Satellite[], offset: number) =>
+  list.map((s, i) => ({ ...s, angle: offset + (360 / list.length) * i }));
+const rings = [
+  { cls: 'orbit__ring--inner', items: place(inner, -90) },
+  { cls: 'orbit__ring--outer', items: place(outer, -30) },
+];
+
+// stałe pozycje kropek (bez losowania, żeby HTML był taki sam przy każdym buildzie)
+const dots = [
+  [8, 18, 0], [22, 82, 1.2], [38, 8, 2.4], [62, 92, 0.6], [78, 14, 1.8],
+  [90, 64, 3], [14, 52, 2.1], [50, 50, 3.6], [70, 40, 0.9], [30, 66, 2.7],
+];
+---
+<div class="orbit" role="img" aria-label={label}>
+  <span class="orbit__glow" aria-hidden="true"></span>
+  <span class="orbit__dots" aria-hidden="true">
+    {dots.map(([x, y, d]) => <i style={`--x:${x}%;--y:${y}%;--d:${d}s`}></i>)}
+  </span>
+  <span class="orbit__pulse" aria-hidden="true"></span>
+  <span class="orbit__pulse orbit__pulse--late" aria-hidden="true"></span>
+
+  {rings.map((r) => (
+    <span class:list={['orbit__ring', r.cls]} aria-hidden="true">
+      {r.items.map((s) => (
+        <span class="orbit__sat" style={`--a:${s.angle}deg`}>
+          <span class="orbit__chip">
+            <Icon name={s.icon} size={22} />
+            <span class="orbit__label">{s.label}</span>
+          </span>
+        </span>
+      ))}
+    </span>
+  ))}
+
+  <span class="orbit__center" aria-hidden="true">
+    <Icon name={center.icon} size={30} />
+    <span>{center.label}</span>
+  </span>
+</div>
+
+<style>
+  .orbit {
+    --size: min(520px, 88vw);
+    --r-in: calc(var(--size) * 0.29);
+    --r-out: calc(var(--size) * 0.45);
+    position: relative; width: var(--size); aspect-ratio: 1; margin-inline: auto;
+  }
+  .orbit__glow {
+    position: absolute; inset: 18%; border-radius: 50%;
+    background: radial-gradient(closest-side, rgb(225 29 72 / 0.22), transparent);
+    filter: blur(24px);
+  }
+
+  /* pierścienie: cienka linia, obraca się cała orbita razem z ikonami */
+  .orbit__ring {
+    position: absolute; left: 50%; top: 50%; border-radius: 50%;
+    border: 1px dashed rgb(225 29 72 / 0.32);
+    translate: -50% -50%;
+  }
+  .orbit__ring--inner { width: calc(var(--r-in) * 2); height: calc(var(--r-in) * 2); --r: var(--r-in); --t: 60s; }
+  .orbit__ring--outer { width: calc(var(--r-out) * 2); height: calc(var(--r-out) * 2); --r: var(--r-out); --t: 60s; border-style: solid; border-color: var(--line-light); }
+
+  /* ikona na orbicie: obrót do kąta, wysunięcie na promień, powrót do pionu */
+  .orbit__sat {
+    position: absolute; left: 50%; top: 50%; width: 0; height: 0;
+    transform: rotate(var(--a)) translateX(var(--r)) rotate(calc(-1 * var(--a)));
+  }
+  .orbit__chip {
+    position: absolute; translate: -50% -50%;
+    display: flex; align-items: center; gap: 8px; white-space: nowrap;
+    width: max-content; max-width: none; box-sizing: border-box;
+    padding: 9px 16px 9px 10px; border-radius: 999px;
+    background: var(--white); border: 1px solid var(--line-light);
+    box-shadow: 0 14px 30px -18px rgb(26 21 19 / 0.45);
+    font-size: var(--t-small); font-weight: 580; color: var(--ink);
+  }
+  .orbit__label { flex: none; display: block; white-space: nowrap; line-height: 1.2; }
+  .orbit__chip :global(svg) {
+    flex: none; width: 32px; height: 32px; padding: 6px; border-radius: 50%;
+    background: var(--rose-tint); color: var(--rose-strong);
+  }
+
+  .orbit__center {
+    position: absolute; left: 50%; top: 50%; translate: -50% -50%;
+    width: calc(var(--size) * 0.3); aspect-ratio: 1; border-radius: 50%;
+    display: grid; place-content: center; justify-items: center; gap: 6px; text-align: center;
+    background: var(--rose); color: #fff; font-weight: 640; font-size: clamp(0.85rem, 0.7rem + 0.5vw, 1.05rem); line-height: 1.15;
+    box-shadow: 0 0 0 10px rgb(225 29 72 / 0.12), 0 30px 60px -24px rgb(190 18 60 / 0.6);
+    padding: 12px;
+  }
+
+  .orbit__pulse {
+    position: absolute; left: 50%; top: 50%; translate: -50% -50%;
+    width: calc(var(--size) * 0.3); aspect-ratio: 1; border-radius: 50%;
+    border: 2px solid rgb(225 29 72 / 0.35); opacity: 0;
+  }
+
+  .orbit__dots i {
+    position: absolute; left: var(--x); top: var(--y); width: 6px; height: 6px; border-radius: 50%;
+    background: var(--rose); opacity: 0.35;
+  }
+
+  /* na wąskich ekranach same ikony, bez podpisów */
+  @media (max-width: 560px) {
+    .orbit__label { display: none; }
+    .orbit__chip { padding: 6px; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .orbit__ring { animation: orbit-spin var(--t) linear infinite; }
+    /* obie orbity w tym samym tempie, więc ikony nie zderzają się ze sobą;
+       ikony kręcą się w przeciwną stronę, żeby zostały w pionie */
+    .orbit__chip { animation: orbit-spin var(--t) linear infinite reverse; }
+    .orbit__pulse { animation: orbit-pulse 4s var(--ease) infinite; }
+    .orbit__pulse--late { animation-delay: 2s; }
+    .orbit__dots i { animation: orbit-float 6s ease-in-out var(--d) infinite; }
+    .orbit__center { animation: orbit-breathe 4s ease-in-out infinite; }
+  }
+  @keyframes orbit-spin { to { rotate: 360deg; } }
+  @keyframes orbit-pulse {
+    0% { opacity: 0.9; scale: 1; }
+    100% { opacity: 0; scale: 2.6; }
+  }
+  @keyframes orbit-float {
+    0%, 100% { translate: 0 0; opacity: 0.2; }
+    50% { translate: 0 -14px; opacity: 0.7; }
+  }
+  @keyframes orbit-breathe { 50% { scale: 1.04; } }
+</style>

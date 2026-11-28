@@ -1,0 +1,43 @@
+---
+// Wzór miesięcznego raportu: pokazuje układ i to, co mierzę, bez danych żadnego klienta.
+import Icon from '../Icon.astro';
+
+interface Props { title?: string; rows: string[] }
+const { title = 'Raport miesięczny', rows } = Astro.props;
+// kształt wykresu: tylko ilustracja trendu, bez osi i wartości
+const bars = [28, 34, 31, 40, 46, 44, 55, 61];
+---
+<figure class="mr">
+  <div class="mr__head">
+    <span class="mr__icon"><Icon name="report" size={20} /></span>
+    <div>
+      <p class="mr__title">{title}</p>
+      <p class="mr__sub">Wzór układu, bez danych klienta</p>
+    </div>
+  </div>
+  <div class="mr__chart" aria-hidden="true">
+    {bars.map((h) => <i style={`--h:${h}%`}></i>)}
+  </div>
+  <ul class="mr__rows">
+    {rows.map((r) => <li><Icon name="check" size={16} />{r}</li>)}
+  </ul>
+  <p class="mr__plan"><Icon name="list" size={16} />Na końcu: co zrobiłem i plan na następny miesiąc</p>
+</figure>
+
+<style>
+  .mr {
+    margin: 0; padding: clamp(20px, 2.4vw, 28px); border-radius: var(--r-lg); background: var(--white);
+    border: 1px solid var(--line-light); box-shadow: 0 40px 80px -48px rgb(26 21 19 / 0.5);
+    color: var(--ink); display: grid; gap: 20px; max-width: 480px; width: 100%; justify-self: center;
+  }
+  .mr__head { display: flex; align-items: center; gap: 12px; }
+  .mr__icon { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--rose-tint); color: var(--rose-strong); }
+  .mr__title { font-weight: 640; }
+  .mr__sub { font-size: var(--t-label); color: var(--ink-muted); }
+  .mr__chart { height: 120px; display: flex; align-items: flex-end; gap: 8px; padding: 12px; border-radius: var(--r-md); background: var(--paper); }
+  .mr__chart i { flex: 1; height: var(--h); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, var(--rose), rgb(225 29 72 / 0.45)); }
+  .mr__rows { display: grid; gap: 10px; }
+  .mr__rows li, .mr__plan { display: flex; gap: 10px; align-items: flex-start; font-size: 0.95rem; }
+  .mr__rows :global(svg), .mr__plan :global(svg) { flex: none; margin-top: 4px; color: var(--rose-strong); }
+  .mr__plan { padding-top: 14px; border-top: 1px solid var(--line-light); color: var(--ink-muted); }
+</style>

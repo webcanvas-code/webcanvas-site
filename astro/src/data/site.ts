@@ -89,7 +89,8 @@ export const pricingNote = 'Ceny netto, doliczam 23% VAT. Dokładną kwotę poda
 export const serviceLinks = [
   { label: 'Strony internetowe', href: '/tworzenie-stron-internetowych.html' },
   { label: 'Sklepy internetowe', href: '/tworzenie-sklepow-internetowych.html' },
-  { label: 'Pozycjonowanie SEO', href: '/pozycjonowanie-seo.html' },
+  { label: 'Pozycjonowanie stron', href: '/pozycjonowanie-stron.html' },
+  { label: 'Pozycjonowanie lokalne', href: '/pozycjonowanie-lokalne.html' },
   { label: 'Kampanie Google Ads', href: '/kampanie-google-ads.html' },
   { label: 'Kampanie Meta Ads', href: '/kampanie-meta-ads.html' },
   { label: 'Dla biur rachunkowych', href: '/program-partnerski.html' },

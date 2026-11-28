@@ -30,10 +30,11 @@ Ostatnia aktualizacja: 2026-11-28
 - [Strony internetowe Sompolno](https://web-canvas.pl/strony-internetowe-sompolno.html): Tworzenie stron www dla firm z Sompolna i okolic
 - [Tworzenie stron internetowych](https://web-canvas.pl/tworzenie-stron-internetowych.html): Oferta projektowania i wdrażania stron www dla firm
 - [Tworzenie sklepów internetowych](https://web-canvas.pl/tworzenie-sklepow-internetowych.html): Sklepy na WooCommerce z płatnościami, InPost, fakturami i Allegro
-- [Pozycjonowanie SEO](https://web-canvas.pl/pozycjonowanie-seo.html): Pozycjonowanie stron i SEO lokalne dla firm z Wielkopolski
+- [Pozycjonowanie stron](https://web-canvas.pl/pozycjonowanie-stron.html): Pozycjonowanie stron w Google dla firm z całej Polski: audyt, technika, treści, linki, widoczność w odpowiedziach AI
+- [Pozycjonowanie lokalne](https://web-canvas.pl/pozycjonowanie-lokalne.html): Wizytówka Google, Mapy Google, opinie, katalogi firm i frazy z nazwą miejscowości
 - [Pozycjonowanie stron Konin](https://web-canvas.pl/pozycjonowanie-stron-konin.html): SEO lokalne dla firm z Konina i powiatu konińskiego
-- [Kampanie Google Ads](https://web-canvas.pl/kampanie-google-ads.html): Prowadzenie kampanii Google Ads, także z kierowaniem lokalnym
-- [Kampanie Meta Ads](https://web-canvas.pl/kampanie-meta-ads.html): Reklamy Facebook Ads i Instagram Ads dla firm
+- [Kampanie Google Ads](https://web-canvas.pl/kampanie-google-ads.html): Kampanie w wyszukiwarce, Performance Max i remarketing, także z kierowaniem lokalnym
+- [Kampanie Meta Ads](https://web-canvas.pl/kampanie-meta-ads.html): Reklamy na Facebooku i Instagramie: pozyskiwanie kontaktów i wiadomości, sprzedaż, remarketing z katalogu, zasięg i rolki
 - [Program partnerski](https://web-canvas.pl/program-partnerski.html): Współpraca z biurami rachunkowymi
 
 ## Cennik (kwoty netto, + 23% VAT)
@@ -42,7 +43,7 @@ Ostatnia aktualizacja: 2026-11-28
 - Strona firmowa z panelem do edycji (Pakiet Unique): od 2 500 zł netto, realizacja 10–15 dni roboczych
 - Sklep internetowy (WooCommerce, płatności online): od 5 000 zł netto, realizacja 2–6 tygodni
 - Poprawki i rozwój istniejących stron: 200 zł/h netto
-- Obsługa kampanii Google Ads i Meta Ads: od 600 zł/mies. netto; pozycjonowanie SEO: od 800 zł/mies. netto
+- Obsługa kampanii Google Ads i Meta Ads: od 600 zł/mies. netto; pozycjonowanie lokalne (wizytówka Google, do 10 fraz z miejscowością): od 700 zł/mies. netto; pozycjonowanie stron: od 1 500 zł/mies. netto; jednorazowy audyt SEO: od 700 zł netto
 - Bezpłatna wycena: https://web-canvas.pl/wycena.html
 
 ## Realizacje

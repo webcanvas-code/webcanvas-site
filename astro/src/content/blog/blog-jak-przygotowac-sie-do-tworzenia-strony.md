@@ -195,7 +195,7 @@
  Jeśli prowadzisz firmę z kilkoma odrębnymi usługami, warto rozważyć osobne podstrony
  dla każdej z nich. To pomaga zarówno użytkownikom, jak i SEO. O tym, jak ważna
  jest struktura strony dla widoczności w Google, przeczytasz szerzej na naszej stronie
- o <a href="/pozycjonowanie-seo.html">pozycjonowaniu SEO</a>.
+ o <a href="/pozycjonowanie-stron.html">pozycjonowaniu SEO</a>.
  </p>
  <h2>6. Inspiracje i przykłady stron, które lubisz</h2>
  <p>

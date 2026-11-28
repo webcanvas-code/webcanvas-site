@@ -1,0 +1,53 @@
+---
+// Makieta reklamy na Instagramie (przykład, nie zrzut). Grafika to sam CSS.
+import Icon from '../Icon.astro';
+
+interface Props { account?: string; headline?: string; sub?: string; cta?: string; caption?: string }
+const {
+  account = 'twojafirma',
+  headline = 'Kuchnia na wymiar w 5 tygodni',
+  sub = 'Projekt gratis przy zamówieniu',
+  cta = 'Wyślij wiadomość',
+  caption = 'Zobacz, jak wyglądała metamorfoza kuchni pani Ani. Napisz, a przygotujemy projekt dla Ciebie.',
+} = Astro.props;
+---
+<figure class="mi">
+  <div class="mi__head">
+    <span class="mi__avatar" aria-hidden="true"></span>
+    <div><p class="mi__acc">{account}</p><p class="mi__spons">Sponsorowane</p></div>
+  </div>
+  <div class="mi__img">
+    <p class="mi__headline">{headline}</p>
+    <p class="mi__sub">{sub}</p>
+  </div>
+  <p class="mi__cta"><span>{cta}</span><Icon name="arrow" size={18} /></p>
+  <p class="mi__icons" aria-hidden="true"><Icon name="heart" size={22} /><Icon name="chat" size={22} /></p>
+  <p class="mi__caption"><strong>{account}</strong> {caption}</p>
+  <figcaption>Przykład: reklama w feedzie Instagrama.</figcaption>
+</figure>
+
+<style>
+  .mi {
+    margin: 0; padding: 0 0 14px; border-radius: var(--r-lg); background: var(--white); overflow: hidden;
+    border: 1px solid var(--line-light); box-shadow: 0 40px 80px -48px rgb(26 21 19 / 0.5);
+    color: var(--ink); max-width: 400px; width: 100%; justify-self: center;
+  }
+  .mi__head { display: flex; align-items: center; gap: 10px; padding: 12px 14px; }
+  .mi__avatar { width: 34px; height: 34px; border-radius: 50%; background: conic-gradient(from 200deg, #f59e0b, var(--rose), #a855f7, #f59e0b); padding: 2px; box-shadow: inset 0 0 0 3px var(--white); }
+  .mi__acc { font-weight: 620; font-size: 0.95rem; line-height: 1.2; }
+  .mi__spons { font-size: var(--t-label); color: var(--ink-muted); }
+  .mi__img {
+    aspect-ratio: 1; display: grid; align-content: end; gap: 6px; padding: 24px;
+    background:
+      radial-gradient(circle at 75% 25%, rgb(255 255 255 / 0.35), transparent 40%),
+      linear-gradient(150deg, #f7d9c4, #e9a38f 45%, var(--rose) 100%);
+    color: #fff;
+  }
+  .mi__headline { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); font-weight: 680; letter-spacing: -0.03em; line-height: 1.1; text-shadow: 0 2px 16px rgb(0 0 0 / 0.18); }
+  .mi__sub { font-weight: 560; }
+  .mi__cta { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; background: var(--rose); color: #fff; font-weight: 600; font-size: 0.95rem; }
+  .mi__icons { display: flex; gap: 14px; padding: 12px 14px 6px; }
+  .mi__caption { padding: 0 14px; font-size: 0.92rem; }
+  .mi__caption strong { font-weight: 620; }
+  figcaption { margin-top: 12px; font-size: var(--t-label); color: var(--ink-muted); text-align: center; }
+</style>

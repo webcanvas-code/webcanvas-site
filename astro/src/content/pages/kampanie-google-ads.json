@@ -1,8 +1,8 @@
 {
   "slug": "kampanie-google-ads",
-  "kind": "kampanie-google-ads",
+  "kind": "service",
   "title": "Kampanie Google Ads dla firm | Reklama w Google | WebCanvas",
-  "description": "Kampanie Google Ads dla firm z całej Polski. Konfiguracja, optymalizacja i miesięczne raportowanie. Płacisz za efekty, nie za obecność. Bezpłatna analiza konta.",
+  "description": "Kampanie Google Ads dla firm z całej Polski: wyszukiwarka, Performance Max i remarketing. Obsługa od 600 zł netto miesięcznie, bez prowizji od budżetu, konto zawsze Twoje. Bezpłatna analiza konta.",
   "ogTitle": "Kampanie Google Ads dla firm | Reklama w Google | WebCanvas",
   "ogImage": "/img/og-image.png",
   "path": "/kampanie-google-ads.html",
@@ -11,12 +11,20 @@
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Kampanie Google Ads",
-      "description": "Kompleksowa obsługa kampanii Google Ads dla firm: konfiguracja, optymalizacja słów kluczowych, zarządzanie budżetem i miesięczne raportowanie wyników.",
+      "serviceType": "Prowadzenie kampanii Google Ads",
+      "description": "Obsługa kampanii Google Ads dla firm: kampanie w sieci wyszukiwania, Performance Max i remarketing, konfiguracja pomiaru konwersji, optymalizacja słów kluczowych, zarządzanie budżetem i miesięczne raportowanie wyników.",
       "url": "https://web-canvas.pl/kampanie-google-ads.html",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "PLN",
+        "price": "600",
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "600", "priceCurrency": "PLN", "unitText": "miesiąc", "valueAddedTaxIncluded": false }
+      },
       "provider": {
         "@type": "ProfessionalService",
         "name": "WebCanvas",
         "url": "https://web-canvas.pl/",
+        "telephone": "+48 739 043 596",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Biele 126",
@@ -25,274 +33,313 @@
           "addressCountry": "PL"
         }
       },
-      "areaServed": {
-        "@type": "Country",
-        "name": "Polska"
-      }
+      "areaServed": { "@type": "Country", "name": "Polska" }
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Strona główna",
-          "item": "https://web-canvas.pl/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Kampanie Google Ads",
-          "item": "https://web-canvas.pl/kampanie-google-ads.html"
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Ile kosztuje reklama w Google Ads?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Koszty składają się z dwóch części: budżetu reklamowego (płatnego bezpośrednio do Google) i miesięcznej opłaty za obsługę. Budżet reklamowy ustalasz samodzielnie. Obsługa kampanii w WebCanvas zaczyna się od 600 zł netto miesięcznie. Minimalny rekomendowany budżet reklamowy to 1000 zł miesięcznie."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Kiedy pojawią się pierwsze wyniki kampanii Google Ads?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Reklamy w Google Ads są widoczne niemal od razu po uruchomieniu kampanii. Pierwsze kliknięcia i zapytania pojawiają się zazwyczaj w ciągu pierwszych dni. Optymalizacja kampanii i stabilne wyniki wymagają zazwyczaj 4 do 8 tygodni zbierania danych i dostosowywania ustawień."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Czy muszę mieć konto Google Ads?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Możemy założyć konto dla Ciebie lub pracować na istniejącym. Konto zawsze pozostaje Twoje, masz do niego pełny dostęp przez cały czas trwania współpracy i po jej zakończeniu."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Jaki budżet reklamowy jest potrzebny na start?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Minimalny rekomendowany budżet to 1000 zł miesięcznie. Przy niższych budżetach kampanie mają zbyt mało danych do skutecznej optymalizacji. Optymalny budżet zależy od branży, konkurencyjności słów kluczowych i celów kampanii."
-          }
-        }
+        { "@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://web-canvas.pl/" },
+        { "@type": "ListItem", "position": 2, "name": "Kampanie Google Ads", "item": "https://web-canvas.pl/kampanie-google-ads.html" }
       ]
     }
   ],
   "hero": {
     "crumbs": [
-      {
-        "label": "Strona główna",
-        "href": "/"
-      },
-      {
-        "label": "Kampanie Google Ads"
-      }
+      { "label": "Strona główna", "href": "/" },
+      { "label": "Kampanie Google Ads" }
     ],
     "h1": "Kampanie Google Ads dla firm",
     "accent": "Google Ads",
-    "badge": "Usługa",
-    "metaLine": "Dla firm z całej Polski",
     "lead": [
-      "\n Konfiguracja, optymalizacja i miesięczna obsługa kampanii reklamowych w Google.\n Twoje reklamy trafiają do osób, które w tej chwili szukają tego, co oferujesz.\n Każda złotówka budżetu jest rozliczana i widoczna w raporcie.\n "
+      "Konfiguracja, optymalizacja i miesięczna obsługa kampanii reklamowych w Google. Twoje reklamy trafiają do osób, które w tej chwili szukają tego, co oferujesz. Każda złotówka budżetu jest rozliczana i widoczna w raporcie."
+    ],
+    "bullets": [
+      "Pomiar telefonów i formularzy ustawiony przed startem",
+      "Stała opłata za obsługę, bez prowizji od budżetu",
+      "Konto reklamowe zawsze należy do Ciebie"
     ],
     "buttons": [
-      {
-        "label": "Bezpłatna analiza konta",
-        "href": "/#kontakt",
-        "primary": true
-      },
-      {
-        "label": "Zadzwoń: 739 043 596",
-        "href": "tel:+48739043596",
-        "primary": false
-      }
-    ]
+      { "label": "Bezpłatna analiza konta", "href": "/#kontakt", "primary": true },
+      { "label": "Zadzwoń: 739 043 596", "href": "tel:+48739043596", "primary": false }
+    ],
+    "visual": {
+      "kind": "orbit",
+      "label": "Grafika: Twoja reklama w środku, a wokół niej wyszukiwarka, kliknięcie, strona, telefon, formularz i raport, czyli droga od wyszukania do zapytania.",
+      "center": { "icon": "target", "label": "Twoja reklama" },
+      "satellites": [
+        { "icon": "search", "label": "Wyszukiwarka" },
+        { "icon": "phone", "label": "Telefon" },
+        { "icon": "cursor", "label": "Kliknięcie" },
+        { "icon": "mail", "label": "Zapytanie" },
+        { "icon": "browser", "label": "Strona" },
+        { "icon": "chart", "label": "Raport" }
+      ]
+    }
   },
   "sections": [
     {
-      "eyebrow": "Zakres usługi",
-      "h2": "Rodzaje kampanii Google Ads, które prowadzimy",
-      "intro": [
-        "Dobieramy typ kampanii do celu i branży klienta, nie odwrotnie."
+      "type": "problems",
+      "id": "problemy",
+      "eyebrow": "Skąd ten problem",
+      "h2": "Budżet znika, a <span class=\"accent\">telefon milczy</span>",
+      "intro": ["Google Ads łatwo uruchomić i równie łatwo przepalić na nim pieniądze. Najczęściej winne są trzy rzeczy."],
+      "items": [
+        {
+          "title": "Nikt nie mierzy zapytań",
+          "html": "<p>Konto pokazuje kliknięcia i wyświetlenia, ale nie wie, kto zadzwonił albo wysłał formularz. Google optymalizuje wtedy pod kliknięcia, a nie pod klientów.</p>",
+          "fix": "Zanim uruchomię reklamy, ustawiam pomiar telefonów i formularzy. Bez tego nie da się mądrze wydawać budżetu."
+        },
+        {
+          "title": "Reklamy na przypadkowe frazy",
+          "html": "<p>Reklama pokazuje się na „darmowe”, „praca”, „jak zrobić samemu”. Każde takie kliknięcie kosztuje, a nie przynosi klienta.</p>",
+          "fix": "Regularnie przeglądam wyszukiwane hasła i dopisuję wykluczenia. Budżet idzie na frazy, które sprzedają."
+        },
+        {
+          "title": "Kampania ustawiona i zostawiona",
+          "html": "<p>Ktoś założył konto rok temu, a od tamtej pory nikt go nie dotknął. Stawki, reklamy i ustawienia są takie, jak w dniu startu.</p>",
+          "fix": "Optymalizuję konto co miesiąc: stawki, reklamy, harmonogram i lokalizacje, a w raporcie widzisz, co zmieniłem."
+        }
+      ]
+    },
+    {
+      "type": "mock",
+      "id": "wyszukiwarka",
+      "eyebrow": "Jak to działa",
+      "h2": "Reklama pojawia się, <span class=\"accent\">gdy klient właśnie szuka</span>",
+      "before": "<p>Google Ads to jedyny kanał, w którym trafiasz do kogoś dokładnie w chwili, gdy wpisuje usługę, której potrzebuje. Płacisz za kliknięcie, a nie za samo wyświetlenie.</p>",
+      "points": [
+        { "icon": "search", "title": "Właściwe frazy", "html": "Wybieram hasła z intencją zakupu, na przykład „usługa + miasto” albo „cena”, i wykluczam te, które nie sprzedają." },
+        { "icon": "pin", "title": "Właściwe miejsce", "html": "Reklama pokazuje się tylko w miastach i promieniu, do którego naprawdę dojeżdżasz." },
+        { "icon": "phone", "title": "Szybki kontakt", "html": "Rozszerzenia z telefonem, linkami do cennika i realizacji, żeby klient mógł od razu zadzwonić." }
       ],
+      "mock": "searchAd"
+    },
+    {
+      "type": "areas",
+      "id": "rodzaje",
+      "eyebrow": "Zakres usługi",
+      "h2": "Rodzaje kampanii Google Ads, <span class=\"accent\">które prowadzę</span>",
+      "intro": ["Dobieram typ kampanii do celu i branży klienta, nie odwrotnie."],
+      "tabsLabel": "Rodzaje kampanii Google Ads",
       "items": [
         {
-          "title": "Kampanie w sieci wyszukiwania (Search)",
-          "html": "<p>Reklamy tekstowe wyświetlane w wynikach Google osobom, które w tej chwili wpisują frazy związane z Twoją ofertą. Najskuteczniejszy format dla firm nastawionych na pozyskiwanie zapytań i sprzedaż.</p>\n <p>Dla kogo: usługi, sklepy, firmy B2B i B2C szukające nowych klientów</p>"
+          "icon": "search",
+          "title": "Sieć wyszukiwania",
+          "html": "<p>Reklamy tekstowe wyświetlane w wynikach Google osobom, które w tej chwili wpisują frazy związane z Twoją ofertą. Najskuteczniejszy format dla firm nastawionych na pozyskiwanie zapytań i sprzedaż.</p>",
+          "lists": [
+            { "label": "Dla kogo", "items": ["Usługi lokalne: od hydraulika po kancelarię", "Firmy B2B szukające zapytań ofertowych", "Każda firma, której klienci wpisują usługę w Google"] },
+            { "label": "Jak prowadzę", "items": ["Osobne grupy reklam dla każdej usługi", "Lista wykluczeń aktualizowana na bieżąco", "Kilka wersji reklam i testy nagłówków"] }
+          ],
+          "care": "nie ustawiam szerokiego dopasowania bez pomiaru konwersji. To najszybszy sposób na przepalenie budżetu."
         },
         {
-          "title": "Kampanie w sieci reklamowej (Display)",
-          "html": "<p>Banery graficzne wyświetlane na milionach stron partnerskich Google. Skuteczne w budowaniu świadomości marki oraz remarketingu do osób, które odwiedziły Twoją stronę, ale nie podjęły działania.</p>\n <p>Dla kogo: remarketing, kampanie wizerunkowe, branże z długim procesem decyzyjnym</p>"
+          "icon": "sparkle",
+          "title": "Performance Max",
+          "html": "<p>Kampania, w której Google sam wybiera miejsca wyświetlania: wyszukiwarkę, YouTube, Gmail, Mapy i strony partnerskie. Działa dobrze, gdy ma dane o konwersjach i dobre materiały.</p>",
+          "lists": [
+            { "label": "Dla kogo", "items": ["Firmy, które mają już pomiar konwersji i pierwsze dane", "Gdy kampania w wyszukiwarce osiąga limit zasięgu"] },
+            { "label": "Jak prowadzę", "items": ["Przygotowuję teksty i grafiki do kampanii", "Wykluczam własną markę i nietrafione miejsca", "Porównuję wyniki z kampanią w wyszukiwarce"] }
+          ],
+          "care": "Performance Max bez pomiaru konwersji uczy się na byle czym. Dlatego zwykle startuję od wyszukiwarki, a PMax dokładam później."
         },
         {
-          "title": "Kampanie produktowe (Google Shopping)",
-          "html": "<p>Reklamy produktowe z zdjęciem, ceną i nazwą sklepu wyświetlane bezpośrednio w wynikach wyszukiwania. Najwyższa konwersja dla sklepów internetowych, bo klient widzi produkt zanim kliknie.</p>\n <p>Dla kogo: sklepy internetowe z katalogiem produktów</p>"
-        },
-        {
-          "title": "Reklamy wideo (YouTube Ads)",
-          "html": "<p>Reklamy wideo wyświetlane przed i w trakcie filmów na YouTube. Skuteczne w budowaniu zasięgu i świadomości marki przy relatywnie niskim koszcie dotarcia do szerokiej grupy odbiorców.</p>\n <p>Dla kogo: marki stawiające na wizerunek i budowanie zasięgu</p>"
+          "icon": "target",
+          "title": "Remarketing",
+          "html": "<p>Reklamy graficzne wyświetlane osobom, które odwiedziły Twoją stronę, ale nie podjęły działania. Przypominają o ofercie w sieci reklamowej Google, na stronach partnerskich i w aplikacjach.</p>",
+          "lists": [
+            { "label": "Dla kogo", "items": ["Branże z dłuższym czasem decyzji: budowa, meble, OZE", "Firmy z dużym ruchem na stronie, ale małą liczbą zapytań"] },
+            { "label": "Jak prowadzę", "items": ["Osobne listy dla odwiedzających cennik i kontakt", "Limit wyświetleń, żeby reklama nie męczyła", "Wykluczam osoby, które już wysłały zapytanie"] }
+          ],
+          "care": "remarketing wymaga zgody na pliki cookies. Ustawiam go zgodnie z trybem zgody Google, żeby był legalny i mierzalny."
         }
       ]
     },
     {
+      "type": "areas",
+      "id": "zestawy",
+      "eyebrow": "Od czego zacząć",
+      "h2": "Który zestaw kampanii <span class=\"accent\">pasuje do Twojej firmy</span>",
+      "intro": ["Nie każda firma potrzebuje od razu wszystkich kampanii. Tak zwykle układam start i kolejne kroki."],
+      "tabsLabel": "Zestawy kampanii dla rodzaju firmy",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Usługi lokalne",
+          "html": "<p>Firma, która obsługuje klientów w promieniu kilkudziesięciu kilometrów: instalator, warsztat, gabinet, firma remontowa.</p>",
+          "lists": [
+            { "label": "Na start", "items": ["Kampania w wyszukiwarce na „usługa + miasto”", "Rozszerzenie z telefonem i lokalizacją", "Pomiar połączeń i formularzy"] },
+            { "label": "Później", "items": ["Remarketing do osób, które oglądały cennik", "Performance Max, gdy jest już kilkadziesiąt zapytań miesięcznie"] }
+          ]
+        },
+        {
+          "icon": "briefcase",
+          "title": "Firma B2B",
+          "html": "<p>Firma, która sprzedaje innym firmom: producent, hurtownia, usługi dla biznesu. Mniej zapytań, ale każde jest warte więcej.</p>",
+          "lists": [
+            { "label": "Na start", "items": ["Wyszukiwarka na frazy produktowe i branżowe", "Osobne kampanie dla najważniejszych usług", "Pomiar formularza ofertowego"] },
+            { "label": "Później", "items": ["Remarketing na kilka tygodni po wizycie", "Testy Performance Max na najlepiej działających usługach"] }
+          ]
+        },
+        {
+          "icon": "megaphone",
+          "title": "Nowa firma",
+          "html": "<p>Firma bez historii w Google, bez opinii i z nową stroną. Trzeba szybko sprawdzić, które usługi i miasta przynoszą zapytania.</p>",
+          "lists": [
+            { "label": "Na start", "items": ["Wąska kampania w wyszukiwarce na 2–3 usługi", "Mały budżet testowy i dokładny pomiar"] },
+            { "label": "Później", "items": ["Rozszerzenie na kolejne usługi i miasta", "Remarketing i Performance Max, gdy będą dane"] }
+          ],
+          "care": "przy nowej firmie Google Ads dobrze łączyć z <a href=\"/pozycjonowanie-lokalne.html\">pozycjonowaniem lokalnym</a>. Reklama daje zapytania od razu, a wizytówka buduje widoczność na później."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "id": "roznica",
+      "eyebrow": "Różnica",
+      "h2": "Tak często wygląda obsługa, <span class=\"accent\">a tak pracuję ja</span>",
+      "rowHeads": true,
+      "columns": ["", "Często spotykane", "Ze mną"],
+      "rows": [
+        ["Pomiar", "Kliknięcia i wyświetlenia", "Telefony i formularze ustawione przed pierwszą złotówką"],
+        ["Rozliczenie", "Procent od wydanego budżetu", "Stała opłata za obsługę, budżet w całości na reklamy"],
+        ["Konto", "Na agencję, znika po rozstaniu", "Twoje od pierwszego dnia, zostaje po zakończeniu współpracy"],
+        ["Frazy", "Szerokie dopasowanie bez wykluczeń", "Regularny przegląd wyszukiwanych haseł i wykluczenia"],
+        ["Raport", "Tabela z liczbami bez komentarza", "Koszt pozyskania zapytania, co zmieniłem i plan na kolejny miesiąc"]
+      ]
+    },
+    {
+      "type": "setup",
+      "id": "zakres-obslugi",
       "eyebrow": "Zakres obsługi",
-      "h2": "Co wchodzi w miesięczną obsługę Google Ads",
-      "intro": [],
+      "h2": "Co wchodzi w <span class=\"accent\">miesięczną obsługę Google Ads</span>",
       "items": [
-        {
-          "title": "Konfiguracja i struktura konta",
-          "html": "<p>Budujemy kampanie z przemyślaną strukturą grup reklam i słów kluczowych. Dobrze zorganizowane konto obniża koszty kliknięć i ułatwia późniejszą optymalizację.</p>"
-        },
-        {
-          "title": "Dobór słów kluczowych",
-          "html": "<p>Analizujemy frazy z realnym potencjałem zakupowym i wykluczamy te, które generują niepotrzebny ruch. Regularnie rozbudowujemy listę słów kluczowych i fraz wykluczających.</p>"
-        },
-        {
-          "title": "Tworzenie i testowanie reklam",
-          "html": "<p>Piszemy teksty reklam i testujemy różne warianty nagłówków i opisów. Wygrywające wersje zostają, słabsze są zastępowane nowymi. Dzięki temu skuteczność kampanii rośnie z miesiąca na miesiąc.</p>"
-        },
-        {
-          "title": "Zarządzanie stawkami i budżetem",
-          "html": "<p>Monitorujemy stawki za kliknięcia i dostosowujemy je do wyników. Pilnujemy, żeby budżet był wydawany na frazy, które przynoszą konwersje, a nie tylko kliknięcia bez efektu.</p>"
-        },
-        {
-          "title": "Optymalizacja strony docelowej",
-          "html": "<p>Kampania jest tak skuteczna jak strona, na którą trafia ruch. Doradzamy w zakresie poprawek landing page i formularza kontaktowego, żeby więcej kliknięć zamieniało się w zapytania.</p>"
-        },
-        {
-          "title": "Miesięczne raportowanie",
-          "html": "<p>Co miesiąc dostajesz raport z wynikami kampanii: wydatki, kliknięcia, konwersje, koszt pozyskania zapytania i plan działań na kolejny miesiąc. Wiesz dokładnie na co idzie każda złotówka budżetu.</p>"
-        }
+        { "icon": "app", "tag": "Na start", "title": "Konfiguracja i struktura konta", "html": "<p>Buduję kampanie z przemyślaną strukturą grup reklam i słów kluczowych. Dobrze zorganizowane konto obniża koszty kliknięć i ułatwia późniejszą optymalizację.</p>" },
+        { "icon": "chart", "tag": "Na start", "title": "Pomiar konwersji", "html": "<p>Ustawiam śledzenie formularzy i kliknięć w telefon w Google Ads i Google Analytics 4. Bez mierzenia konwersji nie ma możliwości skutecznej optymalizacji.</p>" },
+        { "icon": "search", "tag": "Co miesiąc", "title": "Dobór słów kluczowych", "html": "<p>Analizuję frazy z realnym potencjałem zakupowym i wykluczam te, które generują niepotrzebny ruch. Regularnie rozbudowuję listę słów kluczowych i fraz wykluczających.</p>" },
+        { "icon": "pen", "tag": "Co miesiąc", "title": "Tworzenie i testowanie reklam", "html": "<p>Piszę teksty reklam i testuję różne warianty nagłówków i opisów. Wygrywające wersje zostają, słabsze są zastępowane nowymi. Dzięki temu skuteczność kampanii rośnie z miesiąca na miesiąc.</p>" },
+        { "icon": "target", "tag": "Co miesiąc", "title": "Stawki i budżet", "html": "<p>Monitoruję stawki za kliknięcia i dostosowuję je do wyników. Pilnuję, żeby budżet był wydawany na frazy, które przynoszą konwersje, a nie tylko kliknięcia bez efektu.</p>" },
+        { "icon": "browser", "tag": "W razie potrzeby", "title": "Strona docelowa", "html": "<p>Kampania jest tak skuteczna jak strona, na którą trafia ruch. Doradzam w zakresie poprawek landing page i formularza kontaktowego, żeby więcej kliknięć zamieniało się w zapytania. Mogę też <a href=\"/tworzenie-stron-internetowych.html\">zrobić landing page</a>.</p>" }
       ]
     },
     {
-      "eyebrow": "Jak pracujemy",
-      "h2": "Proces współpracy Google Ads krok po kroku",
-      "intro": [],
+      "type": "mock",
+      "id": "raport",
+      "flip": true,
+      "eyebrow": "Raport",
+      "h2": "Wiesz, <span class=\"accent\">na co idzie każda złotówka</span>",
+      "before": "<p>Co miesiąc dostajesz raport z wynikami kampanii: wydatki, kliknięcia, konwersje, koszt pozyskania zapytania i plan działań na kolejny miesiąc. Wiesz dokładnie, na co idzie każda złotówka budżetu.</p><p>Opłata za obsługę to koszt mojej pracy. Budżet reklamowy płacisz osobno, bezpośrednio do Google. Konto zawsze pozostaje Twoje.</p>",
+      "mock": "report",
+      "mockProps": {
+        "title": "Raport: kampanie Google Ads",
+        "rows": ["Wydatki i kliknięcia w każdej kampanii", "Telefony i formularze z reklam", "Koszt pozyskania jednego zapytania", "Frazy, które wykluczyłem, i nowe reklamy", "Plan zmian na następny miesiąc"]
+      }
+    },
+    {
+      "type": "expect",
+      "id": "efekty",
+      "eyebrow": "Czego się spodziewać",
+      "h2": "Kiedy pojawią się <span class=\"accent\">pierwsze wyniki?</span>",
       "items": [
-        {
-          "title": "Analiza i strategia",
-          "html": "<p>Analizujemy Twoją branżę, konkurencję i istniejące konto (jeśli masz). Ustalamy cele kampanii, grupę docelową i strukturę konta przed wydaniem pierwszej złotówki.</p>"
-        },
-        {
-          "title": "Konfiguracja kampanii",
-          "html": "<p>Budujemy kampanie, grupy reklam, tworzymy teksty i konfigurujemy śledzenie konwersji. Bez mierzenia konwersji nie ma możliwości skutecznej optymalizacji.</p>"
-        },
-        {
-          "title": "Optymalizacja",
-          "html": "<p>Po zebraniu pierwszych danych optymalizujemy stawki, wykluczamy nieefektywne frazy, testujemy nowe reklamy i dostosowujemy kampanie do rzeczywistych wyników.</p>"
-        },
-        {
-          "title": "Raport i planowanie",
-          "html": "<p>Co miesiąc omawiamy wyniki i planujemy kolejne kroki. Strategia kampanii ewoluuje razem z danymi, a nie pozostaje zamrożona na poziomie z dnia startu.</p>"
-        }
+        { "when": "Dni 1–3", "title": "Start", "html": "Reklamy są widoczne niemal od razu po uruchomieniu i zatwierdzeniu przez Google." },
+        { "when": "1–2 tyg.", "title": "Pierwsze zapytania", "html": "Pierwsze kliknięcia i zapytania pojawiają się zazwyczaj w ciągu pierwszych dni, a po dwóch tygodniach widać, które frazy działają." },
+        { "when": "4–8 tyg.", "title": "Optymalizacja", "html": "Skuteczna optymalizacja i stabilne wyniki wymagają 4 do 8 tygodni zbierania danych." },
+        { "when": "3. mies. +", "title": "Stabilny koszt zapytania", "html": "Konto ma dane, wiadomo ile kosztuje jedno zapytanie i można rozważyć większy budżet albo kolejne kampanie." }
       ]
     },
     {
+      "type": "pricing",
+      "id": "cennik",
       "eyebrow": "Inwestycja",
       "h2": "Ile kosztuje obsługa kampanii Google Ads?",
-      "intro": [
-        "Opłata za obsługę to koszt naszej pracy. Budżet reklamowy płacisz osobno, bezpośrednio do Google. Konto zawsze pozostaje Twoje."
-      ],
+      "intro": ["Opłata za obsługę to koszt mojej pracy. Budżet reklamowy płacisz osobno, bezpośrednio do Google. Konto zawsze pozostaje Twoje."],
       "items": [
         {
-          "price": {
-            "featured": false,
-            "note": "Dla firm stawiających pierwsze kroki w Google Ads.",
-            "amount": "od 600",
-            "unit": "PLN / mies. netto",
-            "list": [
-              "1 kampania Search",
-              "Konfiguracja i śledzenie konwersji",
-              "Miesięczna optymalizacja",
-              "Miesięczny raport"
-            ],
-            "cta": "Zapytaj o wycenę"
-          },
-          "title": "Start",
-          "html": "<p>Dla firm stawiających pierwsze kroki w Google Ads.</p>\n od 600\n PLN / mies. netto\n <p>+ budżet reklamowy min. 1000 PLN / mies.</p>\n <ul>\n <li> 1 kampania Search</li>\n <li> Konfiguracja i śledzenie konwersji</li>\n <li> Miesięczna optymalizacja</li>\n <li> Miesięczny raport</li>\n </ul>\n Zapytaj o wycenę",
-          "href": "/#kontakt"
+          "name": "Start",
+          "note": "Abonament miesięczny",
+          "who": "Dla firm stawiających pierwsze kroki w Google Ads.",
+          "amount": "od 600 zł",
+          "unit": "netto / mies.",
+          "items": ["1 kampania w sieci wyszukiwania", "Konfiguracja i śledzenie konwersji", "Miesięczna optymalizacja", "Miesięczny raport"],
+          "cta": "Zapytaj o wycenę",
+          "featured": false
         },
         {
-          "price": {
-            "featured": true,
-            "note": "Dla firm chcących maksymalizować wyniki kampanii.",
-            "amount": "od 1200",
-            "unit": "PLN / mies. netto",
-            "list": [
-              "Do 3 kampanii (Search, Display, Remarketing)",
-              "Testy A/B reklam",
-              "Optymalizacja strony docelowej",
-              "Raport z omówieniem wyników"
-            ],
-            "cta": "Zapytaj o wycenę"
-          },
-          "title": "Rozwój",
-          "html": "Polecany\n <p>Dla firm chcących maksymalizować wyniki kampanii.</p>\n od 1200\n PLN / mies. netto\n <p>+ budżet reklamowy min. 2000 PLN / mies.</p>\n <ul>\n <li> Do 3 kampanii (Search, Display, Remarketing)</li>\n <li> Testy A/B reklam</li>\n <li> Optymalizacja strony docelowej</li>\n <li> Raport z omówieniem wyników</li>\n </ul>\n Zapytaj o wycenę",
-          "href": "/#kontakt"
+          "name": "Rozwój",
+          "note": "Abonament miesięczny",
+          "who": "Dla firm chcących maksymalizować wyniki kampanii.",
+          "amount": "od 1 200 zł",
+          "unit": "netto / mies.",
+          "items": ["Do 3 kampanii (wyszukiwarka, Performance Max, remarketing)", "Testy A/B reklam", "Optymalizacja strony docelowej", "Raport z omówieniem wyników"],
+          "cta": "Zapytaj o wycenę",
+          "featured": true
         },
         {
-          "price": {
-            "featured": false,
-            "note": "Dla firm z dużym budżetem reklamowym i wieloma kampaniami.",
-            "amount": "od 2000",
-            "unit": "PLN / mies. netto",
-            "list": [
-              "Nieograniczona liczba kampanii",
-              "Google Shopping i YouTube Ads",
-              "Dedykowany opiekun konta",
-              "Raport + call strategiczny co miesiąc"
-            ],
-            "cta": "Zapytaj o wycenę"
-          },
-          "title": "Zaawansowany",
-          "html": "<p>Dla firm z dużym budżetem reklamowym i wieloma kampaniami.</p>\n od 2000\n PLN / mies. netto\n <p>+ budżet reklamowy min. 5000 PLN / mies.</p>\n <ul>\n <li> Nieograniczona liczba kampanii</li>\n <li> Google Shopping i YouTube Ads</li>\n <li> Dedykowany opiekun konta</li>\n <li> Raport + call strategiczny co miesiąc</li>\n </ul>\n Zapytaj o wycenę",
-          "href": "/#kontakt"
+          "name": "Zaawansowany",
+          "note": "Abonament miesięczny",
+          "who": "Dla firm z dużym budżetem reklamowym i wieloma kampaniami.",
+          "amount": "od 2 000 zł",
+          "unit": "netto / mies.",
+          "items": ["Nieograniczona liczba kampanii", "Performance Max i rozbudowany remarketing", "Stały, bezpośredni kontakt ze mną", "Raport + call strategiczny co miesiąc"],
+          "cta": "Zapytaj o wycenę",
+          "featured": false
         }
       ],
-      "after": "<p><strong>Ważne:</strong> Budżet reklamowy trafia bezpośrednio na Twoje konto Google Ads. Nie pobieramy prowizji od wydanego budżetu. Konto Google Ads jest zawsze Twoje i masz do niego pełny dostęp przez cały czas.</p>"
+      "note": "Ceny netto, doliczam 23% VAT. Minimalny rekomendowany budżet reklamowy to 1000 zł miesięcznie, płatny bezpośrednio do Google."
     },
     {
-      "eyebrow": "Pytania",
-      "h2": "Najczęstsze pytania o kampanie Google Ads",
-      "intro": [],
+      "type": "timeline",
+      "id": "jak-pracuje",
+      "eyebrow": "Jak pracuję",
+      "h2": "Proces współpracy Google Ads <span class=\"accent\">krok po kroku</span>",
       "items": [
-        {
-          "title": "Ile kosztuje reklama w Google Ads?",
-          "html": "<p>Koszty składają się z dwóch części: budżetu reklamowego płatnego bezpośrednio do Google i miesięcznej opłaty za obsługę od 600 zł netto. Minimalny rekomendowany budżet reklamowy to 1000 zł miesięcznie. Całkowity koszt ustalamy po analizie branży i celów kampanii.</p>"
-        },
-        {
-          "title": "Kiedy pojawią się pierwsze wyniki kampanii?",
-          "html": "<p>Reklamy są widoczne niemal od razu po uruchomieniu. Pierwsze kliknięcia i zapytania pojawiają się zazwyczaj w ciągu pierwszych dni. Skuteczna optymalizacja i stabilne wyniki wymagają 4 do 8 tygodni zbierania danych.</p>"
-        },
-        {
-          "title": "Czy muszę mieć konto Google Ads?",
-          "html": "<p>Możemy założyć konto dla Ciebie lub pracować na istniejącym. Konto zawsze pozostaje Twoje i masz do niego pełny dostęp przez cały czas trwania współpracy i po jej zakończeniu.</p>"
-        },
-        {
-          "title": "Czy pobieracie prowizję od wydanego budżetu?",
-          "html": "<p>Nie. Rozliczamy się stałą miesięczną kwotą za obsługę. Budżet reklamowy trafia w całości na Twoje konto Google Ads i jest wydawany na reklamy.</p>"
-        },
-        {
-          "title": "Czy prowadzicie kampanie dla firm spoza Konina?",
-          "html": "<p>Tak, obsługujemy firmy z całej Polski. Całą współpracę prowadzimy zdalnie. Lokalizacja klienta nie ma znaczenia dla jakości i zakresu działań.</p>"
-        }
+        { "title": "Analiza i strategia", "time": "1–3 dni", "html": "<p>Analizuję Twoją branżę, konkurencję i istniejące konto (jeśli masz). Ustalamy cele kampanii, grupę docelową i strukturę konta przed wydaniem pierwszej złotówki.</p>" },
+        { "title": "Konfiguracja kampanii", "time": "około tygodnia", "html": "<p>Buduję kampanie, grupy reklam, tworzę teksty i konfiguruję śledzenie konwersji. Bez mierzenia konwersji nie ma możliwości skutecznej optymalizacji.</p>" },
+        { "title": "Optymalizacja", "time": "pierwsze 4–8 tygodni", "html": "<p>Po zebraniu pierwszych danych optymalizuję stawki, wykluczam nieefektywne frazy, testuję nowe reklamy i dostosowuję kampanie do rzeczywistych wyników.</p>" },
+        { "title": "Raport i planowanie", "time": "co miesiąc", "html": "<p>Co miesiąc omawiamy wyniki i planujemy kolejne kroki. Strategia kampanii ewoluuje razem z danymi, a nie pozostaje zamrożona na poziomie z dnia startu.</p>" }
       ]
     },
     {
-      "eyebrow": "Kolejny krok",
-      "h2": "Zacznijmy od bezpłatnej analizy konta",
-      "intro": [],
-      "before": "<p>\n Masz już konto Google Ads i chcesz sprawdzić, czy jest dobrze skonfigurowane? Przeprowadzimy bezpłatną analizę i wskażemy co można poprawić. Nie masz jeszcze konta? Opowiemy jak zacząć.\n </p>\n<a href=\"/#kontakt\">\n Zamów bezpłatną analizę\n </a>\n <a href=\"/pozycjonowanie-seo.html\">\n Zobacz też ofertę SEO\n </a>"
+      "type": "reviews",
+      "id": "opinie",
+      "eyebrow": "Opinie",
+      "h2": "Co mówią <span class=\"accent\">klienci</span>",
+      "limit": 3,
+      "note": "Opinie dotyczą głównie stron internetowych, które dla tych firm zrobiłem."
+    },
+    {
+      "type": "faq",
+      "id": "pytania",
+      "eyebrow": "Pytania",
+      "h2": "Najczęstsze pytania o kampanie Google Ads",
+      "items": [
+        { "q": "Ile kosztuje reklama w Google Ads?", "a": "<p>Koszty składają się z dwóch części: budżetu reklamowego płatnego bezpośrednio do Google i miesięcznej opłaty za obsługę od 600 zł netto. Minimalny rekomendowany budżet reklamowy to 1000 zł miesięcznie. Całkowity koszt ustalamy po analizie branży i celów kampanii.</p>" },
+        { "q": "Kiedy pojawią się pierwsze wyniki kampanii?", "a": "<p>Reklamy są widoczne niemal od razu po uruchomieniu. Pierwsze kliknięcia i zapytania pojawiają się zazwyczaj w ciągu pierwszych dni. Skuteczna optymalizacja i stabilne wyniki wymagają 4 do 8 tygodni zbierania danych.</p>" },
+        { "q": "Jakie kampanie Google Ads prowadzisz?", "a": "<p>Kampanie w sieci wyszukiwania, Performance Max i remarketing. Dla większości lokalnych firm i firm B2B ten zestaw w zupełności wystarcza: wyszukiwarka zbiera zapytania, remarketing przypomina o ofercie, a Performance Max poszerza zasięg, gdy konto ma już dane.</p>" },
+        { "q": "Dlaczego pomiar konwersji ustawiasz przed startem?", "a": "<p>Bo Google uczy się na tym, co mierzysz. Jeśli mierzy tylko kliknięcia, będzie szukać ludzi, którzy klikają, a nie tych, którzy dzwonią. Pomiar telefonów i formularzy to podstawa, żeby budżet szedł na klientów.</p>" },
+        { "q": "Czy muszę mieć konto Google Ads?", "a": "<p>Mogę założyć konto dla Ciebie lub pracować na istniejącym. Konto zawsze pozostaje Twoje i masz do niego pełny dostęp przez cały czas trwania współpracy i po jej zakończeniu.</p>" },
+        { "q": "Czy pobierasz prowizję od wydanego budżetu?", "a": "<p>Nie. Rozliczamy się stałą miesięczną kwotą za obsługę. Budżet reklamowy trafia w całości na Twoje konto Google Ads i jest wydawany na reklamy.</p>" },
+        { "q": "Czy reklama może pokazywać się tylko w moim mieście?", "a": "<p>Tak. Ustawiam lokalizację na konkretne miasta albo promień wokół firmy i wykluczam miejsca, do których nie dojeżdżasz. Dla lokalnych firm to jedno z najważniejszych ustawień.</p>" },
+        { "q": "Ktoś już prowadzi moje kampanie. Możesz je sprawdzić?", "a": "<p>Tak. Zrobię bezpłatną analizę konta i powiem, co działa, a co warto poprawić. Nie musisz od razu zmieniać osoby, która prowadzi kampanie.</p>" },
+        { "q": "Czy podpisujemy umowę na rok?", "a": "<p>Nie. Rozliczamy się co miesiąc i możesz zrezygnować w dowolnym momencie. Konto i wszystkie kampanie zostają u Ciebie.</p>" },
+        { "q": "Czy prowadzisz kampanie dla firm spoza Konina?", "a": "<p>Tak, obsługuję firmy z całej Polski. Całą współpracę prowadzę zdalnie. Lokalizacja klienta nie ma znaczenia dla jakości i zakresu działań.</p>" }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "wiecej",
+      "eyebrow": "Więcej",
+      "h2": "Połącz Google Ads z innymi kanałami",
+      "items": [
+        { "tag": "Usługa", "title": "Kampanie Meta Ads", "text": "Reklamy na Facebooku i Instagramie, które docierają do klientów, zanim zaczną szukać.", "href": "/kampanie-meta-ads.html", "more": "Zobacz ofertę" },
+        { "tag": "Usługa", "title": "Pozycjonowanie lokalne", "text": "Wizytówka Google i Mapy: widoczność, za którą nie płacisz za każde kliknięcie.", "href": "/pozycjonowanie-lokalne.html", "more": "Zobacz ofertę" },
+        { "tag": "Usługa", "title": "Pozycjonowanie stron", "text": "Stały ruch z Google na frazy bez nazwy miasta, dla firm działających w całej Polsce.", "href": "/pozycjonowanie-stron.html", "more": "Zobacz ofertę" },
+        { "tag": "Poradnik", "title": "Jak mierzyć skuteczność strony?", "text": "Google Analytics 4, Search Console i konwersje w praktyce.", "href": "/blog-jak-mierzyc-skutecznosc-strony-internetowej.html" }
+      ]
+    },
+    {
+      "type": "cta",
+      "h2": "Zacznijmy od bezpłatnej analizy konta"
     }
   ]
 }

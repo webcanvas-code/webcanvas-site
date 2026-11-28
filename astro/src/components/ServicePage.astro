@@ -1,0 +1,668 @@
+---
+// Strona usługi (kind: "service"): pozycjonowanie, kampanie, tworzenie stron.
+// Treść w src/content/pages/<slug>.json. Każda sekcja ma pole `type`, kolejność ustala JSON.
+// Typy: problems, areas, mock, anatomy, work, compare, setup, expect, pricing, timeline, reviews, faq, links, cta.
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import Faq from './Faq.astro';
+import PlanCard from './PlanCard.astro';
+import ContactSection from './ContactSection.astro';
+import OrbitVisual from './visuals/OrbitVisual.astro';
+import MockMaps from './visuals/MockMaps.astro';
+import MockReport from './visuals/MockReport.astro';
+import MockSerp from './visuals/MockSerp.astro';
+import MockSearchAd from './visuals/MockSearchAd.astro';
+import MockInstaPost from './visuals/MockInstaPost.astro';
+import MockAnatomy from './visuals/MockAnatomy.astro';
+import HeroBrowser from './visuals/HeroBrowser.astro';
+import { projects } from '../data/projects';
+import { company, reviews, webPlans, hourlyRate, pricingNote } from '../data/site';
+
+interface Props { data: any }
+const { data: d } = Astro.props;
+const hero = d.hero;
+const sections: any[] = d.sections ?? [];
+
+const mocks: Record<string, any> = { maps: MockMaps, report: MockReport, serp: MockSerp, searchAd: MockSearchAd, insta: MockInstaPost };
+
+// H1 z wyróżnionym fragmentem
+const h1: string = hero.h1;
+const accent: string | undefined = hero.accent;
+let h1Parts: { text: string; accent?: boolean }[] = [{ text: h1 }];
+if (accent && h1.includes(accent) && accent !== h1) {
+  const i = h1.indexOf(accent);
+  h1Parts = [{ text: h1.slice(0, i) }, { text: accent, accent: true }, { text: h1.slice(i + accent.length) }].filter((p) => p.text);
+}
+const buttons = (hero.buttons ?? []).map((b: any) => ({ ...b, href: b.href === '/#kontakt' ? '#kontakt' : b.href }));
+const crumbs: { label: string; href?: string }[] = hero.crumbs ?? [];
+const initials = (name: string) => name.split(' ').map((w) => w[0]).join('').slice(0, 2);
+
+// tła: krem / biel na przemian, cennik ciemny
+let paper = true;
+const tone = () => ((paper = !paper) ? 'section--paper' : 'section--white');
+const id = (s: any, i: number) => s.id ?? `s${i}`;
+---
+<!-- HERO -->
+<section class="s-hero" aria-labelledby="s-hero-h">
+  <div class="wrap s-hero__grid">
+    <div class="s-hero__text" data-enter>
+      {crumbs.length > 0 && (
+        <nav class="crumbs" aria-label="Okruszki">
+          <ol>
+            {crumbs.map((c, i) => (
+              <li>{c.href && i < crumbs.length - 1 ? <a href={c.href}>{c.label}</a> : <span aria-current="page">{c.label}</span>}</li>
+            ))}
+          </ol>
+        </nav>
+      )}
+      <h1 id="s-hero-h">{h1Parts.map((p) => (p.accent ? <span>{p.text}</span> : p.text))}</h1>
+      {(hero.lead ?? []).map((l: string) => <p class="s-hero__lead" set:html={l} />)}
+      {hero.bullets?.length > 0 && (
+        <ul class="s-hero__bullets">
+          {hero.bullets.map((b: string) => <li><Icon name="check" size={18} /><span set:html={b} /></li>)}
+        </ul>
+      )}
+      <div class="btn-row s-hero__btns">
+        {buttons.map((b: any) => (
+          <a class:list={['btn', b.primary ? 'btn--primary' : 'btn--ghost']} href={b.href}>{b.label}{b.primary && <Icon name="arrow" />}</a>
+        ))}
+      </div>
+      <p class="s-hero__rating">
+        <a href={company.googleReviews} target="_blank" rel="noopener">
+          <span class="stars" aria-hidden="true">{[1,2,3,4,5].map(() => <Icon name="star" size={15} />)}</span>
+          <strong>{company.rating}</strong> w Google · {company.reviewCount} opinii
+        </a>
+      </p>
+    </div>
+    <div class="s-hero__visual">
+      {hero.visual?.kind === 'orbit' && <OrbitVisual center={hero.visual.center} satellites={hero.visual.satellites} label={hero.visual.label} />}
+      {hero.visual?.kind === 'browser' && <HeroBrowser {...(hero.visual.props ?? {})} />}
+    </div>
+  </div>
+</section>
+
+{sections.map((s, i) => {
+  const t = s.type;
+  const head = (solo = false) => (
+    <div class:list={['sec-head', { 'sec-head--solo': solo || !(s.intro ?? []).length }]}>
+      <div>
+        {s.eyebrow && <p class="eyebrow">{s.eyebrow}</p>}
+        <h2 class="h2" id={`${id(s, i)}-h`} set:html={s.h2} />
+      </div>
+      {!solo && (s.intro ?? []).length > 0 && <div class="lead">{s.intro.map((p: string) => <p set:html={p} />)}</div>}
+    </div>
+  );
+
+  if (t === 'cta') return <ContactSection heading={s.h2} />;
+
+  if (t === 'pricing') {
+    return (
+      <section class="section section--dark" id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap">
+          {head()}
+          <ul class="s-plans">
+            {s.plans === 'web'
+              ? webPlans.map((p) => <PlanCard name={p.name} note={p.note} who={p.who} amount={p.amount} unit={p.unit} time={p.time} items={p.items} cta={p.cta} href="/wycena.html" featured={p.featured} />)
+              : s.items.map((p: any) => <PlanCard name={p.name} note={p.note} who={p.who} amount={p.amount} unit={p.unit} time={p.time} items={p.items} cta={p.cta} href={p.href ?? '#kontakt'} featured={p.featured} />)}
+            {s.aside && (
+              <li class="s-plans__aside">
+                <h3>{s.aside.title}</h3>
+                <div class="prose" set:html={s.aside.html} />
+                {s.aside.href && <a class="link" href={s.aside.href}>{s.aside.cta} <Icon name="arrow" /></a>}
+              </li>
+            )}
+          </ul>
+          <p class="s-plans__extra">{s.plans === 'web' ? <>{hourlyRate.label}: <strong>{hourlyRate.amount}</strong>. </> : null}{s.note ?? pricingNote}</p>
+        </div>
+      </section>
+    );
+  }
+
+  const cls = ['section', tone(), 'on-light'];
+
+  if (t === 'problems') {
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap">
+          {head()}
+          <ul class="s-problems">
+            {s.items.map((it: any) => (
+              <li class="s-problem">
+                <h3>{it.title}</h3>
+                <div class="s-problem__text" set:html={it.html} />
+                <p class="s-problem__fix"><span>Co robię</span><span set:html={it.fix} /></p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    );
+  }
+
+  if (t === 'areas') {
+    const tabsId = id(s, i);
+    return (
+      <section class:list={cls} id={tabsId} aria-labelledby={`${tabsId}-h`}>
+        <div class="wrap">
+          {head()}
+          <div class="s-tabs" data-tabs>
+            <div class="s-tabs__list" role="tablist" aria-label={s.tabsLabel ?? 'Zakres'} hidden>
+              {s.items.map((it: any, n: number) => (
+                <button type="button" role="tab" id={`${tabsId}-t${n}`} aria-controls={`${tabsId}-p${n}`} aria-selected={n === 0 ? 'true' : 'false'} tabindex={n === 0 ? 0 : -1}>
+                  <Icon name={it.icon ?? 'check'} size={20} />{it.title}
+                </button>
+              ))}
+            </div>
+            <div class="s-tabs__panels">
+              {s.items.map((it: any, n: number) => (
+                <article class="s-panel" role="tabpanel" id={`${tabsId}-p${n}`} aria-labelledby={`${tabsId}-t${n}`}>
+                  <div class="s-panel__main">
+                    <p class="s-panel__no" aria-hidden="true">{String(n + 1).padStart(2, '0')} / {String(s.items.length).padStart(2, '0')}</p>
+                    <h3>{it.title}</h3>
+                    <div class="s-panel__lead prose" set:html={it.html} />
+                  </div>
+                  <div class="s-panel__side">
+                    {(it.lists ?? []).map((l: any) => (
+                      <div class="s-panel__list">
+                        <p class="s-panel__label">{l.label}</p>
+                        <ul>{l.items.map((x: string) => <li><Icon name="check" size={16} /><span set:html={x} /></li>)}</ul>
+                      </div>
+                    ))}
+                    {it.care && <p class="s-panel__care"><strong>Na co uważam:</strong> <span set:html={it.care} /></p>}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
+  if (t === 'mock') {
+    const Mock = mocks[s.mock];
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class:list={['wrap', 's-split', { 's-split--flip': s.flip }]}>
+          <div>
+            {s.eyebrow && <p class="eyebrow">{s.eyebrow}</p>}
+            <h2 class="h2" id={`${id(s, i)}-h`} set:html={s.h2} />
+            {s.before && <div class="prose s-split__prose" set:html={s.before} />}
+            {s.points?.length > 0 && (
+              <ul class="s-split__points">
+                {s.points.map((p: any) => <li><Icon name={p.icon ?? 'check'} size={20} /><div><h3>{p.title}</h3><p set:html={p.html} /></div></li>)}
+              </ul>
+            )}
+          </div>
+          {Mock && <Mock {...(s.mockProps ?? {})} />}
+        </div>
+      </section>
+    );
+  }
+
+  if (t === 'anatomy') {
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap">
+          {head()}
+          <div class="s-anat" data-anatomy>
+            <ol class="s-anat__list">
+              {s.items.map((it: any, n: number) => (
+                <li data-n={n + 1}>
+                  <span class="s-anat__no" aria-hidden="true">{n + 1}</span>
+                  <div><h3>{it.title}</h3><p set:html={it.html} /></div>
+                </li>
+              ))}
+            </ol>
+            <div class="s-anat__mock"><MockAnatomy /></div>
+          </div>
+          {s.after && <div class="prose s-after" set:html={s.after} />}
+        </div>
+      </section>
+    );
+  }
+
+  if (t === 'work') {
+    const work = (s.names ? s.names.map((n: string) => projects.find((p) => p.name === n)).filter(Boolean) : projects.filter((p) => p.home !== false)).slice(0, s.limit ?? 3);
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap">
+          <div class="sec-head">
+            <div>
+              {s.eyebrow && <p class="eyebrow">{s.eyebrow}</p>}
+              <h2 class="h2" id={`${id(s, i)}-h`} set:html={s.h2} />
+            </div>
+            <div class="sec-head__side">
+              {(s.intro ?? []).map((p: string) => <p class="lead" set:html={p} />)}
+              <a class="link" href="/realizacje.html">Wszystkie realizacje <Icon name="arrow" /></a>
+            </div>
+          </div>
+          <ul class="s-work">
+            {work.map((p: any) => (
+              <li>
+                <a class="s-work__card" href={p.href}>
+                  <div class="s-work__img">
+                    <Image src={p.image} alt={p.alt} widths={[480, 720, 960]} sizes="(min-width: 1000px) 30vw, (min-width: 640px) 50vw, 100vw" />
+                  </div>
+                  <p class="s-work__trade">{p.trade}</p>
+                  <h3>{p.name} <Icon name="arrow-up-right" size={20} /></h3>
+                  <p class="s-work__text">{p.summary}</p>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    );
+  }
+
+  if (t === 'compare') {
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap">
+          {head()}
+          <div class="s-compare" role="region" aria-labelledby={`${id(s, i)}-h`} tabindex="0">
+            <table>
+              <thead><tr>{s.columns.map((c: string, n: number) => <th scope="col" class:list={{ 's-compare__me': n === s.columns.length - 1 }}>{c}</th>)}</tr></thead>
+              <tbody>
+                {s.rows.map((r: string[]) => (
+                  <tr>{r.map((c, n) => (n === 0 && s.rowHeads ? <th scope="row" set:html={c} /> : <td class:list={{ 's-compare__me': n === r.length - 1 }} set:html={c} />))}</tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {s.after && <div class="prose s-after" set:html={s.after} />}
+        </div>
+      </section>
+    );
+  }
+
+  if (t === 'setup') {
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap">
+          {head()}
+          <ul class="s-setup">
+            {s.items.map((it: any) => (
+              <li class="s-card">
+                <div class="s-card__top">
+                  <span class="s-card__icon"><Icon name={it.icon ?? 'check'} size={24} /></span>
+                  {it.tag && <span class="s-card__tag">{it.tag}</span>}
+                </div>
+                <h3>{it.title}</h3>
+                <div class="s-card__text" set:html={it.html} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    );
+  }
+
+  if (t === 'expect') {
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap">
+          {head()}
+          <ol class="s-expect">
+            {s.items.map((it: any) => (
+              <li>
+                <p class="s-expect__when">{it.when}</p>
+                <h3>{it.title}</h3>
+                <p class="s-expect__text" set:html={it.html} />
+              </li>
+            ))}
+          </ol>
+          {s.after && <div class="prose s-after" set:html={s.after} />}
+        </div>
+      </section>
+    );
+  }
+
+  if (t === 'timeline') {
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap">
+          {head()}
+          <ol class="s-steps">
+            {s.items.map((it: any) => (
+              <li>
+                <div class="s-steps__head">
+                  <h3>{it.title}</h3>
+                  {it.time && <span class="s-steps__time"><Icon name="clock" size={15} />{it.time}</span>}
+                </div>
+                <div class="s-steps__text" set:html={it.html} />
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+    );
+  }
+
+  if (t === 'reviews') {
+    const list = reviews.slice(0, s.limit ?? 3);
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap">
+          <div class="sec-head">
+            <div>
+              {s.eyebrow && <p class="eyebrow">{s.eyebrow}</p>}
+              <h2 class="h2" id={`${id(s, i)}-h`} set:html={s.h2} />
+            </div>
+            <p class="lead"><a class="link" href={company.googleReviews} target="_blank" rel="noopener">{company.rating} w Google, {company.reviewCount} opinii <Icon name="arrow-up-right" /></a></p>
+          </div>
+          <ul class="s-reviews">
+            {list.map((r) => (
+              <li class="s-review">
+                <span class="stars" aria-label="Ocena 5 na 5">{[1,2,3,4,5].map(() => <Icon name="star" size={16} />)}</span>
+                <blockquote>{r.text}</blockquote>
+                <p class="s-review__who">
+                  <span class="s-review__avatar" aria-hidden="true">{initials(r.name)}</span>
+                  <a href={r.url} target="_blank" rel="noopener">{r.name}</a>
+                </p>
+              </li>
+            ))}
+          </ul>
+          {s.note && <p class="s-reviews__note">{s.note}</p>}
+        </div>
+      </section>
+    );
+  }
+
+  if (t === 'faq') {
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap s-faq">
+          <div>
+            {s.eyebrow && <p class="eyebrow">{s.eyebrow}</p>}
+            <h2 class="h2" id={`${id(s, i)}-h`} set:html={s.h2} />
+            <p class="lead s-faq__lead">Nie ma tu Twojego pytania? Zadzwoń: <a class="link" href={company.phoneHref}>{company.phone}</a></p>
+          </div>
+          <Faq items={s.items} />
+        </div>
+      </section>
+    );
+  }
+
+  if (t === 'links') {
+    return (
+      <section class:list={cls} id={id(s, i)} aria-labelledby={`${id(s, i)}-h`}>
+        <div class="wrap">
+          {head()}
+          <ul class="s-links">
+            {s.items.map((it: any) => (
+              <li>
+                <a class="s-link" href={it.href}>
+                  {it.tag && <span class="s-link__tag">{it.tag}</span>}
+                  <span class="s-link__title">{it.title}</span>
+                  {it.text && <span class="s-link__text">{it.text}</span>}
+                  <span class="s-link__more">{it.more ?? 'Czytaj'} <Icon name="arrow" size={16} /></span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    );
+  }
+
+  return null;
+})}
+
+<script>
+  // Makieta „z czego składa się strona”: najechanie na punkt podświetla strefę.
+  document.querySelectorAll<HTMLElement>('[data-anatomy]').forEach((root) => {
+    const zones = root.querySelectorAll<HTMLElement>('[data-n]:not(li)');
+    const set = (n?: string) => zones.forEach((z) => z.classList.toggle('is-on', z.dataset.n === n));
+    root.querySelectorAll<HTMLElement>('li[data-n]').forEach((li) => {
+      li.addEventListener('mouseenter', () => set(li.dataset.n));
+      li.addEventListener('click', () => set(li.dataset.n));
+    });
+    root.addEventListener('mouseleave', () => set());
+  });
+
+  // Zakładki: bez JS wszystkie panele są widoczne jedna pod drugą.
+  document.querySelectorAll<HTMLElement>('[data-tabs]').forEach((root) => {
+    const list = root.querySelector<HTMLElement>('[role="tablist"]');
+    const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>('[role="tab"]'));
+    const panels = Array.from(root.querySelectorAll<HTMLElement>('[role="tabpanel"]'));
+    if (!list || !tabs.length) return;
+    list.hidden = false;
+    root.classList.add('is-tabs');
+    const show = (n: number, focus = false) => {
+      tabs.forEach((t, k) => {
+        const on = k === n;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        panels[k].hidden = !on;
+      });
+      if (focus) tabs[n].focus();
+    };
+    show(0);
+    tabs.forEach((t, n) => {
+      t.addEventListener('click', () => show(n));
+      t.addEventListener('keydown', (e) => {
+        const k = e.key;
+        if (k === 'ArrowRight' || k === 'ArrowDown') { e.preventDefault(); show((n + 1) % tabs.length, true); }
+        else if (k === 'ArrowLeft' || k === 'ArrowUp') { e.preventDefault(); show((n - 1 + tabs.length) % tabs.length, true); }
+        else if (k === 'Home') { e.preventDefault(); show(0, true); }
+        else if (k === 'End') { e.preventDefault(); show(tabs.length - 1, true); }
+      });
+    });
+  });
+</script>
+
+<style>
+  /* ---------- hero ---------- */
+  .s-hero { position: relative; overflow: hidden; background: var(--paper); }
+  .s-hero::before {
+    content: ''; position: absolute; inset: -30% -10% auto 40%; height: 90%; pointer-events: none;
+    background: radial-gradient(closest-side, rgb(225 29 72 / 0.14), transparent); filter: blur(20px);
+  }
+  .s-hero__grid {
+    position: relative; display: grid; gap: 48px; align-items: center; grid-template-columns: minmax(0, 1fr);
+    min-height: calc(100vh - var(--nav-h)); min-height: calc(100svh - var(--nav-h)); padding-block: 48px 72px;
+  }
+  @media (min-width: 1040px) { .s-hero__grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 56px; } }
+  .s-hero h1 { font-size: clamp(2.3rem, 1.2rem + 3.4vw, 4.2rem); font-weight: 680; letter-spacing: -0.045em; line-height: 1.03; max-width: 17ch; }
+  .s-hero h1 span { color: var(--rose); }
+  .s-hero__lead { margin-top: 24px; font-size: var(--t-lead); color: var(--fg-muted); max-width: 56ch; line-height: 1.55; }
+  .s-hero__bullets { display: grid; gap: 10px; margin-top: 26px; }
+  .s-hero__bullets li { display: flex; gap: 12px; align-items: flex-start; font-weight: 520; }
+  .s-hero__bullets :global(svg) { flex: none; margin-top: 3px; color: var(--accent-fg); }
+  .s-hero__btns { margin-top: 32px; }
+  .s-hero__rating { margin-top: 24px; font-size: var(--t-small); color: var(--fg-muted); }
+  .s-hero__rating a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; min-height: 44px; }
+  .s-hero__rating a:hover { color: var(--fg); }
+  .s-hero__rating strong { color: var(--fg); font-weight: 620; }
+  .stars { display: inline-flex; gap: 2px; color: var(--amber); }
+  .s-hero__visual { min-width: 0; }
+
+  .crumbs { margin-bottom: 24px; }
+  .crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 0; font-size: var(--t-small); color: var(--fg-muted); }
+  .crumbs li { display: inline-flex; align-items: center; }
+  .crumbs li + li::before { content: '/'; margin: 0 10px; opacity: 0.5; }
+  .crumbs a { text-decoration: none; display: inline-flex; align-items: center; min-height: 32px; }
+  .crumbs a:hover, .crumbs [aria-current] { color: var(--fg); }
+
+  /* ---------- wspólne ---------- */
+  .sec-head--solo { grid-template-columns: minmax(0, 1fr) !important; }
+  .sec-head--solo .h2 { max-width: 22ch; }
+  .s-after { max-width: 760px; margin-top: 40px; color: var(--fg-muted); }
+
+  /* ---------- problemy ---------- */
+  .s-problems { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+  .s-problem { display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 2.6vw, 32px); border-radius: var(--r-lg); background: var(--card); border: 1px solid var(--line); }
+  .s-problem h3 { font-size: var(--t-h3); }
+  .s-problem__text { color: var(--fg-muted); }
+  .s-problem__fix { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); display: grid; gap: 4px; }
+  .s-problem__fix span:first-child { font-size: var(--t-label); font-weight: 600; color: var(--accent-fg); }
+
+  /* ---------- zakładki ---------- */
+  .s-tabs__list { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 28px; scrollbar-width: thin; }
+  .s-tabs__list[hidden] { display: none; }
+  @media (min-width: 900px) { .s-tabs__list { flex-wrap: wrap; overflow: visible; } }
+  .s-tabs__list button {
+    flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 18px;
+    border-radius: 999px; border: 1px solid var(--line); background: var(--card); cursor: pointer;
+    font-weight: 560; transition: background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease);
+  }
+  .s-tabs__list button:hover { border-color: var(--rose); }
+  .s-tabs__list button[aria-selected='true'] { background: var(--rose); border-color: var(--rose); color: #fff; }
+  .s-tabs__list button :global(svg) { flex: none; }
+  .s-tabs__panels { display: grid; gap: 20px; }
+  .s-panel {
+    display: grid; gap: 32px; grid-template-columns: minmax(0, 1fr);
+    padding: clamp(24px, 3.4vw, 48px); border-radius: var(--r-lg); background: var(--card); border: 1px solid var(--line);
+  }
+  @media (min-width: 900px) { .s-panel { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; } }
+  .s-panel[hidden] { display: none; }
+  .s-panel__no { font-size: var(--t-label); color: var(--fg-muted); font-variant-numeric: tabular-nums; margin-bottom: 14px; }
+  .s-panel h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); }
+  .s-panel__lead { margin-top: 18px; color: var(--fg-muted); }
+  .s-panel__side { display: grid; gap: 24px; align-content: start; }
+  .s-panel__label { font-size: var(--t-label); font-weight: 600; letter-spacing: .02em; color: var(--accent-fg); margin-bottom: 10px; }
+  .s-panel__list ul { display: grid; gap: 10px; }
+  .s-panel__list li { display: flex; gap: 10px; align-items: flex-start; }
+  .s-panel__list :global(svg) { flex: none; margin-top: 4px; color: var(--accent-fg); }
+  .s-panel__care { padding: 16px 18px; border-radius: var(--r-md); background: var(--rose-tint); color: var(--ink); font-size: 0.95rem; }
+  .s-panel__care strong { font-weight: 620; color: var(--rose-strong); }
+  @media (prefers-reduced-motion: no-preference) {
+    .is-tabs .s-panel:not([hidden]) { animation: panel-in .45s var(--ease) both; }
+    @keyframes panel-in { from { opacity: 0; transform: translateY(8px); } }
+  }
+
+  /* ---------- makieta + tekst ---------- */
+  .s-split { display: grid; gap: 48px; align-items: center; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 1000px) {
+    .s-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 80px; }
+    .s-split--flip > :first-child { order: 2; }
+  }
+  .s-split .h2 { font-size: clamp(2rem, 1.4rem + 1.9vw, 3rem); }
+  .s-split__prose { margin-top: 24px; color: var(--fg-muted); }
+  .s-split__points { display: grid; gap: 22px; margin-top: 32px; }
+  .s-split__points li { display: grid; grid-template-columns: 44px 1fr; gap: 14px; }
+  .s-split__points li > :global(svg) { width: 44px; height: 44px; padding: 11px; border-radius: 12px; background: rgb(225 29 72 / 0.12); color: var(--accent-fg); }
+  .s-split__points h3 { font-size: 1.15rem; }
+  .s-split__points p { color: var(--fg-muted); margin-top: 4px; }
+
+  /* ---------- z czego składa się strona ---------- */
+  .s-anat { display: grid; gap: 48px; align-items: center; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 1000px) { .s-anat { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 80px; } }
+  .s-anat__list { display: grid; gap: 6px; }
+  .s-anat__list li { display: grid; grid-template-columns: 36px 1fr; gap: 14px; padding: 14px 16px; border-radius: var(--r-md); border: 1px solid transparent; cursor: default; transition: background-color .2s var(--ease), border-color .2s var(--ease); }
+  .s-anat__list li:hover { background: var(--card); border-color: var(--line); }
+  .s-anat__no { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: #fff; font-size: var(--t-small); font-weight: 640; transition: background-color .2s var(--ease); }
+  .s-anat__list li:hover .s-anat__no { background: var(--rose); }
+  .s-anat__list h3 { font-size: 1.15rem; }
+  .s-anat__list p { color: var(--fg-muted); margin-top: 4px; }
+  .s-anat__mock { display: grid; }
+  @media (min-width: 1000px) { .s-anat__mock { position: sticky; top: calc(var(--nav-h) + 32px); } }
+
+  /* ---------- realizacje ---------- */
+  .sec-head__side { display: grid; gap: 16px; align-content: end; justify-items: start; }
+  .s-work { display: grid; gap: 40px 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+  .s-work__card { display: flex; flex-direction: column; gap: 10px; text-decoration: none; }
+  .s-work__img {
+    aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--r-md); margin-bottom: 10px;
+    border: 1px solid var(--line-light); background: var(--paper-2);
+    transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+  }
+  .s-work__img :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .6s var(--ease); }
+  .s-work__card:hover .s-work__img { transform: translateY(-2px); box-shadow: 0 24px 48px -28px rgb(26 21 19 / 0.4); }
+  .s-work__card:hover .s-work__img :global(img) { transform: scale(1.03); }
+  .s-work__trade { font-size: var(--t-label); font-weight: 560; color: var(--rose-strong); }
+  .s-work__card h3 { font-size: var(--t-h3); display: flex; align-items: center; gap: 8px; }
+  .s-work__card h3 :global(svg) { color: var(--rose); transition: transform .25s var(--ease); }
+  .s-work__card:hover h3 :global(svg) { transform: translate(3px, -3px); }
+  .s-work__text { color: var(--fg-muted); }
+
+  /* ---------- porównanie ---------- */
+  .s-compare { overflow-x: auto; border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--card); }
+  .s-compare table { width: 100%; min-width: 560px; border-collapse: collapse; }
+  .s-compare th, .s-compare td { text-align: left; vertical-align: top; padding: 18px 22px; border-bottom: 1px solid var(--line); }
+  .s-compare tr:last-child > * { border-bottom: 0; }
+  .s-compare thead th { font-size: var(--t-label); font-weight: 600; letter-spacing: .02em; color: var(--fg-muted); background: var(--surface-2); }
+  .s-compare tbody th { font-weight: 600; }
+  .s-compare td { color: var(--fg-muted); }
+  .s-compare .s-compare__me { color: var(--fg); background: rgb(225 29 72 / 0.06); }
+  .s-compare thead .s-compare__me { color: var(--rose-strong); }
+
+  /* ---------- karty „na start” ---------- */
+  .s-setup { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); }
+  .s-card { display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 2.6vw, 32px); border-radius: var(--r-lg); background: var(--card); border: 1px solid var(--line); transition: border-color .3s var(--ease), transform .3s var(--ease); }
+  .s-card:hover { border-color: var(--rose); transform: translateY(-2px); }
+  .s-card__top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+  .s-card__icon { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: rgb(225 29 72 / 0.12); color: var(--accent-fg); }
+  .s-card__tag { font-size: var(--t-label); font-weight: 580; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg-muted); }
+  .s-card h3 { font-size: var(--t-h3); }
+  .s-card__text { color: var(--fg-muted); }
+  .s-card__text :global(a) { color: var(--accent-fg); }
+
+  /* ---------- czego oczekiwać ---------- */
+  .s-expect { display: grid; gap: 0; grid-template-columns: minmax(0, 1fr); border-top: 1px solid var(--line); }
+  @media (min-width: 860px) { .s-expect { grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 0; } }
+  .s-expect li { position: relative; padding: 28px 0; border-bottom: 1px solid var(--line); display: grid; gap: 10px; align-content: start; }
+  @media (min-width: 860px) {
+    .s-expect li { padding: 36px 28px 0 0; border-bottom: 0; border-top: 2px solid var(--line); }
+    .s-expect li::before { content: ''; position: absolute; top: -7px; left: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--rose); box-shadow: 0 0 0 5px rgb(225 29 72 / 0.15); }
+  }
+  .s-expect__when { font-size: clamp(1.6rem, 1.3rem + 1vw, 2.2rem); font-weight: 680; letter-spacing: -0.035em; color: var(--rose-strong); line-height: 1.1; }
+  .s-expect h3 { font-size: 1.15rem; }
+  .s-expect__text { color: var(--fg-muted); }
+
+  /* ---------- kroki ---------- */
+  .s-steps { counter-reset: st; display: grid; gap: 16px; }
+  .s-steps li {
+    counter-increment: st; position: relative; display: grid; gap: 8px;
+    padding: 24px 24px 24px 84px; border-radius: var(--r-lg); background: var(--card); border: 1px solid var(--line);
+  }
+  .s-steps li::before {
+    content: counter(st, decimal-leading-zero); position: absolute; left: 24px; top: 22px;
+    width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--rose); color: #fff; font-size: var(--t-small); font-weight: 640;
+  }
+  .s-steps__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+  .s-steps h3 { font-size: var(--t-h3); }
+  .s-steps__time { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-small); color: var(--fg-muted); }
+  .s-steps__text { color: var(--fg-muted); max-width: 72ch; }
+  @media (max-width: 520px) { .s-steps li { padding: 76px 20px 22px; } .s-steps li::before { left: 20px; top: 20px; } }
+
+  /* ---------- cennik ---------- */
+  .s-plans { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); align-items: stretch; }
+  .s-plans__aside { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: clamp(28px, 3vw, 40px); border-radius: var(--r-lg); border: 1px dashed var(--line-strong); }
+  .s-plans__aside h3 { font-size: var(--t-h3); }
+  .s-plans__aside .prose { font-size: 1rem; color: var(--fg-muted); }
+  .s-plans__extra { margin-top: 28px; color: var(--fg-muted); text-align: center; }
+  .s-plans__extra strong { color: var(--fg); font-weight: 620; }
+
+  /* ---------- opinie ---------- */
+  .s-reviews { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+  .s-review { padding: 28px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); display: grid; gap: 18px; align-content: start; }
+  .s-review blockquote { margin: 0; font-size: 1.05rem; line-height: 1.6; }
+  .s-review__who { display: flex; align-items: center; gap: 12px; font-weight: 580; margin-top: auto; }
+  .s-review__who a { text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+  .s-review__who a:hover { color: var(--rose); }
+  .s-review__avatar { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--rose-tint); color: var(--rose-strong); font-size: var(--t-small); font-weight: 640; }
+  .s-reviews__note { margin-top: 24px; color: var(--fg-muted); font-size: var(--t-small); }
+
+  /* ---------- faq ---------- */
+  .s-faq { display: grid; gap: 48px; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 1000px) { .s-faq { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 96px; } }
+  .s-faq__lead { margin-top: 24px; }
+
+  /* ---------- linki ---------- */
+  .s-links { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+  .s-links > li { display: flex; }
+  .s-link {
+    flex: 1; display: flex; flex-direction: column; gap: 10px; padding: clamp(22px, 2.2vw, 30px); text-decoration: none;
+    border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--card);
+    transition: transform .3s var(--ease), border-color .3s var(--ease);
+  }
+  .s-link:hover { transform: translateY(-2px); border-color: var(--rose); }
+  .s-link__tag { font-size: var(--t-label); font-weight: 580; color: var(--rose-strong); }
+  .s-link__title { font-size: var(--t-h3); font-weight: 620; letter-spacing: -0.02em; line-height: 1.2; }
+  .s-link__text { color: var(--fg-muted); }
+  .s-link__more { margin-top: auto; padding-top: 6px; display: inline-flex; align-items: center; gap: 8px; font-weight: 580; color: var(--rose-strong); }
+</style>

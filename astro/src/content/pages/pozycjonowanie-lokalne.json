@@ -1,0 +1,335 @@
+{
+  "slug": "pozycjonowanie-lokalne",
+  "kind": "service",
+  "title": "Pozycjonowanie lokalne i wizytówka Google dla firm | WebCanvas",
+  "description": "Pozycjonowanie lokalne od 700 zł netto miesięcznie: wizytówka Google, Mapy, opinie i frazy z nazwą miejscowości. Co miesiąc raport z telefonów i tras, bez umowy na rok.",
+  "ogTitle": "Pozycjonowanie lokalne i wizytówka Google | WebCanvas",
+  "ogImage": "/img/og-image.png",
+  "path": "/pozycjonowanie-lokalne.html",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Pozycjonowanie lokalne i prowadzenie wizytówki Google",
+      "serviceType": "Pozycjonowanie lokalne (local SEO)",
+      "description": "Optymalizacja i prowadzenie wizytówki Google (Profil Firmy w Google), widoczność w Mapach Google, opinie klientów, spójne dane firmy w katalogach i optymalizacja strony pod frazy z nazwą miejscowości. Miesięczny raport.",
+      "url": "https://web-canvas.pl/pozycjonowanie-lokalne.html",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "PLN",
+        "price": "700",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "700",
+          "priceCurrency": "PLN",
+          "unitText": "miesiąc",
+          "valueAddedTaxIncluded": false
+        }
+      },
+      "provider": {
+        "@type": "ProfessionalService",
+        "name": "WebCanvas",
+        "url": "https://web-canvas.pl/",
+        "telephone": "+48 739 043 596",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Biele 126",
+          "addressLocality": "Sompolno",
+          "postalCode": "62-610",
+          "addressCountry": "PL"
+        }
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Konin" },
+        { "@type": "City", "name": "Turek" },
+        { "@type": "City", "name": "Koło" },
+        { "@type": "City", "name": "Słupca" },
+        { "@type": "City", "name": "Ślesin" },
+        { "@type": "City", "name": "Sompolno" },
+        { "@type": "City", "name": "Poznań" },
+        { "@type": "Country", "name": "Polska" }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://web-canvas.pl/" },
+        { "@type": "ListItem", "position": 2, "name": "Pozycjonowanie lokalne", "item": "https://web-canvas.pl/pozycjonowanie-lokalne.html" }
+      ]
+    }
+  ],
+  "hero": {
+    "crumbs": [
+      { "label": "Strona główna", "href": "/" },
+      { "label": "Pozycjonowanie lokalne" }
+    ],
+    "h1": "Pozycjonowanie lokalne dla firm z okolicy",
+    "accent": "z okolicy",
+    "lead": [
+      "Kiedy ktoś wpisuje „hydraulik w pobliżu” albo „fryzjer Konin”, Google pokazuje najpierw trzy firmy na mapie. Pomagam znaleźć się w tej trójce: prowadzę Twoją wizytówkę Google, porządkuję dane firmy w sieci i dopasowuję stronę do miejscowości, w których pracujesz."
+    ],
+    "bullets": [
+      "Wizytówka Google prowadzona co miesiąc, nie tylko założona",
+      "Frazy z nazwą Twojej miejscowości na stronie i w wizytówce",
+      "Raport z telefonów, tras i wejść na stronę, nie tylko z pozycji"
+    ],
+    "buttons": [
+      { "label": "Bezpłatna analiza wizytówki", "href": "/#kontakt", "primary": true },
+      { "label": "Zadzwoń: 739 043 596", "href": "tel:+48739043596", "primary": false }
+    ],
+    "visual": {
+      "kind": "orbit",
+      "label": "Grafika: Twoja firma w środku, a wokół niej Mapy Google, wizytówka, opinie, wyszukiwarka, telefon i ChatGPT, czyli miejsca, w których szukają Cię klienci z okolicy.",
+      "center": { "icon": "pin", "label": "Twoja firma" },
+      "satellites": [
+        { "icon": "map", "label": "Mapy Google" },
+        { "icon": "star", "label": "Opinie" },
+        { "icon": "store", "label": "Wizytówka" },
+        { "icon": "sparkle", "label": "ChatGPT" },
+        { "icon": "phone", "label": "Telefon" },
+        { "icon": "search", "label": "Wyszukiwarka" }
+      ]
+    }
+  },
+  "sections": [
+    {
+      "type": "problems",
+      "id": "problemy",
+      "eyebrow": "Skąd ten problem",
+      "h2": "Masz wizytówkę i stronę, a klienci <span class=\"accent\">i tak dzwonią do konkurencji</span>",
+      "intro": ["Najczęściej powód jest prosty i da się go naprawić w kilka tygodni. Oto trzy sytuacje, które widzę u lokalnych firm najczęściej."],
+      "items": [
+        {
+          "title": "Wizytówka założona raz i zostawiona",
+          "html": "<p>Kategoria ogólna, brak usług, zdjęcia sprzed lat, ostatnia odpowiedź na opinię z poprzedniego roku. Google widzi, że nikt o profil nie dba, i chętniej pokazuje firmy, które są aktywne.</p>",
+          "fix": "Uzupełniam kategorie, usługi, godziny i zdjęcia, a potem co miesiąc dodaję wpisy i odpowiadam z Tobą na opinie."
+        },
+        {
+          "title": "Konkurencja ma więcej opinii",
+          "html": "<p>Klient porównuje gwiazdki i liczbę opinii, zanim zadzwoni. Jeśli masz ich pięć, a firma obok czterdzieści, wybór jest szybki, nawet gdy pracujesz lepiej.</p>",
+          "fix": "Przygotowuję krótki link i kod QR do wystawienia opinii oraz proste wiadomości, którymi poprosisz zadowolonych klientów."
+        },
+        {
+          "title": "Strona nie mówi, gdzie pracujesz",
+          "html": "<p>Na stronie nie ma nazw miejscowości, adresu w stopce ani opisu obszaru, który obsługujesz. Google nie ma z czego wywnioskować, że jesteś dobrą odpowiedzią na „usługa + miasto”.</p>",
+          "fix": "Dopisuję miejscowości tam, gdzie mają sens, przygotowuję podstrony dla miast, w których naprawdę działasz, i dodaję dane strukturalne."
+        }
+      ]
+    },
+    {
+      "type": "mock",
+      "id": "mapy",
+      "eyebrow": "Jak działają Mapy",
+      "h2": "Trzy pierwsze miejsca w Mapach dostają <span class=\"accent\">najwięcej telefonów</span>",
+      "before": "<p>Przy wyszukiwaniach z nazwą miasta albo „w pobliżu” Google pokazuje mapę z trzema firmami jeszcze przed zwykłymi wynikami. Według Google o kolejności decydują trzy rzeczy. Na dwie z nich mam realny wpływ.</p>",
+      "points": [
+        { "icon": "target", "title": "Trafność", "html": "Na ile wizytówka i strona pasują do tego, co wpisał klient: kategoria, usługi, opis, treść strony. Tu jest najwięcej do zrobienia." },
+        { "icon": "star", "title": "Rozpoznawalność", "html": "Opinie, odpowiedzi na nie, wzmianki o firmie w katalogach i na innych stronach. Buduje się ją miesiącami, dlatego warto zacząć wcześnie." },
+        { "icon": "pin", "title": "Odległość", "html": "Jak daleko od szukającego jest Twoja firma. Na to nie mam wpływu i nie obiecuję, że będziesz pierwszy na drugim końcu województwa." }
+      ],
+      "mock": "maps",
+      "mockProps": { "query": "mechanik w pobliżu", "trade": "Warsztat samochodowy" }
+    },
+    {
+      "type": "areas",
+      "id": "zakres",
+      "eyebrow": "Zakres",
+      "h2": "Sześć rzeczy, którymi zajmuję się <span class=\"accent\">co miesiąc</span>",
+      "intro": ["Nie każda firma potrzebuje wszystkiego od razu. Po analizie mówię, od czego zacząć, żeby najszybciej zobaczyć efekt."],
+      "tabsLabel": "Zakres pozycjonowania lokalnego",
+      "items": [
+        {
+          "icon": "store",
+          "title": "Wizytówka Google",
+          "html": "<p>Profil Firmy w Google to pierwsze, co widzi klient z okolicy. Często decyduje o telefonie, zanim ktoś w ogóle wejdzie na stronę.</p>",
+          "lists": [
+            { "label": "Co robię", "items": ["Dobieram kategorię główną i dodatkowe pod usługi, które chcesz sprzedawać", "Uzupełniam usługi, opis, godziny, obszar działania i zdjęcia", "Co miesiąc dodaję wpisy z ofertą, realizacjami albo nowościami"] }
+          ],
+          "care": "nie dopisuję miejscowości ani słów kluczowych do nazwy firmy. To łamie wytyczne Google i może skończyć się zawieszeniem wizytówki."
+        },
+        {
+          "icon": "star",
+          "title": "Opinie klientów",
+          "html": "<p>Liczba opinii, ich świeżość i odpowiedzi właściciela wpływają i na pozycję, i na to, czy klient zadzwoni.</p>",
+          "lists": [
+            { "label": "Co robię", "items": ["Przygotowuję link i kod QR do wystawiania opinii", "Piszę krótkie wiadomości SMS i e-mail z prośbą o opinię", "Pomagam odpowiadać na opinie, także na te krytyczne"] }
+          ],
+          "care": "nie kupuję opinii i nie piszę ich za klientów. Google je usuwa, a wizytówka może dostać ostrzeżenie widoczne dla klientów."
+        },
+        {
+          "icon": "search",
+          "title": "Strona pod frazy z miastem",
+          "html": "<p>Wizytówka linkuje do Twojej strony, a Google sprawdza, czy strona potwierdza to, co jest w wizytówce.</p>",
+          "lists": [
+            { "label": "Co robię", "items": ["Poprawiam tytuły, nagłówki i opisy pod frazy typu „usługa + miasto”", "Dodaję adres, mapę i dane strukturalne LocalBusiness", "Przygotowuję podstrony miast, w których naprawdę pracujesz"] }
+          ],
+          "care": "każda podstrona miasta ma własną treść: lokalne przykłady, dojazd, obszar. Kopiowanie tego samego tekstu z inną nazwą miasta nie działa."
+        },
+        {
+          "icon": "list",
+          "title": "Dane firmy w katalogach",
+          "html": "<p>Nazwa, adres i telefon powinny wyglądać tak samo wszędzie: w wizytówce, na stronie, na Facebooku i w katalogach firm.</p>",
+          "lists": [
+            { "label": "Co robię", "items": ["Sprawdzam, gdzie Twoja firma już jest i z jakimi danymi", "Poprawiam stare adresy, numery i nieaktualne nazwy", "Dodaję firmę do kilku sprawdzonych katalogów firm"] }
+          ],
+          "care": "nie dodaję firmy do setek przypadkowych katalogów. Kilka sprawdzonych i spójnych wpisów daje więcej niż masa słabych."
+        },
+        {
+          "icon": "map",
+          "title": "Kilka miejscowości",
+          "html": "<p>Jeśli dojeżdżasz do klientów z kilku miast, potrzebujesz planu, który nie zrobi z Twojej strony zbioru takich samych podstron.</p>",
+          "lists": [
+            { "label": "Co robię", "items": ["Ustawiam obszar działania w wizytówce", "Ustalam, które miasta dostają własną podstronę, a które tylko wzmiankę", "Łączę podstrony miast linkami tak, żeby nie konkurowały ze sobą w Google"] }
+          ],
+          "care": "w Mapach najłatwiej być wysoko blisko adresu firmy. W dalszych miastach lepiej działają podstrony i zwykłe wyniki wyszukiwania."
+        },
+        {
+          "icon": "sparkle",
+          "title": "Widoczność w ChatGPT",
+          "html": "<p>Coraz więcej osób pyta ChatGPT albo Gemini, kogo polecić w okolicy. Asystenci AI biorą odpowiedzi z wizytówek, opinii, katalogów i stron firm.</p>",
+          "lists": [
+            { "label": "Co robię", "items": ["Dbam o te same, aktualne dane firmy we wszystkich miejscach", "Dodaję na stronę jasne odpowiedzi: czym się zajmujesz, gdzie, za ile", "Sprawdzam, co asystenci AI mówią o Twojej firmie i branży w Twoim mieście"] }
+          ],
+          "care": "nikt nie może zagwarantować polecenia w ChatGPT. Mogę zadbać o to, żeby informacje o Twojej firmie były spójne, aktualne i łatwe do znalezienia."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "id": "roznica",
+      "eyebrow": "Różnica",
+      "h2": "Założona wizytówka to dopiero <span class=\"accent\">początek</span>",
+      "intro": ["Wiele firm płaci raz za „założenie wizytówki” i na tym koniec. Tak wygląda różnica w praktyce."],
+      "rowHeads": true,
+      "columns": ["", "Wizytówka założona raz", "Pozycjonowanie lokalne ze mną"],
+      "rows": [
+        ["Wizytówka", "Uzupełniona przy zakładaniu, potem bez zmian", "Kategorie, usługi i zdjęcia aktualne, nowe wpisy co miesiąc"],
+        ["Opinie", "Przychodzą same, jeśli ktoś pamięta", "Stały sposób proszenia klientów i odpowiedzi na każdą opinię"],
+        ["Strona", "Bez nazw miejscowości i adresu", "Frazy z miastem, dane strukturalne, podstrony miast"],
+        ["Dane w sieci", "Stare adresy i numery w katalogach", "Te same dane wszędzie, poprawione i sprawdzone"],
+        ["Pomiar", "Brak, „chyba jest więcej telefonów”", "Co miesiąc telefony, trasy, wejścia na stronę i pozycje w Mapach"]
+      ]
+    },
+    {
+      "type": "setup",
+      "id": "na-start",
+      "eyebrow": "Na start",
+      "h2": "Co ustawiam w <span class=\"accent\">pierwszym miesiącu</span>",
+      "items": [
+        { "icon": "search", "tag": "Na start", "title": "Analiza wizytówki i strony", "html": "<p>Sprawdzam profil, stronę, opinie i dane w katalogach oraz trzy firmy, które są dziś wyżej od Ciebie. Dostajesz listę rzeczy do poprawy w kolejności od najważniejszej.</p>" },
+        { "icon": "list", "tag": "Na start", "title": "Lista fraz i miejscowości", "html": "<p>Ustalam z Tobą do 10 fraz, na których najbardziej Ci zależy, na przykład „usługa + miasto”, i miejscowości, z których chcesz mieć klientów.</p>" },
+        { "icon": "chart", "tag": "Na start", "title": "Pomiar telefonów i zapytań", "html": "<p>Ustawiam statystyki wizytówki, Google Search Console i pomiar kliknięć w telefon oraz formularza na stronie, żeby było widać, co przynosi efekt.</p>" },
+        { "icon": "report", "tag": "Co miesiąc", "title": "Raport i plan", "html": "<p>Co miesiąc dostajesz krótki raport: co zrobiłem, co się zmieniło i co planuję dalej. Bez kilkunastu stron wykresów, których nikt nie czyta.</p>" }
+      ]
+    },
+    {
+      "type": "mock",
+      "id": "raport",
+      "flip": true,
+      "eyebrow": "Raport",
+      "h2": "Co miesiąc wiesz, <span class=\"accent\">ile telefonów przyszło z Google</span>",
+      "before": "<p>Raport pokazuje rzeczy, które przekładają się na klientów: ile osób zobaczyło wizytówkę, ile zadzwoniło, ile wyznaczyło trasę i ile weszło na stronę. Pozycje w Mapach też są, ale nie są najważniejsze.</p><p>Dostęp do wizytówki, Search Console i Google Analytics zostaje przy Tobie. Ja dostaję uprawnienia menedżera i w każdej chwili możesz je odebrać.</p>",
+      "mock": "report",
+      "mockProps": {
+        "title": "Raport: pozycjonowanie lokalne",
+        "rows": ["Wyświetlenia wizytówki w wyszukiwarce i Mapach", "Kliknięcia „Zadzwoń”, „Trasa” i „Witryna”", "Pozycje w Mapach na wybrane frazy", "Wejścia na stronę z Google (Search Console)", "Nowe opinie i odpowiedzi na nie"]
+      }
+    },
+    {
+      "type": "expect",
+      "id": "efekty",
+      "eyebrow": "Czego się spodziewać",
+      "h2": "Kiedy zobaczysz <span class=\"accent\">efekty</span>",
+      "intro": ["Tempo zależy od branży, konkurencji w Twoim mieście i od tego, od jakiego stanu zaczynamy. Tak to wygląda zwykle."],
+      "items": [
+        { "when": "1. miesiąc", "title": "Porządek", "html": "Poprawiona wizytówka, spójne dane w sieci, ustawiony pomiar. Często już wtedy rośnie liczba wyświetleń profilu." },
+        { "when": "2–4 mies.", "title": "Pierwsze zmiany", "html": "Wyższe pozycje w Mapach na frazy blisko adresu firmy i pierwsze nowe opinie od klientów." },
+        { "when": "4–6 mies.", "title": "Stabilna widoczność", "html": "Firma pojawia się w pierwszej trójce w Mapach na część fraz, podstrony miast zaczynają zbierać wejścia." },
+        { "when": "6–12 mies.", "title": "Stały dopływ klientów", "html": "Wyniki trzymają się bez nagłych spadków, a raport pokazuje, które działania przynoszą telefony." }
+      ],
+      "after": "<p>Nie gwarantuję pierwszego miejsca. Nikt uczciwy tego nie zrobi, bo kolejność w Mapach ustala Google i zależy też od tego, gdzie stoi szukający. Gwarantuję regularną pracę, jasny raport i to, że nie użyję metod, za które Google karze.</p>"
+    },
+    {
+      "type": "pricing",
+      "id": "cennik",
+      "eyebrow": "Cennik",
+      "h2": "Ile kosztuje pozycjonowanie lokalne?",
+      "intro": ["Rozliczamy się co miesiąc, bez umowy na rok. Dokładną kwotę podaję po bezpłatnej analizie wizytówki."],
+      "items": [
+        {
+          "name": "Pozycjonowanie lokalne",
+          "note": "Abonament miesięczny",
+          "who": "Dla firmy, która obsługuje klientów z jednego miasta i okolic.",
+          "amount": "od 700 zł",
+          "unit": "netto / mies.",
+          "items": ["Analiza wizytówki i strony na start", "Do 10 fraz z nazwą miejscowości", "Prowadzenie wizytówki Google: usługi, zdjęcia, wpisy", "Poprawki na stronie pod frazy lokalne", "Porządek z danymi firmy w katalogach", "Miesięczny raport z telefonów i tras"],
+          "cta": "Zapytaj o wycenę",
+          "featured": true
+        }
+      ],
+      "aside": {
+        "title": "Działasz w całej Polsce albo w kilku miastach naraz?",
+        "html": "<p>Gdy klienci szukają Cię nie tylko w okolicy, ale w całym kraju, lepiej sprawdzi się pozycjonowanie całej strony: więcej fraz, treści i linków.</p>",
+        "href": "/pozycjonowanie-stron.html",
+        "cta": "Zobacz pozycjonowanie stron"
+      },
+      "note": "Ceny netto, doliczam 23% VAT. Bezpłatną analizę wizytówki odsyłam w ciągu 24 godzin."
+    },
+    {
+      "type": "timeline",
+      "id": "jak-pracuje",
+      "eyebrow": "Jak pracuję",
+      "h2": "Od rozmowy do <span class=\"accent\">pierwszego raportu</span>",
+      "items": [
+        { "title": "Bezpłatna analiza", "time": "do 24 godzin", "html": "<p>Podajesz nazwę firmy i miasto. Sprawdzam wizytówkę, stronę i konkurencję, a potem mówię wprost, co warto poprawić i czy pozycjonowanie ma u Ciebie sens.</p>" },
+        { "title": "Dostępy i pomiar", "time": "pierwszy tydzień", "html": "<p>Dodajesz mnie jako menedżera wizytówki i do Search Console. Ustawiam pomiar telefonów i zapytań, żeby od początku było z czym porównywać.</p>" },
+        { "title": "Porządki", "time": "2–4 tygodnie", "html": "<p>Poprawiam wizytówkę, dane w katalogach i stronę. Przygotowuję link do opinii i wiadomości, którymi poprosisz klientów.</p>" },
+        { "title": "Praca co miesiąc", "time": "na bieżąco", "html": "<p>Wpisy w wizytówce, odpowiedzi na opinie, kolejne poprawki na stronie i nowe miejscowości. Na koniec miesiąca raport i krótka rozmowa o planie.</p>" }
+      ]
+    },
+    {
+      "type": "reviews",
+      "id": "opinie",
+      "eyebrow": "Opinie",
+      "h2": "Co mówią <span class=\"accent\">klienci</span>",
+      "limit": 3,
+      "note": "Opinie dotyczą głównie stron internetowych, które dla tych firm zrobiłem."
+    },
+    {
+      "type": "faq",
+      "id": "pytania",
+      "eyebrow": "Pytania",
+      "h2": "Najczęstsze pytania o pozycjonowanie lokalne",
+      "items": [
+        { "q": "Czym jest pozycjonowanie lokalne?", "a": "<p>To działania, dzięki którym firma pojawia się wyżej w Google i Mapach Google, gdy ktoś szuka usługi w swojej okolicy, na przykład „elektryk Konin” albo „kosmetyczka w pobliżu”. Obejmuje wizytówkę Google, opinie, dane firmy w katalogach i stronę dopasowaną do miejscowości.</p>" },
+        { "q": "Ile kosztuje pozycjonowanie lokalne?", "a": "<p>Od 700 zł netto miesięcznie. Cena zależy od branży, konkurencji w mieście i liczby miejscowości. Dokładną kwotę podaję po bezpłatnej analizie wizytówki.</p>" },
+        { "q": "Po jakim czasie widać efekty?", "a": "<p>Porządek w wizytówce często widać w statystykach już w pierwszym miesiącu. Wyższe pozycje w Mapach pojawiają się zwykle po 2–4 miesiącach, a stabilne wyniki po 6–12 miesiącach regularnej pracy.</p>" },
+        { "q": "Czym pozycjonowanie lokalne różni się od pozycjonowania stron?", "a": "<p>Lokalne skupia się na klientach z okolicy: Mapach, wizytówce i frazach z nazwą miasta. <a href=\"/pozycjonowanie-stron.html\">Pozycjonowanie stron</a> obejmuje więcej fraz bez nazwy miejscowości, treści i linki, i sprawdza się, gdy sprzedajesz w całej Polsce.</p>" },
+        { "q": "Czy wystarczy sama wizytówka, bez strony internetowej?", "a": "<p>Na start wizytówka wystarczy, żeby pojawiać się w Mapach. Strona pomaga jednak w dwóch rzeczach: Google sprawdza na niej, czym się zajmujesz i gdzie, a klient może zobaczyć ofertę i realizacje. Jeśli nie masz strony, mogę ją <a href=\"/tworzenie-stron-internetowych.html\">zrobić</a>.</p>" },
+        { "q": "Czy mogę być wysoko w Mapach w mieście, w którym nie mam siedziby?", "a": "<p>W Mapach duże znaczenie ma odległość od szukającego, więc najłatwiej być wysoko blisko adresu firmy. W dalszych miastach lepiej działają podstrony miast i zwykłe wyniki wyszukiwania. Mówię o tym wprost przed startem.</p>" },
+        { "q": "Czy kupujesz albo piszesz opinie?", "a": "<p>Nie. Fałszywe opinie łamią zasady Google, są usuwane, a wizytówka może dostać ostrzeżenie widoczne dla klientów. Pomagam za to zbierać prawdziwe opinie: link, kod QR i gotowe wiadomości do klientów.</p>" },
+        { "q": "Kto jest właścicielem wizytówki?", "a": "<p>Ty. Ja dostaję uprawnienia menedżera, a Ty w każdej chwili możesz je odebrać. Tak samo jest z Search Console i Google Analytics.</p>" },
+        { "q": "Czy podpisujemy umowę na rok?", "a": "<p>Nie. Rozliczamy się miesięcznie i możesz zrezygnować w dowolnym momencie. Wolę, żebyś został, bo widzisz efekty w raporcie.</p>" },
+        { "q": "Czy pracujesz z firmami spoza regionu konińskiego?", "a": "<p>Tak, pracuję zdalnie z firmami z całej Polski. Najlepiej znam Konin, Turek, Koło, Słupcę i okolice, bo stąd jestem. Dla firm z Konina mam osobną stronę: <a href=\"/pozycjonowanie-stron-konin.html\">pozycjonowanie stron w Koninie</a>.</p>" },
+        { "q": "Czy pozycjonowanie lokalne pomaga w ChatGPT?", "a": "<p>Może pomóc. Asystenci AI, gdy polecają firmy z okolicy, korzystają z wizytówek, opinii, katalogów i stron firm. Spójne, aktualne dane zwiększają szansę, że Twoja firma się pojawi, ale nikt nie może tego zagwarantować.</p>" }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "wiecej",
+      "eyebrow": "Więcej",
+      "h2": "Przeczytaj, zanim zdecydujesz",
+      "items": [
+        { "tag": "Konin", "title": "Pozycjonowanie stron w Koninie", "text": "Oferta dla firm z Konina i powiatu konińskiego, z lokalnymi przykładami.", "href": "/pozycjonowanie-stron-konin.html", "more": "Zobacz ofertę" },
+        { "tag": "Poradnik", "title": "Wizytówka Google krok po kroku", "text": "Jak uzupełnić Profil Firmy w Google, żeby być wyżej w wynikach lokalnych.", "href": "/blog-google-moja-firma-wizytowka.html" },
+        { "tag": "Poradnik", "title": "Pozycjonowanie lokalne dla małych firm", "text": "Od czego zacząć i kiedy pojawiają się pierwsze efekty.", "href": "/blog-pozycjonowanie-lokalne-dla-malych-firm.html" },
+        { "tag": "Poradnik", "title": "Firma w kilku miastach", "text": "Jak zdobywać klientów z Konina, Turku, Koła i Słupcy bez kar od Google.", "href": "/blog-firma-w-kilku-miastach-konin-turek-kolo-slupca.html" }
+      ]
+    },
+    {
+      "type": "cta",
+      "h2": "Sprawdzę Twoją wizytówkę za darmo"
+    }
+  ]
+}

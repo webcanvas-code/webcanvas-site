@@ -207,7 +207,7 @@
  przesłana i akceptowana? Te informacje są kluczowe dla każdej strony dbającej
  o widoczność w wyszukiwarce. O tym, jak pozycjonowanie wpływa na wyniki
  biznesowe, przeczytasz szerzej na naszej stronie o
- <a href="/pozycjonowanie-seo.html">pozycjonowaniu SEO</a>.
+ <a href="/pozycjonowanie-stron.html">pozycjonowaniu SEO</a>.
  </p>
  <h2>Jak ustawić śledzenie konwersji w GA4</h2>
  <p>

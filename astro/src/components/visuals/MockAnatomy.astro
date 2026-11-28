@@ -1,0 +1,53 @@
+---
+// Makieta strony firmowej z ponumerowanymi strefami (1–6).
+// Podświetlenie strefy po najechaniu na punkt listy robi CSS w ServicePage (:has), bez JS.
+---
+<figure class="an" aria-hidden="true">
+  <div class="an__page">
+    <div class="an__zone an__nav" data-n="1"><i class="an__logo"></i><span class="an__lines"><i></i><i></i><i></i></span><i class="an__tel"></i><b>1</b></div>
+    <div class="an__zone an__hero" data-n="2"><i class="an__h"></i><i class="an__h an__h--short"></i><i class="an__p"></i><i class="an__btn"></i><b>2</b></div>
+    <div class="an__zone an__proof" data-n="3"><span class="an__stars">★★★★★</span><i class="an__p"></i><b>3</b></div>
+    <div class="an__zone an__offer" data-n="4"><i></i><i></i><i></i><b>4</b></div>
+    <div class="an__zone an__work" data-n="5"><i></i><i></i><b>5</b></div>
+    <div class="an__zone an__form" data-n="6"><i class="an__field"></i><i class="an__field"></i><i class="an__btn"></i><b>6</b></div>
+  </div>
+</figure>
+
+<style>
+  .an { margin: 0; width: 100%; max-width: 460px; justify-self: center; }
+  .an__page {
+    display: grid; gap: 10px; padding: 14px; border-radius: var(--r-lg); background: var(--white);
+    border: 1px solid var(--line-light); box-shadow: 0 40px 80px -48px rgb(26 21 19 / 0.5);
+  }
+  .an__zone {
+    position: relative; border-radius: 10px; padding: 12px; background: var(--paper-2);
+    outline: 2px solid transparent; outline-offset: 2px; transition: outline-color .25s var(--ease), background-color .25s var(--ease);
+  }
+  .an__zone > b {
+    position: absolute; top: -8px; right: -8px; width: 26px; height: 26px; border-radius: 50%;
+    display: grid; place-items: center; background: var(--ink); color: #fff; font-size: 12px; font-weight: 640;
+    transition: background-color .25s var(--ease), transform .25s var(--ease);
+  }
+  .an__zone.is-on { outline-color: var(--rose); background: rgb(225 29 72 / 0.08); }
+  .an__zone.is-on > b { background: var(--rose); transform: scale(1.12); }
+  .an i { display: block; border-radius: 5px; background: rgb(26 21 19 / 0.12); }
+  .an__nav { display: flex; align-items: center; gap: 10px; padding-block: 10px; }
+  .an__logo { width: 34px; height: 12px; background: var(--rose) !important; }
+  .an__lines { display: flex; gap: 6px; flex: 1; }
+  .an__lines i { width: 26px; height: 7px; }
+  .an__tel { width: 64px; height: 18px; border-radius: 999px !important; background: rgb(225 29 72 / 0.35) !important; }
+  .an__hero { display: grid; gap: 8px; padding-block: 22px; }
+  .an__h { height: 16px; width: 88%; background: rgb(26 21 19 / 0.32) !important; }
+  .an__h--short { width: 56%; }
+  .an__p { height: 8px; width: 74%; }
+  .an__btn { margin-top: 6px; width: 96px; height: 24px; border-radius: 999px !important; background: var(--rose) !important; }
+  .an__proof { display: flex; align-items: center; gap: 12px; }
+  .an__stars { color: var(--amber); font-size: 13px; letter-spacing: 1px; }
+  .an__proof .an__p { flex: 1; }
+  .an__offer, .an__work { display: grid; gap: 8px; grid-template-columns: repeat(3, 1fr); }
+  .an__work { grid-template-columns: repeat(2, 1fr); }
+  .an__offer i { height: 46px; background: var(--white) !important; border: 1px solid var(--line-light); }
+  .an__work i { height: 56px; background: rgb(26 21 19 / 0.16); }
+  .an__form { display: grid; gap: 8px; }
+  .an__field { height: 18px; background: var(--white) !important; border: 1px solid var(--line-light); }
+</style>

@@ -198,9 +198,10 @@
  </p>
  <p>
  Chcesz sprawdzić, jak Twoja firma wypada w lokalnych wynikach Google?
- Przygotowujemy bezpłatny audyt widoczności i plan działania dopasowany
- do Twojego miasta i branży.
+ Bezpłatnie przeanalizuję Twoją wizytówkę i powiem, co poprawić w pierwszej kolejności.
+ Zobacz też, jak wygląda moje <a href="/pozycjonowanie-lokalne.html">pozycjonowanie lokalne</a>
+ i ile kosztuje.
  </p>
  <a href="/#kontakt">
- Zamów bezpłatny audyt SEO
+ Zamów bezpłatną analizę wizytówki
  </a>

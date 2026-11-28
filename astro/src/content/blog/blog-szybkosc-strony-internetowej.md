@@ -248,7 +248,7 @@
  </p>
  <p>
  Optymalizacja szybkości strony to jeden z elementów
- <a href="/pozycjonowanie-seo.html">pozycjonowania SEO</a>,
+ <a href="/pozycjonowanie-stron.html">pozycjonowania SEO</a>,
  który często jest pomijany przez właścicieli firm skupionych na treściach
  i linkach. Tymczasem wolna strona potrafi zniwelować efekty nawet dobrze
  prowadzonego content marketingu.

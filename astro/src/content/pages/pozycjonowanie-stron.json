@@ -1,0 +1,343 @@
+{
+  "slug": "pozycjonowanie-stron",
+  "kind": "service",
+  "title": "Pozycjonowanie stron internetowych SEO dla firm | WebCanvas",
+  "description": "Pozycjonowanie stron internetowych dla firm z całej Polski: audyt SEO od 700 zł, stała obsługa od 1500 zł netto miesięcznie, miesięczny raport z ruchu i zapytań. Bez umowy na rok.",
+  "ogTitle": "Pozycjonowanie stron internetowych SEO dla firm | WebCanvas",
+  "ogImage": "/img/og-image.png",
+  "path": "/pozycjonowanie-stron.html",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Pozycjonowanie stron internetowych SEO",
+      "serviceType": "Pozycjonowanie stron internetowych (SEO)",
+      "description": "Pozycjonowanie stron internetowych dla firm: audyt SEO, optymalizacja techniczna, treści i struktura strony, budowa linków, widoczność w odpowiedziach AI i miesięczne raportowanie.",
+      "url": "https://web-canvas.pl/pozycjonowanie-stron.html",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Audyt SEO",
+          "priceCurrency": "PLN",
+          "price": "700",
+          "priceSpecification": { "@type": "PriceSpecification", "price": "700", "priceCurrency": "PLN", "valueAddedTaxIncluded": false }
+        },
+        {
+          "@type": "Offer",
+          "name": "Stała obsługa SEO",
+          "priceCurrency": "PLN",
+          "price": "1500",
+          "priceSpecification": { "@type": "UnitPriceSpecification", "price": "1500", "priceCurrency": "PLN", "unitText": "miesiąc", "valueAddedTaxIncluded": false }
+        }
+      ],
+      "provider": {
+        "@type": "ProfessionalService",
+        "name": "WebCanvas",
+        "url": "https://web-canvas.pl/",
+        "telephone": "+48 739 043 596",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Biele 126",
+          "addressLocality": "Sompolno",
+          "postalCode": "62-610",
+          "addressCountry": "PL"
+        }
+      },
+      "areaServed": { "@type": "Country", "name": "Polska" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://web-canvas.pl/" },
+        { "@type": "ListItem", "position": 2, "name": "Pozycjonowanie stron", "item": "https://web-canvas.pl/pozycjonowanie-stron.html" }
+      ]
+    }
+  ],
+  "hero": {
+    "crumbs": [
+      { "label": "Strona główna", "href": "/" },
+      { "label": "Pozycjonowanie stron" }
+    ],
+    "h1": "Pozycjonowanie stron internetowych dla firm",
+    "accent": "dla firm",
+    "lead": [
+      "Audyt, regularne działania i miesięczne raportowanie. Pomagam firmom pojawiać się wyżej w wynikach Google na frazy, które wpisują ich potencjalni klienci. Bez obietnic bez pokrycia i bez długoterminowych umów na start."
+    ],
+    "bullets": [
+      "Audyt techniczny i plan działań na start",
+      "Raport z ruchu i zapytań, nie tylko z pozycji",
+      "Search Console i Google Analytics zostają Twoje"
+    ],
+    "buttons": [
+      { "label": "Bezpłatna wycena SEO", "href": "/#kontakt", "primary": true },
+      { "label": "Zadzwoń: 739 043 596", "href": "tel:+48739043596", "primary": false }
+    ],
+    "visual": {
+      "kind": "orbit",
+      "label": "Grafika: Twoja strona w środku, a wokół niej wyszukiwarka, treści, linki, szybkość, raport i ChatGPT, czyli obszary, nad którymi pracuję w pozycjonowaniu.",
+      "center": { "icon": "browser", "label": "Twoja strona" },
+      "satellites": [
+        { "icon": "search", "label": "Google" },
+        { "icon": "link", "label": "Linki" },
+        { "icon": "pen", "label": "Treści" },
+        { "icon": "sparkle", "label": "ChatGPT" },
+        { "icon": "bolt", "label": "Szybkość" },
+        { "icon": "chart", "label": "Raport" }
+      ]
+    }
+  },
+  "sections": [
+    {
+      "type": "problems",
+      "id": "problemy",
+      "eyebrow": "Skąd ten problem",
+      "h2": "Strona jest, ale z Google <span class=\"accent\">nie przychodzą zapytania</span>",
+      "intro": ["Zwykle to nie jedna wielka przyczyna, tylko kilka drobnych, które razem blokują stronę. Te trzy widzę najczęściej."],
+      "items": [
+        {
+          "title": "Strona nie odpowiada na pytania klientów",
+          "html": "<p>Podstrony mają po kilka zdań o firmie, a klient szuka konkretów: ceny, terminu, zakresu, przykładów. Google pokazuje wtedy strony, które te odpowiedzi mają.</p>",
+          "fix": "Układam mapę fraz i dopisuję treści, które odpowiadają na to, o co klienci naprawdę pytają."
+        },
+        {
+          "title": "Błędy techniczne, których nie widać",
+          "html": "<p>Wolne ładowanie na telefonie, podstrony wyłączone z indeksowania, zdublowane tytuły. Z zewnątrz strona wygląda dobrze, a Google ma problem, żeby ją zrozumieć.</p>",
+          "fix": "Zaczynam od audytu technicznego i naprawiam błędy w kolejności od tych, które najbardziej szkodzą."
+        },
+        {
+          "title": "Nikt nie mierzy efektów",
+          "html": "<p>Firma płaci za SEO, ale nie wie, ile zapytań przyszło z Google. Raport pokazuje pozycje kilku fraz i nic więcej.</p>",
+          "fix": "Ustawiam pomiar zapytań i telefonów ze strony, a w raporcie pokazuję ruch i kontakty, nie tylko pozycje."
+        }
+      ]
+    },
+    {
+      "type": "mock",
+      "id": "google",
+      "eyebrow": "Jak ocenia Google",
+      "h2": "Google sprawdza, czy strona <span class=\"accent\">odpowiada na pytanie</span>",
+      "before": "<p>Liczba powtórzeń słowa kluczowego dawno przestała wystarczać. Dziś wyżej są strony, które dobrze odpowiadają na pytanie, szybko działają na telefonie i są wiarygodne. Nad tymi trzema rzeczami pracuję co miesiąc.</p>",
+      "points": [
+        { "icon": "chat", "title": "Odpowiedź na pytanie", "html": "Treść, która mówi klientowi to, czego szukał: zakres, cenę, czas, przykłady. Bez lania wody." },
+        { "icon": "bolt", "title": "Szybkość i technika", "html": "Szybkie ładowanie na telefonie, poprawne indeksowanie, dane strukturalne. Google ocenia stronę całościowo, nie tylko jej treść." },
+        { "icon": "shield", "title": "Wiarygodność", "html": "Kto stoi za firmą, opinie klientów i linki z innych stron, które o Tobie piszą." }
+      ],
+      "mock": "serp"
+    },
+    {
+      "type": "areas",
+      "id": "zakres",
+      "eyebrow": "Zakres usługi",
+      "h2": "Co wchodzi w <span class=\"accent\">miesięczną obsługę SEO</span>",
+      "intro": ["Pozycjonowanie to nie jednorazowa usługa. To proces, który wymaga regularnych działań w kilku obszarach jednocześnie."],
+      "tabsLabel": "Zakres pozycjonowania stron",
+      "items": [
+        {
+          "icon": "search",
+          "title": "Audyt SEO na start",
+          "html": "<p>Każdą współpracę zaczynam od audytu technicznego strony, analizy słów kluczowych i sprawdzenia konkurencji. Na tej podstawie buduję plan działań z konkretnymi priorytetami, nie listą życzeń.</p>",
+          "lists": [
+            { "label": "Co sprawdzam", "items": ["Indeksowanie, błędy i przekierowania", "Szybkość i działanie na telefonie", "Frazy, na które strona już się pokazuje, i te, których brakuje", "Strony konkurencji z pierwszej dziesiątki"] }
+          ],
+          "care": "audyt kończy się listą zadań w kolejności, a nie raportem na 80 stron, którego nikt nie wdroży."
+        },
+        {
+          "icon": "bolt",
+          "title": "Optymalizacja techniczna",
+          "html": "<p>Monitoruję prędkość ładowania, strukturę URL, dane strukturalne, indeksowanie i Core Web Vitals. Błędy techniczne naprawiam na bieżąco, bo Google ocenia stronę całościowo, nie tylko jej treść.</p>",
+          "lists": [
+            { "label": "Co robię", "items": ["Poprawiam szybkość ładowania i wyniki Core Web Vitals", "Porządkuję adresy, przekierowania i mapę strony", "Dodaję dane strukturalne (firma, usługi, FAQ, artykuły)"] }
+          ],
+          "care": "zmiany techniczne wprowadzam tak, żeby nie zepsuć tego, co już działa. Przed większą zmianą mówię, co i dlaczego robię."
+        },
+        {
+          "icon": "pen",
+          "title": "Treści i meta dane",
+          "html": "<p>Aktualizuję tytuły, opisy, nagłówki i treści podstron pod frazy z realnym potencjałem. Dbam o to, żeby każda podstrona odpowiadała na konkretne zapytanie użytkownika, a nie tylko zawierała słowo kluczowe.</p>",
+          "lists": [
+            { "label": "Co robię", "items": ["Układam mapę fraz: która podstrona odpowiada za którą frazę", "Poprawiam istniejące podstrony i dopisuję nowe", "Piszę artykuły, które odpowiadają na pytania klientów"] }
+          ],
+          "care": "jedna fraza ma jedną podstronę. Kilka podstron o tym samym konkuruje ze sobą i żadna nie jest wysoko."
+        },
+        {
+          "icon": "link",
+          "title": "Budowa profilu linków",
+          "html": "<p>Pozyskuję wartościowe linki z zewnętrznych serwisów, które zwiększają autorytet strony w oczach Google. Pracuję wyłącznie z zaufanymi źródłami, bez farm linków i technik grożących karą algorytmiczną.</p>",
+          "lists": [
+            { "label": "Co robię", "items": ["Wpisy w sprawdzonych katalogach i serwisach branżowych", "Artykuły i wzmianki w lokalnych i branżowych portalach", "Odzyskuję linki z miejsc, które już piszą o Twojej firmie"] }
+          ],
+          "care": "nie kupuję pakietów setek linków. Kilka linków z prawdziwych stron daje więcej i nie grozi karą."
+        },
+        {
+          "icon": "sparkle",
+          "title": "Widoczność w odpowiedziach AI",
+          "html": "<p>Coraz więcej osób pyta ChatGPT, Gemini albo widzi odpowiedź AI nad wynikami Google. Te systemy cytują strony, które jasno odpowiadają na pytania i mają spójne informacje o firmie.</p>",
+          "lists": [
+            { "label": "Co robię", "items": ["Piszę krótkie, konkretne odpowiedzi na początku sekcji", "Dbam o spójne dane firmy na stronie i w innych serwisach", "Sprawdzam, co asystenci AI mówią o Twojej firmie i branży"] }
+          ],
+          "care": "nikt nie zagwarantuje cytowania w ChatGPT. Dobre SEO jest tu fundamentem, a nie osobną usługą."
+        },
+        {
+          "icon": "pin",
+          "title": "Pozycjonowanie lokalne",
+          "html": "<p>Dla firm obsługujących lokalny rynek dbam o widoczność na frazy z nazwą miasta, optymalizację wizytówki Google oraz pojawianie się w Mapach Google. Klienci z okolicy powinni znajdować Cię jako pierwsi.</p><p>Działam m.in. w <a href=\"/strony-internetowe-konin.html\">Koninie</a>, <a href=\"/strony-internetowe-turek.html\">Turku</a>, <a href=\"/strony-internetowe-kolo.html\">Kole</a>, <a href=\"/strony-internetowe-slupca.html\">Słupcy</a> i <a href=\"/strony-internetowe-poznan.html\">Poznaniu</a>. Masz firmę w regionie konińskim? Zobacz ofertę <a href=\"/pozycjonowanie-stron-konin.html\">pozycjonowania stron w Koninie</a>.</p>",
+          "lists": [
+            { "label": "Więcej", "items": ["Szczegóły i cena od 700 zł: <a href=\"/pozycjonowanie-lokalne.html\">pozycjonowanie lokalne</a>"] }
+          ],
+          "care": "jeśli klienci szukają Cię głównie w jednym mieście, często wystarczy samo pozycjonowanie lokalne, taniej niż pełne SEO."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "id": "kiedys-dzis",
+      "eyebrow": "Różnica",
+      "h2": "SEO, które działało kiedyś, <span class=\"accent\">dziś szkodzi</span>",
+      "intro": ["Część firm wciąż sprzedaje pozycjonowanie tak, jak robiło się je kilka lat temu. Tak wygląda różnica."],
+      "rowHeads": true,
+      "columns": ["", "Tak pozycjonowano kiedyś", "Tak pracuję dziś"],
+      "rows": [
+        ["Treści", "Krótkie teksty z powtarzaną frazą", "Pełne odpowiedzi na pytania klientów, jedna fraza na podstronę"],
+        ["Linki", "Setki linków z katalogów i zapleczy", "Kilka linków z prawdziwych stron branżowych i lokalnych"],
+        ["Technika", "Na drugim planie", "Szybkość, Core Web Vitals i dane strukturalne od pierwszego miesiąca"],
+        ["Raport", "Pozycje wybranych fraz", "Ruch z Google, zapytania i telefony ze strony, potem pozycje"],
+        ["Umowa", "Na 12 miesięcy z karą za wypowiedzenie", "Rozliczenie miesięczne, możesz zrezygnować w każdej chwili"]
+      ]
+    },
+    {
+      "type": "setup",
+      "id": "na-start",
+      "eyebrow": "Na start",
+      "h2": "Co ustawiam, <span class=\"accent\">zanim zacznę pisać treści</span>",
+      "items": [
+        { "icon": "search", "tag": "Na start", "title": "Audyt i plan poprawek", "html": "<p>Lista błędów technicznych i treściowych w kolejności od najważniejszych, z informacją, co naprawiam ja, a co wymaga Twojej decyzji.</p>" },
+        { "icon": "chart", "tag": "Na start", "title": "Search Console, GA4 i konwersje", "html": "<p>Podłączam Google Search Console i Google Analytics 4 oraz ustawiam pomiar formularzy i kliknięć w telefon. Konta są Twoje.</p>" },
+        { "icon": "list", "tag": "Na start", "title": "Mapa fraz i struktura", "html": "<p>Ustalam, które frazy mają sens, i przypisuję każdą do jednej podstrony. Jeśli którejś brakuje, planuję nową.</p>" },
+        { "icon": "report", "tag": "Co miesiąc", "title": "Raport i rozmowa", "html": "<p>Co miesiąc dostajesz raport z pozycjami na kluczowe frazy, ruchem organicznym, wykonanymi działaniami i planem na kolejny miesiąc. Widzisz, co robię i jakie to przynosi efekty.</p>" }
+      ]
+    },
+    {
+      "type": "mock",
+      "id": "raport",
+      "flip": true,
+      "eyebrow": "Raport",
+      "h2": "Raport, z którego wiesz, <span class=\"accent\">co przyniosło SEO</span>",
+      "before": "<p>Na koniec miesiąca przesyłam raport z wynikami i rozmawiamy o planie na kolejny miesiąc. Strategia ewoluuje razem z wynikami.</p><p>Najważniejsze są dla mnie zapytania i telefony ze strony, dlatego ustawiam ich pomiar na samym początku. Pozycje fraz są w raporcie, ale nie są celem samym w sobie.</p>",
+      "mock": "report",
+      "mockProps": {
+        "title": "Raport: pozycjonowanie strony",
+        "rows": ["Ruch z Google: kliknięcia i wyświetlenia", "Frazy, na które strona pokazuje się wyżej", "Zapytania z formularza i kliknięcia w telefon", "Poprawki techniczne z tego miesiąca", "Nowe treści i linki"]
+      }
+    },
+    {
+      "type": "expect",
+      "id": "efekty",
+      "eyebrow": "Oczekiwania",
+      "h2": "Kiedy pojawią się <span class=\"accent\">efekty pozycjonowania?</span>",
+      "intro": ["Pozycjonowanie to inwestycja w widoczność, która buduje się przez kilka miesięcy, ale procentuje przez lata."],
+      "items": [
+        { "when": "1. miesiąc", "title": "Audyt i poprawki", "html": "Naprawione błędy techniczne, ustawiony pomiar, mapa fraz. Strona jest gotowa, żeby rosnąć." },
+        { "when": "2–4 mies.", "title": "Pierwsze zmiany", "html": "Pierwsze zmiany pozycji w Google są zazwyczaj widoczne po 2 do 4 miesiącach od startu." },
+        { "when": "4–6 mies.", "title": "Więcej ruchu", "html": "Nowe i poprawione podstrony zbierają wejścia, w raporcie widać pierwsze zapytania z Google." },
+        { "when": "6–12 mies.", "title": "Stabilne wyniki", "html": "Stabilne wyniki na konkurencyjnych frazach budują się przez 6 do 12 miesięcy regularnych działań." }
+      ],
+      "after": "<p>Firmy, które oczekują efektów po 2 tygodniach, najczęściej kończą z agencją stosującą techniki dające chwilowy wzrost, po którym następuje kara algorytmiczna i utrata całego dorobku. Pracuję metodami, które są bezpieczne i których efekty nie znikają po zakończeniu współpracy.</p><p>Tempo wzrostu zależy od branży, konkurencyjności fraz, stanu technicznego strony i historii domeny. Dlatego przed startem robię audyt i mówię wprost, czego możesz się spodziewać w Twoim konkretnym przypadku.</p>"
+    },
+    {
+      "type": "pricing",
+      "id": "cennik",
+      "eyebrow": "Inwestycja",
+      "h2": "Ile kosztuje pozycjonowanie strony?",
+      "intro": ["Rozliczamy się miesięcznie. Każdy projekt wyceniam indywidualnie po audycie, ale poniżej znajdziesz orientacyjne widełki."],
+      "items": [
+        {
+          "name": "Audyt SEO",
+          "note": "Jednorazowo",
+          "who": "Dla firmy, która chce wiedzieć, co blokuje stronę, zanim zdecyduje o stałej obsłudze.",
+          "amount": "od 700 zł",
+          "unit": "netto",
+          "items": ["Audyt techniczny strony", "Analiza fraz i konkurencji", "Lista poprawek w kolejności od najważniejszych", "Omówienie wyników na rozmowie"],
+          "cta": "Zamów audyt",
+          "featured": false
+        },
+        {
+          "name": "Rozwój",
+          "note": "Abonament miesięczny",
+          "who": "Dla firm chcących budować widoczność na szerszy rynek.",
+          "amount": "od 1 500 zł",
+          "unit": "netto / mies.",
+          "items": ["Audyt SEO na start", "Do 30 fraz kluczowych", "Optymalizacja on-page i techniczna", "Budowa linków zewnętrznych", "Miesięczny raport z analizą"],
+          "cta": "Zapytaj o wycenę",
+          "featured": true
+        },
+        {
+          "name": "Intensywny",
+          "note": "Abonament miesięczny",
+          "who": "Dla firm w konkurencyjnych branżach i na ogólnopolski rynek.",
+          "amount": "od 2 500 zł",
+          "unit": "netto / mies.",
+          "items": ["Rozszerzony audyt SEO", "Nieograniczona liczba fraz", "Tworzenie nowych treści SEO", "Intensywna budowa linków", "Raport + call z omówieniem wyników"],
+          "cta": "Zapytaj o wycenę",
+          "featured": false
+        }
+      ],
+      "note": "Ceny netto, doliczam 23% VAT. Działasz głównie w jednym mieście? Zobacz pozycjonowanie lokalne od 700 zł miesięcznie."
+    },
+    {
+      "type": "timeline",
+      "id": "jak-pracuje",
+      "eyebrow": "Jak pracuję",
+      "h2": "Proces współpracy SEO <span class=\"accent\">krok po kroku</span>",
+      "items": [
+        { "title": "Audyt i analiza", "time": "pierwsze 1–2 tygodnie", "html": "<p>Sprawdzam stan techniczny strony, analizuję słowa kluczowe i badam konkurencję. Na tej podstawie ustalam plan działań i priorytety.</p>" },
+        { "title": "Wdrożenie optymalizacji", "time": "pierwszy miesiąc", "html": "<p>Wprowadzam zmiany techniczne i treściowe na stronie. Optymalizuję istniejące podstrony i tworzę nowe treści pod zidentyfikowane frazy.</p>" },
+        { "title": "Regularne działania", "time": "co miesiąc", "html": "<p>Co miesiąc realizuję zaplanowane działania: budowa linków, aktualizacja treści, poprawki techniczne i monitoring wyników w Google Search Console.</p>" },
+        { "title": "Raport i planowanie", "time": "koniec miesiąca", "html": "<p>Na koniec miesiąca przesyłam raport z wynikami i rozmawiamy o planie na kolejny miesiąc. Strategia ewoluuje razem z wynikami.</p>" }
+      ]
+    },
+    {
+      "type": "reviews",
+      "id": "opinie",
+      "eyebrow": "Opinie",
+      "h2": "Co mówią <span class=\"accent\">klienci</span>",
+      "limit": 3,
+      "note": "Opinie dotyczą głównie stron internetowych, które dla tych firm zrobiłem."
+    },
+    {
+      "type": "faq",
+      "id": "pytania",
+      "eyebrow": "Pytania",
+      "h2": "Najczęstsze pytania o pozycjonowanie SEO",
+      "items": [
+        { "q": "Kiedy pojawią się pierwsze efekty pozycjonowania?", "a": "<p>Pierwsze zmiany pozycji w Google są zazwyczaj widoczne po 2 do 4 miesiącach od startu. Stabilne i trwałe wyniki budują się przez 6 do 12 miesięcy regularnych działań. Unikam technik, które dają szybki efekt, ale kończą się karą od Google.</p>" },
+        { "q": "Ile kosztuje pozycjonowanie strony internetowej?", "a": "<p>Stała obsługa SEO zaczyna się od 1500 zł netto miesięcznie, a jednorazowy audyt SEO od 700 zł netto. Dla firm działających w jednym mieście jest też <a href=\"/pozycjonowanie-lokalne.html\">pozycjonowanie lokalne</a> od 700 zł miesięcznie. Ostateczna cena zależy od konkurencyjności branży, zakresu słów kluczowych i stanu technicznego strony.</p>" },
+        { "q": "Co wchodzi w skład miesięcznej obsługi SEO?", "a": "<p>Monitoring pozycji i ruchu organicznego, optymalizacja treści i meta danych, budowa profilu linków, poprawki techniczne oraz miesięczny raport z wynikami i planem działań na kolejny miesiąc.</p>" },
+        { "q": "Czy gwarantujesz pierwsze miejsce w Google?", "a": "<p>Nie. Kolejność wyników ustala Google i nikt uczciwy nie może jej zagwarantować. Gwarantuję regularną pracę, jasny raport i metody, za które Google nie karze.</p>" },
+        { "q": "Czy kupujesz linki do mojej strony?", "a": "<p>Nie kupuję pakietów linków z farm i zapleczy, bo grożą karą. Zdobywam linki z prawdziwych serwisów: katalogów branżowych, lokalnych portali i stron, które już piszą o Twojej firmie.</p>" },
+        { "q": "Czy pozycjonujesz sklepy internetowe?", "a": "<p>Tak. W sklepie dochodzą kategorie, opisy produktów, filtry i duplikaty adresów, więc audyt jest szerszy. Sklepy na WooCommerce także <a href=\"/tworzenie-sklepow-internetowych.html\">tworzę</a>, więc znam je od strony technicznej.</p>" },
+        { "q": "Czy SEO ma sens, skoro Google pokazuje odpowiedzi AI?", "a": "<p>Tak. Odpowiedzi AI w Google i w ChatGPT korzystają ze stron, które są dobrze widoczne i jasno odpowiadają na pytania. Dobre SEO zwiększa szansę, że Twoja strona będzie jednym ze źródeł.</p>" },
+        { "q": "Czyje są konta Search Console i Google Analytics?", "a": "<p>Twoje. Zakładam je na Twoje konto Google albo dostaję dostęp do istniejących. Po zakończeniu współpracy wszystko zostaje u Ciebie.</p>" },
+        { "q": "Czy muszę zmieniać stronę, żeby ją pozycjonować?", "a": "<p>Zwykle nie. Większość poprawek da się wprowadzić na obecnej stronie. Jeśli strona jest bardzo wolna albo zbudowana tak, że Google jej nie czyta, powiem to po audycie i wtedy porozmawiamy o <a href=\"/tworzenie-stron-internetowych.html\">nowej stronie</a>.</p>" },
+        { "q": "Czy mogę zrezygnować z pozycjonowania w dowolnym momencie?", "a": "<p>Tak. Rozliczamy się miesięcznie bez długoterminowych umów na start. Zależy mi na tym, żebyś zostawał bo widzisz efekty, a nie dlatego że podpisałeś umowę na 12 miesięcy.</p>" },
+        { "q": "Czy pozycjonujesz strony dla firm spoza Konina?", "a": "<p>Tak, obsługuję firmy z całej Polski. Całą współpracę prowadzę zdalnie. Lokalizacja klienta nie ma znaczenia dla jakości i zakresu działań.</p>" }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "wiedza",
+      "eyebrow": "Wiedza",
+      "h2": "Przeczytaj zanim zdecydujesz",
+      "items": [
+        { "tag": "Usługa", "title": "Pozycjonowanie lokalne", "text": "Wizytówka Google, Mapy i frazy z nazwą miasta dla firm z jednego regionu.", "href": "/pozycjonowanie-lokalne.html", "more": "Zobacz ofertę" },
+        { "tag": "SEO", "title": "Pozycjonowanie lokalne dla małych firm. Od czego zacząć?", "text": "Jak działa pozycjonowanie lokalne, od czego zacząć i kiedy pojawiają się pierwsze efekty w wynikach Google.", "href": "/blog-pozycjonowanie-lokalne-dla-malych-firm.html" },
+        { "tag": "SEO", "title": "Szybkość strony internetowej", "text": "Jak czas ładowania wpływa na pozycję w Google i liczbę zapytań.", "href": "/blog-szybkosc-strony-internetowej.html" },
+        { "tag": "Strategia", "title": "Czy strona internetowa to inwestycja czy koszt?", "text": "Jak policzyć zwrot z inwestycji w stronę internetową i pozycjonowanie, zanim zdecydujesz się na wydatek.", "href": "/blog-strona-internetowa-inwestycja-czy-koszt.html" }
+      ]
+    },
+    {
+      "type": "cta",
+      "h2": "Zacznijmy od bezpłatnej analizy"
+    }
+  ]
+}

@@ -36,6 +36,9 @@ RewriteRule ^ - [F]
 RewriteCond %{HTTPS} !=on
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+# Stara strona SEO podzielona na dwie (28.11.2026)
+RewriteRule ^pozycjonowanie-seo\.html$ /pozycjonowanie-stron.html [R=301,L]
+
 # Redirect /index.html to the clean root URL (avoids duplicate-content and inconsistent address bar)
 RewriteCond %{THE_REQUEST} /index\.html[?\s] [NC]
 RewriteRule ^index\.html$ / [R=301,L]

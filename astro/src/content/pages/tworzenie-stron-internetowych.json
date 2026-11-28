@@ -1,6 +1,6 @@
 {
   "slug": "tworzenie-stron-internetowych",
-  "kind": "tworzenie-stron-internetowych",
+  "kind": "service",
   "title": "Tworzenie stron internetowych dla firm | WebCanvas",
   "description": "Profesjonalne tworzenie stron internetowych dla firm z całej Polski. Nowoczesny design, SEO od pierwszego dnia, szybkie wdrożenie i opieka po starcie. Bezpłatna wycena.",
   "ogTitle": "Tworzenie stron internetowych dla firm | WebCanvas",
@@ -24,11 +24,24 @@
           "addressLocality": "Sompolno",
           "postalCode": "62-610",
           "addressCountry": "PL"
-        }
+        },
+        "telephone": "+48 739 043 596"
       },
       "areaServed": {
         "@type": "Country",
         "name": "Polska"
+      },
+      "serviceType": "Projektowanie i wdrażanie stron internetowych",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "PLN",
+        "price": "1500",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "1500",
+          "priceCurrency": "PLN",
+          "valueAddedTaxIncluded": false
+        }
       }
     },
     {
@@ -48,52 +61,6 @@
           "item": "https://web-canvas.pl/tworzenie-stron-internetowych.html"
         }
       ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Ile kosztuje tworzenie strony internetowej?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Koszt tworzenia strony internetowej zależy od zakresu projektu. Landing page (Pakiet Pro) zaczyna się od 1 500 zł netto. Strona firmowa z panelem do edycji (Pakiet Unique) kosztuje od 2 500 zł netto, a sklep internetowy od 5 000 zł netto. Każdy projekt wyceniam indywidualnie po rozmowie o potrzebach."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Ile trwa tworzenie strony internetowej?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Landing page (Pakiet Pro) to zwykle 5–10 dni roboczych od zatwierdzenia briefu, strona firmowa (Pakiet Unique) 10–15 dni roboczych, a sklep internetowy 2–6 tygodni. Dokładny harmonogram ustalamy przed startem projektu."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Czy mogę samodzielnie edytować stronę po wdrożeniu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tak. W zależności od projektu dostarczam panel CMS lub szkolę z obsługi systemu, dzięki czemu możesz samodzielnie aktualizować treści, dodawać wpisy blogowe i zarządzać zdjęciami bez wiedzy technicznej."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Czy zajmujesz się też hostingiem i domeną?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tak. Pomagam dobrać hosting, skonfigurować domenę i certyfikat SSL. Po wdrożeniu oferuję opiekę powdrożeniową, żeby strona działała bez przerw i była na bieżąco aktualizowana."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Czy tworzycie strony dla firm spoza Konina?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tak, obsługuję firmy z całej Polski. Cały proces prowadzę zdalnie: brief, projekt, poprawki i wdrożenie. Lokalizacja klienta nie wpływa na jakość ani czas realizacji."
-          }
-        }
-      ]
     }
   ],
   "hero": {
@@ -108,10 +75,13 @@
     ],
     "h1": "Tworzenie stron internetowych dla firm",
     "accent": "internetowych",
-    "badge": "Usługa",
-    "metaLine": "Dla firm z całej Polski",
     "lead": [
-      "\n Projektuję i wdrażam strony internetowe, które przyciągają klientów i budują wiarygodność firmy w sieci.\n Bez szablonów z półki, bez podwykonawców. Jedna osoba odpowiedzialna za cały projekt, od briefu po wdrożenie.\n "
+      "Projektuję i wdrażam strony internetowe, które przyciągają klientów i budują wiarygodność firmy w sieci. Bez szablonów z półki, bez podwykonawców. Jedna osoba odpowiedzialna za cały projekt, od briefu po wdrożenie."
+    ],
+    "bullets": [
+      "Projekt, kod i wdrożenie robię sam, bez podwykonawców",
+      "SEO i szybkość ładowania ustawione od pierwszego dnia",
+      "Jasny zakres i cena przed startem, bez dopłat w trakcie"
     ],
     "buttons": [
       {
@@ -120,74 +90,228 @@
         "primary": true
       },
       {
-        "label": "Zobacz realizacje",
-        "href": "/realizacje.html",
+        "label": "Policz cenę online",
+        "href": "/wycena.html",
         "primary": false
       }
-    ]
+    ],
+    "visual": {
+      "kind": "browser",
+      "props": {
+        "project": "Meritoros"
+      }
+    }
   },
   "sections": [
     {
+      "type": "problems",
+      "id": "problemy",
+      "eyebrow": "Dlaczego strony nie działają",
+      "h2": "Ładna strona to za mało, <span class=\"accent\">jeśli nikt z niej nie dzwoni</span>",
+      "intro": [
+        "Najczęściej widzę te same cztery kłopoty. Każdy z nich da się rozwiązać już na etapie projektu, zanim strona trafi do sieci."
+      ],
+      "items": [
+        {
+          "title": "Na telefonie trudno ją obsłużyć",
+          "html": "<p>Drobny tekst, przyciski za blisko siebie, menu, które się nie otwiera. Klient z telefonu wychodzi po kilku sekundach.</p>",
+          "fix": "Projektuję najpierw wersję mobilną i sprawdzam ją na prawdziwych telefonach."
+        },
+        {
+          "title": "Google jej nie widzi",
+          "html": "<p>Brak nagłówków, opisów i danych strukturalnych. Strona istnieje, ale nie pojawia się na frazy, które wpisują klienci.</p>",
+          "fix": "Ustawiam SEO techniczne przy wdrożeniu, a nie jako dodatek po starcie."
+        },
+        {
+          "title": "Ładuje się za długo",
+          "html": "<p>Ciężki motyw, kilkanaście wtyczek i nieskompresowane zdjęcia. Każda sekunda czekania to mniej zapytań.</p>",
+          "fix": "Piszę lekki kod, kompresuję obrazy i nie dokładam wtyczek „na wszelki wypadek”."
+        },
+        {
+          "title": "Nie wiadomo, co zrobić dalej",
+          "html": "<p>Oferta schowana w akapitach, telefon tylko w stopce, formularz z dziesięcioma polami.</p>",
+          "fix": "Każda podstrona ma jeden cel i widoczny przycisk kontaktu."
+        }
+      ]
+    },
+    {
+      "type": "areas",
+      "id": "rodzaje",
+      "tabsLabel": "Rodzaje stron",
       "eyebrow": "Zakres usługi",
-      "h2": "Jakie strony internetowe tworzę",
+      "h2": "Jakie strony internetowe <span class=\"accent\">tworzę</span>",
       "intro": [
         "Od prostej wizytówki po rozbudowany portal. Każdy projekt dopasowuję do celów biznesowych i budżetu klienta."
       ],
       "items": [
         {
+          "icon": "browser",
           "title": "Strona wizytówkowa",
-          "html": "<p>Kompaktowa strona dla firm, które chcą zaznaczyć swoją obecność w sieci i ułatwić klientom kontakt. Zawiera informacje o firmie, ofercie, realizacjach i formularz kontaktowy.</p>\n <p>Dla kogo: zakłady usługowe, salony, gabinety, freelancerzy</p>"
+          "html": "<p>Kompaktowa strona dla firm, które chcą zaznaczyć swoją obecność w sieci i ułatwić klientom kontakt. Zawiera informacje o firmie, ofercie, realizacjach i formularz kontaktowy.</p>",
+          "lists": [
+            {
+              "label": "Dla kogo",
+              "items": [
+                "Zakłady usługowe",
+                "Salony i gabinety",
+                "Freelancerzy"
+              ]
+            },
+            {
+              "label": "Co zawiera",
+              "items": [
+                "O firmie, oferta, realizacje",
+                "Formularz i klikalny telefon",
+                "Mapa dojazdu i dane firmy"
+              ]
+            }
+          ]
         },
         {
+          "icon": "target",
           "title": "Landing page",
-          "html": "<p>Jednostronicowa strona nastawiona na jeden cel: pozyskanie zapytania, zapisu lub sprzedaży. Skuteczna jako strona kampanii reklamowej Google Ads lub Meta Ads.</p>\n <p>Dla kogo: kampanie reklamowe, promocje, nowe produkty i usługi</p>"
+          "html": "<p>Jednostronicowa strona nastawiona na jeden cel: pozyskanie zapytania, zapisu lub sprzedaży. Skuteczna jako strona kampanii reklamowej Google Ads lub Meta Ads.</p>",
+          "lists": [
+            {
+              "label": "Dla kogo",
+              "items": [
+                "Kampanie reklamowe",
+                "Promocje",
+                "Nowe produkty i usługi"
+              ]
+            }
+          ],
+          "care": "landing pod reklamę musi mieć ustawiony pomiar formularzy i telefonów, inaczej nie wiadomo, czy kampania się opłaca. Robię to przed startem reklam."
         },
         {
+          "icon": "pen",
           "title": "Strona firmowa z CMS",
-          "html": "<p>Rozbudowana strona z systemem zarządzania treścią, blogiem i wieloma podstronami. Możesz samodzielnie dodawać treści i aktualizować ofertę bez wiedzy technicznej.</p>\n <p>Dla kogo: firmy budujące widoczność w Google, agencje, marki z blogiem</p>"
+          "html": "<p>Rozbudowana strona z systemem zarządzania treścią, blogiem i wieloma podstronami. Możesz samodzielnie dodawać treści i aktualizować ofertę bez wiedzy technicznej.</p>",
+          "lists": [
+            {
+              "label": "Dla kogo",
+              "items": [
+                "Firmy budujące widoczność w Google",
+                "Agencje",
+                "Marki z blogiem"
+              ]
+            }
+          ],
+          "care": "każda usługa dostaje osobną podstronę. Jedna strona „Oferta” z listą wszystkiego rzadko wychodzi wysoko w Google."
         },
         {
+          "icon": "cart",
           "title": "Sklep internetowy",
-          "html": "<p>Kompletne rozwiązanie e-commerce z obsługą płatności, zarządzaniem zamówieniami i magazynem. Projektuję pod konwersję, nie tylko pod wygląd.</p>\n <p><a href=\"/tworzenie-sklepow-internetowych.html\">Więcej o tworzeniu sklepów na WooCommerce</a></p>\n <p>Dla kogo: firmy sprzedające produkty online, producenci, dystrybutorzy</p>"
+          "html": "<p>Kompletne rozwiązanie e-commerce z obsługą płatności, zarządzaniem zamówieniami i magazynem. Projektuję pod konwersję, nie tylko pod wygląd.</p><p><a href=\"/tworzenie-sklepow-internetowych.html\">Więcej o tworzeniu sklepów na WooCommerce</a></p>",
+          "lists": [
+            {
+              "label": "Dla kogo",
+              "items": [
+                "Firmy sprzedające produkty online",
+                "Producenci",
+                "Dystrybutorzy"
+              ]
+            }
+          ]
         }
       ]
     },
     {
-      "eyebrow": "Dlaczego ja",
-      "h2": "Co dostajesz zamawiając stronę w WebCanvas",
-      "intro": [],
+      "type": "anatomy",
+      "id": "z-czego-sklada-sie-strona",
+      "eyebrow": "Budowa strony",
+      "h2": "Z czego składa się strona, <span class=\"accent\">która przynosi zapytania</span>",
+      "intro": [
+        "Sześć elementów, które układam na każdej stronie firmowej. Najedź na punkt, żeby zobaczyć, gdzie leży na makiecie."
+      ],
       "items": [
         {
+          "title": "Nagłówek z telefonem",
+          "html": "Logo, krótkie menu i numer, który na telefonie dzwoni po jednym dotknięciu."
+        },
+        {
+          "title": "Pierwszy ekran",
+          "html": "Co robisz, dla kogo i gdzie, w jednym zdaniu. Pod nim przycisk, który prowadzi do kontaktu."
+        },
+        {
+          "title": "Dowody zaufania",
+          "html": "Opinie z Google, logotypy klientów albo liczba lat w branży. Tylko prawdziwe."
+        },
+        {
+          "title": "Oferta w kafelkach",
+          "html": "Każda usługa z krótkim opisem i linkiem do osobnej podstrony, którą Google może pokazać w wynikach."
+        },
+        {
+          "title": "Realizacje",
+          "html": "Zdjęcia albo opisy zrobionych projektów. Klient widzi, że masz doświadczenie w jego sprawie."
+        },
+        {
+          "title": "Krótki formularz",
+          "html": "Imię, telefon albo e-mail i jedno pole na wiadomość. Każde zgłoszenie mierzę w Google Analytics."
+        }
+      ],
+      "after": "<p>Więcej o tym, co powinno znaleźć się na stronie, piszę w poradniku <a href=\"/blog-co-powinna-zawierac-strona-internetowa.html\">Co powinna zawierać strona internetowa firmy</a>.</p>"
+    },
+    {
+      "type": "setup",
+      "id": "co-dostajesz",
+      "eyebrow": "Dlaczego ja",
+      "h2": "Co dostajesz, <span class=\"accent\">zamawiając stronę w WebCanvas</span>",
+      "items": [
+        {
+          "icon": "app",
+          "tag": "Projekt",
           "title": "Projekt mobile-first",
           "html": "<p>Większość ruchu na stronach moich klientów pochodzi z telefonu. Projektuję od makiety mobilnej w górę, dzięki czemu strona działa dobrze tam, gdzie realnie jest oglądana.</p>"
         },
         {
+          "icon": "search",
+          "tag": "Na start",
           "title": "SEO od pierwszego dnia",
           "html": "<p>Struktura nagłówków, meta dane, szybkość ładowania i dane strukturalne ustawiam już na etapie wdrożenia, nie jako dodatek po zakończeniu projektu.</p>"
         },
         {
+          "icon": "bolt",
+          "tag": "Kod",
           "title": "Szybki, lekki kod",
           "html": "<p>Bez zbędnych wtyczek i bibliotek na wszelki wypadek. Mniej kodu oznacza szybsze ładowanie, a to przekłada się zarówno na wygodę użytkownika, jak i na pozycje w Google.</p>"
         },
         {
+          "icon": "support",
+          "tag": "Współpraca",
           "title": "Jeden kontakt, cała odpowiedzialność",
           "html": "<p>Projekt, kod i wdrożenie robię sam. Nie musisz koordynować grafika, programisty i firmy hostingowej osobno.</p>"
         },
         {
+          "icon": "shield",
+          "tag": "Po starcie",
           "title": "Wsparcie po wdrożeniu",
           "html": "<p>Strona nie znika z mojego radaru w dniu uruchomienia. Pomagam z drobnymi zmianami, hostingiem i domeną bez konieczności szukania nowego wykonawcy.</p>"
         },
         {
+          "icon": "list",
+          "tag": "Wycena",
           "title": "Wycena bez niedomówień",
           "html": "<p>Przed startem dostajesz jasny zakres i wycenę. Bez dopłat za coś, co okazało się potrzebne w połowie projektu. Jeśli zakres się zmienia, wiesz o tym zanim wpłynie to na cenę.</p>"
         }
       ]
     },
     {
-      "eyebrow": "Jak pracuję",
-      "h2": "Proces tworzenia strony internetowej krok po kroku",
+      "type": "work",
+      "id": "realizacje",
+      "eyebrow": "Realizacje",
+      "h2": "Zobacz strony internetowe, <span class=\"accent\">które zaprojektowałem</span>",
       "intro": [
-        "Przejrzysty harmonogram od pierwszej rozmowy po wdrożenie. Wiesz co się dzieje na każdym etapie."
+        "Od strony gabinetu terapeutycznego po portal instytucji publicznej obsługujący tysiące użytkowników dziennie. Każdy projekt opisuję jako case study z konkretnym problemem i efektem."
+      ]
+    },
+    {
+      "type": "timeline",
+      "id": "jak-pracuje",
+      "eyebrow": "Jak pracuję",
+      "h2": "Proces tworzenia strony internetowej <span class=\"accent\">krok po kroku</span>",
+      "intro": [
+        "Przejrzysty harmonogram od pierwszej rozmowy po wdrożenie. Wiesz, co się dzieje na każdym etapie."
       ],
       "items": [
         {
@@ -206,86 +330,203 @@
           "title": "Start i opieka",
           "html": "<p>Uruchamiam stronę i przekazuję dostępy. Zostaję do dyspozycji w razie pytań i pomagam z pierwszymi krokami w Google Search Console.</p>"
         }
-      ],
-      "after": "<a href=\"/blog-proces-tworzenia-strony-internetowej.html\">\n Przeczytaj więcej o procesie tworzenia strony internetowej\n </a>"
+      ]
     },
     {
-      "eyebrow": "Realizacje",
-      "h2": "Zobacz strony internetowe, które zaprojektowałem",
-      "intro": [],
-      "before": "<p>\n Od strony gabinetu terapeutycznego po portal instytucji publicznej obsługujący tysiące użytkowników dziennie.\n Każdy projekt opisuję jako case study z konkretnym problemem i efektem.\n </p>\n<a href=\"/realizacje.html\">\n Przejdź do realizacji\n </a>"
-    },
-    {
+      "type": "pricing",
+      "id": "cennik",
+      "plans": "web",
       "eyebrow": "Inwestycja",
       "h2": "Ile kosztuje tworzenie strony internetowej?",
       "intro": [
-        "Przejrzyste pakiety bez ukrytych kosztów. Każdy projekt wyceniam indywidualnie po rozmowie o zakresie."
-      ],
-      "after": "<p>Nie wiesz który pakiet wybrać? <a href=\"/#kontakt\">Napisz do mnie</a>, a doradzę po rozmowie o projekcie.</p>",
-      "plans": "web"
+        "Przejrzyste pakiety bez ukrytych kosztów. Każdy projekt wyceniam indywidualnie po rozmowie o zakresie. Nie wiesz, który pakiet wybrać? <a href=\"/wycena.html\">Policz cenę online</a> albo <a href=\"#kontakt\">napisz do mnie</a>."
+      ]
     },
     {
-      "eyebrow": "Wiedza",
-      "h2": "Przeczytaj przed podjęciem decyzji",
-      "intro": [],
+      "type": "compare",
+      "id": "porownanie",
+      "eyebrow": "Porównanie",
+      "h2": "Kreator, agencja <span class=\"accent\">czy praca ze mną</span>",
+      "intro": [
+        "Każda droga ma sens w innej sytuacji. Tak wyglądają różnice w praktyce."
+      ],
+      "rowHeads": true,
+      "columns": [
+        "",
+        "Kreator stron",
+        "Agencja",
+        "Ze mną"
+      ],
+      "rows": [
+        [
+          "Kto wykonuje",
+          "Ty, w wolnym czasie",
+          "Zespół, zwykle kilka osób po drodze",
+          "Jedna osoba od briefu po wdrożenie"
+        ],
+        [
+          "Projekt",
+          "Gotowy szablon",
+          "Indywidualny",
+          "Indywidualny, pod Twoją firmę i klientów"
+        ],
+        [
+          "SEO i szybkość",
+          "Zależą od platformy",
+          "Zależą od zakresu umowy",
+          "Ustawione przy wdrożeniu"
+        ],
+        [
+          "Kontakt",
+          "Pomoc techniczna platformy",
+          "Opiekun projektu",
+          "Bezpośrednio ze mną, telefon i e-mail"
+        ],
+        [
+          "Własność",
+          "Strona działa tylko na platformie",
+          "Zależy od umowy",
+          "Domena, hosting i dostępy na Ciebie"
+        ]
+      ],
+      "after": "<p>Jeśli zastanawiasz się, czy nie zrobić strony samodzielnie, przeczytaj <a href=\"/blog-strona-samemu-czy-agencja.html\">Strona samemu czy przez agencję? Kiedy Wix wystarczy</a>.</p>"
+    },
+    {
+      "type": "reviews",
+      "id": "opinie",
+      "eyebrow": "Opinie",
+      "h2": "Co mówią klienci"
+    },
+    {
+      "type": "faq",
+      "id": "pytania",
+      "eyebrow": "Pytania",
+      "h2": "Najczęstsze pytania o tworzenie stron internetowych",
       "items": [
         {
+          "q": "Ile kosztuje tworzenie strony internetowej?",
+          "a": "<p>Koszt zależy od zakresu projektu. Landing page (Pakiet Pro) zaczyna się od 1 500 zł netto. Strona firmowa z panelem do edycji (Pakiet Unique) kosztuje od 2 500 zł netto, a sklep internetowy od 5 000 zł netto. Każdy projekt wyceniam indywidualnie po rozmowie o potrzebach.</p>"
+        },
+        {
+          "q": "Ile trwa tworzenie strony internetowej?",
+          "a": "<p>Landing page (Pakiet Pro) to zwykle 5–10 dni roboczych od zatwierdzenia briefu, strona firmowa (Pakiet Unique) 10–15 dni roboczych, a sklep internetowy 2–6 tygodni. Dokładny harmonogram ustalamy przed startem projektu.</p>"
+        },
+        {
+          "q": "Czy mogę samodzielnie edytować stronę po wdrożeniu?",
+          "a": "<p>Tak. W zależności od projektu dostarczam panel CMS lub szkolę z obsługi systemu, dzięki czemu możesz samodzielnie aktualizować treści, dodawać wpisy blogowe i zarządzać zdjęciami bez wiedzy technicznej.</p>"
+        },
+        {
+          "q": "Czy zajmujesz się też hostingiem i domeną?",
+          "a": "<p>Tak. Pomagam dobrać hosting, skonfigurować domenę i certyfikat SSL. Po wdrożeniu oferuję opiekę powdrożeniową, żeby strona działała bez przerw.</p>"
+        },
+        {
+          "q": "Czy tworzysz strony dla firm spoza Konina?",
+          "a": "<p>Tak, obsługuję firmy z całej Polski. Cały proces prowadzę zdalnie. Brief, projekt, poprawki i wdrożenie odbywają się online. Lokalizacja klienta nie wpływa na jakość ani czas realizacji.</p>"
+        },
+        {
+          "q": "Czy domena i strona będą moje?",
+          "a": "<p>Tak. Domenę rejestruję na Ciebie, a po wdrożeniu przekazuję wszystkie dostępy: do hostingu, panelu strony, Google Analytics i Search Console. Jeśli kiedyś zmienisz wykonawcę, zabierasz wszystko ze sobą.</p>"
+        },
+        {
+          "q": "Czy przeniesiesz moją starą stronę bez utraty pozycji w Google?",
+          "a": "<p>Tak. Przed zmianą spisuję adresy starych podstron, które mają ruch, i ustawiam przekierowania 301 na nowe odpowiedniki. Po starcie sprawdzam w Search Console, czy Google poprawnie odczytał nową stronę.</p>"
+        },
+        {
+          "q": "Ile kosztują zmiany po wdrożeniu?",
+          "a": "<p>Drobne poprawki zaraz po starcie wchodzą w cenę projektu. Późniejsze zmiany i rozbudowę rozliczam godzinowo, 200 zł netto za godzinę, a przed pracą podaję szacowany czas.</p>"
+        },
+        {
+          "q": "Czy strona będzie zgodna z RODO?",
+          "a": "<p>Dodaję politykę prywatności, baner zgody na pliki cookies i ustawiam narzędzia analityczne tak, żeby uruchamiały się dopiero po zgodzie użytkownika.</p>"
+        },
+        {
+          "q": "Co muszę przygotować przed startem projektu?",
+          "a": "<p>Wystarczy logo (jeśli masz), lista usług, kilka zdjęć firmy albo realizacji i strony, które Ci się podobają. Resztę ustalimy w trakcie briefu. Więcej w poradniku <a href=\"/blog-jak-przygotowac-sie-do-tworzenia-strony.html\">Jak przygotować się do tworzenia strony</a>.</p>"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "wiedza",
+      "eyebrow": "Wiedza",
+      "h2": "Przeczytaj przed podjęciem decyzji",
+      "items": [
+        {
+          "tag": "Cennik",
           "title": "Ile kosztuje strona internetowa? Szczery przegląd cen",
-          "html": "<p>Cennik</p>\n <p>Dlaczego wyceny tak bardzo się różnią i co sprawia, że jedna strona kosztuje 500 zł, a inna 15 000 zł.</p>",
+          "text": "Dlaczego wyceny tak bardzo się różnią i co sprawia, że jedna strona kosztuje 500 zł, a inna 15 000 zł.",
           "href": "/blog-ile-kosztuje-strona-internetowa.html"
         },
         {
-          "title": "Strona samemu czy przez agencję? Kiedy Wix wystarczy",
-          "html": "<p>Poradnik</p>\n <p>Praktyczne kryteria wyboru i ukryte koszty samodzielnego tworzenia strony, o których mało kto mówi.</p>",
-          "href": "/blog-strona-samemu-czy-agencja.html"
+          "tag": "Poradnik",
+          "title": "Proces tworzenia strony internetowej",
+          "text": "Co dzieje się na każdym etapie, od briefu do uruchomienia strony.",
+          "href": "/blog-proces-tworzenia-strony-internetowej.html"
         },
         {
-          "title": "Co powinna zawierać strona internetowa firmy?",
-          "html": "<p>Poradnik</p>\n <p>Lista elementów, bez których strona nie będzie skutecznie zamieniać odwiedzających w klientów.</p>",
-          "href": "/blog-co-powinna-zawierac-strona-internetowa.html"
+          "tag": "Poradnik",
+          "title": "Szybkość strony internetowej",
+          "text": "Dlaczego czas ładowania wpływa na zapytania i pozycje w Google.",
+          "href": "/blog-szybkosc-strony-internetowej.html"
         }
       ]
     },
     {
-      "eyebrow": "Pytania",
-      "h2": "Najczęstsze pytania o tworzenie stron internetowych",
-      "intro": [],
-      "items": [
-        {
-          "title": "Ile kosztuje tworzenie strony internetowej?",
-          "html": "<p>Koszt zależy od zakresu projektu. Landing page (Pakiet Pro) zaczyna się od 1 500 zł netto. Strona firmowa z panelem do edycji (Pakiet Unique) kosztuje od 2 500 zł netto, a sklep internetowy od 5 000 zł netto. Każdy projekt wyceniam indywidualnie po rozmowie o potrzebach.</p>"
-        },
-        {
-          "title": "Ile trwa tworzenie strony internetowej?",
-          "html": "<p>Landing page (Pakiet Pro) to zwykle 5–10 dni roboczych od zatwierdzenia briefu, strona firmowa (Pakiet Unique) 10–15 dni roboczych, a sklep internetowy 2–6 tygodni. Dokładny harmonogram ustalamy przed startem projektu.</p>"
-        },
-        {
-          "title": "Czy mogę samodzielnie edytować stronę po wdrożeniu?",
-          "html": "<p>Tak. W zależności od projektu dostarczam panel CMS lub szkolę z obsługi systemu, dzięki czemu możesz samodzielnie aktualizować treści, dodawać wpisy blogowe i zarządzać zdjęciami bez wiedzy technicznej.</p>"
-        },
-        {
-          "title": "Czy zajmujesz się też hostingiem i domeną?",
-          "html": "<p>Tak. Pomagam dobrać hosting, skonfigurować domenę i certyfikat SSL. Po wdrożeniu oferuję opiekę powdrożeniową, żeby strona działała bez przerw.</p>"
-        },
-        {
-          "title": "Czy tworzycie strony dla firm spoza Konina?",
-          "html": "<p>Tak, obsługuję firmy z całej Polski. Cały proces prowadzę zdalnie. Brief, projekt, poprawki i wdrożenie odbywają się online. Lokalizacja klienta nie wpływa na jakość ani czas realizacji.</p>"
-        }
-      ]
-    },
-    {
+      "type": "links",
+      "id": "miasta",
       "eyebrow": "Obsługiwane miasta",
       "h2": "Tworzę strony internetowe dla firm z całej Polski",
       "intro": [
         "Pracuję zdalnie z klientami w całym kraju. Poniżej znajdziesz strony dedykowane firmom z wybranych miast."
       ],
-      "before": "<a href=\"/strony-internetowe-konin.html\">\n Strony internetowe Konin\n </a>\n <a href=\"/strony-internetowe-poznan.html\">\n Strony internetowe Poznań\n </a>\n <a href=\"/strony-internetowe-turek.html\">\n Strony internetowe Turek\n </a>\n <a href=\"/strony-internetowe-kolo.html\">\n Strony internetowe Koło\n </a>\n <a href=\"/strony-internetowe-slupca.html\">\n Strony internetowe Słupca\n </a>\n <a href=\"/strony-internetowe-slesin.html\">\n Strony internetowe Ślesin\n </a>\n <a href=\"/strony-internetowe-sompolno.html\">\n Strony internetowe Sompolno\n </a>"
+      "items": [
+        {
+          "tag": "Miasto",
+          "title": "Strony internetowe Konin",
+          "href": "/strony-internetowe-konin.html",
+          "more": "Zobacz"
+        },
+        {
+          "tag": "Miasto",
+          "title": "Strony internetowe Poznań",
+          "href": "/strony-internetowe-poznan.html",
+          "more": "Zobacz"
+        },
+        {
+          "tag": "Miasto",
+          "title": "Strony internetowe Turek",
+          "href": "/strony-internetowe-turek.html",
+          "more": "Zobacz"
+        },
+        {
+          "tag": "Miasto",
+          "title": "Strony internetowe Koło",
+          "href": "/strony-internetowe-kolo.html",
+          "more": "Zobacz"
+        },
+        {
+          "tag": "Miasto",
+          "title": "Strony internetowe Słupca",
+          "href": "/strony-internetowe-slupca.html",
+          "more": "Zobacz"
+        },
+        {
+          "tag": "Miasto",
+          "title": "Strony internetowe Ślesin",
+          "href": "/strony-internetowe-slesin.html",
+          "more": "Zobacz"
+        },
+        {
+          "tag": "Miasto",
+          "title": "Strony internetowe Sompolno",
+          "href": "/strony-internetowe-sompolno.html",
+          "more": "Zobacz"
+        }
+      ]
     },
     {
-      "eyebrow": "Kolejny krok",
-      "h2": "Porozmawiajmy o Twojej stronie internetowej",
-      "intro": [],
-      "before": "<p>\n Opowiedz mi o swojej firmie. Bezpłatnie wycenię projekt i zaproponuję rozwiązanie dopasowane do Twoich celów i budżetu.\n </p>\n<a href=\"/#kontakt\">\n Wyceń projekt bezpłatnie\n </a>\n <a href=\"/realizacje.html\">\n Zobacz realizacje\n </a>"
+      "type": "cta",
+      "h2": "Porozmawiajmy o Twojej stronie internetowej"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "slug": "kampanie-google-ads",
   "kind": "service",
   "title": "Kampanie Google Ads dla firm | Reklama w Google | WebCanvas",
-  "description": "Kampanie Google Ads dla firm z całej Polski: wyszukiwarka, Performance Max i remarketing. Obsługa od 600 zł netto miesięcznie, bez prowizji od budżetu, konto zawsze Twoje. Bezpłatna analiza konta.",
+  "description": "Kampanie Google Ads dla firm z całej Polski: wyszukiwarka, Performance Max i remarketing. Obsługa od 700 zł netto miesięcznie, bez prowizji od budżetu, konto zawsze Twoje. Bezpłatna analiza konta.",
   "ogTitle": "Kampanie Google Ads dla firm | Reklama w Google | WebCanvas",
   "ogImage": "/img/og-image.png",
   "path": "/kampanie-google-ads.html",
@@ -17,8 +17,8 @@
       "offers": {
         "@type": "Offer",
         "priceCurrency": "PLN",
-        "price": "600",
-        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "600", "priceCurrency": "PLN", "unitText": "miesiąc", "valueAddedTaxIncluded": false }
+        "price": "700",
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "700", "priceCurrency": "PLN", "unitText": "miesiąc", "valueAddedTaxIncluded": false }
       },
       "provider": {
         "@type": "ProfessionalService",
@@ -256,36 +256,45 @@
       "items": [
         {
           "name": "Start",
-          "note": "Abonament miesięczny",
+          "note": "Uruchomienie 800 zł, gratis przy umowie na 3 mies.",
           "who": "Dla firm stawiających pierwsze kroki w Google Ads.",
-          "amount": "od 600 zł",
+          "amount": "700 zł",
           "unit": "netto / mies.",
-          "items": ["1 kampania w sieci wyszukiwania", "Konfiguracja i śledzenie konwersji", "Miesięczna optymalizacja", "Miesięczny raport"],
+          "items": ["1 kampania w sieci wyszukiwania", "Konfiguracja konta i pomiaru konwersji", "Przegląd wyszukiwanych haseł i wykluczenia", "Miesięczny raport"],
           "cta": "Zapytaj o wycenę",
           "featured": false
         },
         {
-          "name": "Rozwój",
-          "note": "Abonament miesięczny",
-          "who": "Dla firm chcących maksymalizować wyniki kampanii.",
-          "amount": "od 1 200 zł",
+          "name": "Standard",
+          "note": "Uruchomienie 800 zł, gratis przy umowie na 3 mies.",
+          "who": "Dla firm z kilkoma usługami albo kilkoma miejscowościami.",
+          "amount": "900 zł",
           "unit": "netto / mies.",
-          "items": ["Do 3 kampanii (wyszukiwarka, Performance Max, remarketing)", "Testy A/B reklam", "Optymalizacja strony docelowej", "Raport z omówieniem wyników"],
+          "items": ["2 kampanie (np. różne usługi lub wyszukiwarka i remarketing)", "Testy tekstów reklam", "Pomiar telefonów i formularzy", "Raport i 30 minut rozmowy"],
           "cta": "Zapytaj o wycenę",
           "featured": true
         },
         {
-          "name": "Zaawansowany",
-          "note": "Abonament miesięczny",
-          "who": "Dla firm z dużym budżetem reklamowym i wieloma kampaniami.",
-          "amount": "od 2 000 zł",
+          "name": "Rozwój",
+          "note": "Uruchomienie 800 zł, gratis przy umowie na 3 mies.",
+          "who": "Dla firm chcących skalować wyniki w Google.",
+          "amount": "1 300 zł",
           "unit": "netto / mies.",
-          "items": ["Nieograniczona liczba kampanii", "Performance Max i rozbudowany remarketing", "Stały, bezpośredni kontakt ze mną", "Raport + call strategiczny co miesiąc"],
+          "items": ["3 kampanie (wyszukiwarka, Performance Max, remarketing)", "Testy A/B reklam", "Wskazówki do strony docelowej", "Raport i rozmowa co miesiąc"],
           "cta": "Zapytaj o wycenę",
           "featured": false
         }
       ],
-      "note": "Ceny netto, doliczam 23% VAT. Minimalny rekomendowany budżet reklamowy to 1000 zł miesięcznie, płatny bezpośrednio do Google."
+      "calculator": {
+        "title": "Policz miesięczny koszt kampanii",
+        "label": "Miesięczny budżet reklamowy (płatny do Google)",
+        "min": 600,
+        "max": 3000,
+        "step": 100,
+        "value": 1000,
+        "hint": "Na początek rekomenduję co najmniej 1 000 zł miesięcznie, czyli około 33 zł dziennie."
+      },
+      "note": "Ceny netto, doliczam 23% VAT. Uruchomienie kampanii kosztuje 800 zł jednorazowo, a przy umowie na 3 miesiące jest gratis. Budżet reklamowy płacisz bezpośrednio do Google."
     },
     {
       "type": "timeline",
@@ -313,7 +322,7 @@
       "eyebrow": "Pytania",
       "h2": "Najczęstsze pytania o kampanie Google Ads",
       "items": [
-        { "q": "Ile kosztuje reklama w Google Ads?", "a": "<p>Koszty składają się z dwóch części: budżetu reklamowego płatnego bezpośrednio do Google i miesięcznej opłaty za obsługę od 600 zł netto. Minimalny rekomendowany budżet reklamowy to 1000 zł miesięcznie. Całkowity koszt ustalamy po analizie branży i celów kampanii.</p>" },
+        { "q": "Ile kosztuje reklama w Google Ads?", "a": "<p>Koszty składają się z dwóch części: budżetu reklamowego płatnego bezpośrednio do Google i miesięcznej opłaty za obsługę od 700 zł netto. Na początek rekomenduję budżet co najmniej 1 000 zł miesięcznie. Uruchomienie kampanii kosztuje 800 zł jednorazowo, a przy umowie na 3 miesiące jest gratis. Całkowity koszt ustalamy po analizie branży i celów kampanii.</p>" },
         { "q": "Kiedy pojawią się pierwsze wyniki kampanii?", "a": "<p>Reklamy są widoczne niemal od razu po uruchomieniu. Pierwsze kliknięcia i zapytania pojawiają się zazwyczaj w ciągu pierwszych dni. Skuteczna optymalizacja i stabilne wyniki wymagają 4 do 8 tygodni zbierania danych.</p>" },
         { "q": "Jakie kampanie Google Ads prowadzisz?", "a": "<p>Kampanie w sieci wyszukiwania, Performance Max i remarketing. Dla większości lokalnych firm i firm B2B ten zestaw w zupełności wystarcza: wyszukiwarka zbiera zapytania, remarketing przypomina o ofercie, a Performance Max poszerza zasięg, gdy konto ma już dane.</p>" },
         { "q": "Dlaczego pomiar konwersji ustawiasz przed startem?", "a": "<p>Bo Google uczy się na tym, co mierzysz. Jeśli mierzy tylko kliknięcia, będzie szukać ludzi, którzy klikają, a nie tych, którzy dzwonią. Pomiar telefonów i formularzy to podstawa, żeby budżet szedł na klientów.</p>" },
@@ -321,7 +330,7 @@
         { "q": "Czy pobierasz prowizję od wydanego budżetu?", "a": "<p>Nie. Rozliczamy się stałą miesięczną kwotą za obsługę. Budżet reklamowy trafia w całości na Twoje konto Google Ads i jest wydawany na reklamy.</p>" },
         { "q": "Czy reklama może pokazywać się tylko w moim mieście?", "a": "<p>Tak. Ustawiam lokalizację na konkretne miasta albo promień wokół firmy i wykluczam miejsca, do których nie dojeżdżasz. Dla lokalnych firm to jedno z najważniejszych ustawień.</p>" },
         { "q": "Ktoś już prowadzi moje kampanie. Możesz je sprawdzić?", "a": "<p>Tak. Zrobię bezpłatną analizę konta i powiem, co działa, a co warto poprawić. Nie musisz od razu zmieniać osoby, która prowadzi kampanie.</p>" },
-        { "q": "Czy podpisujemy umowę na rok?", "a": "<p>Nie. Rozliczamy się co miesiąc i możesz zrezygnować w dowolnym momencie. Konto i wszystkie kampanie zostają u Ciebie.</p>" },
+        { "q": "Czy podpisujemy umowę na rok?", "a": "<p>Nie. Umowa obejmuje minimum 3 miesiące, bo tyle trwa sensowne przetestowanie kampanii. Potem możesz zakończyć obsługę z 14-dniowym wyprzedzeniem. Przy rezygnacji przed upływem 3 miesięcy doliczam opłatę za uruchomienie, 800 zł. Konto i wszystkie kampanie zostają u Ciebie.</p>" },
         { "q": "Czy prowadzisz kampanie dla firm spoza Konina?", "a": "<p>Tak, obsługuję firmy z całej Polski. Całą współpracę prowadzę zdalnie. Lokalizacja klienta nie ma znaczenia dla jakości i zakresu działań.</p>" }
       ]
     },

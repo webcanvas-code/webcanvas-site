@@ -43,7 +43,7 @@ Ostatnia aktualizacja: 2026-11-28
 - Strona firmowa z panelem do edycji (Pakiet Unique): od 2 500 zł netto, realizacja 10–15 dni roboczych
 - Sklep internetowy (WooCommerce, płatności online): od 5 000 zł netto, realizacja 2–6 tygodni
 - Poprawki i rozwój istniejących stron: 200 zł/h netto
-- Obsługa kampanii Google Ads: od 600 zł/mies. netto; obsługa kampanii Meta Ads: od 700 zł/mies. netto (uruchomienie 800 zł, gratis przy umowie na 3 mies.); pozycjonowanie lokalne (wizytówka Google, do 10 fraz z miejscowością): od 850 zł/mies. netto; pozycjonowanie stron: od 1 500 zł/mies. netto; jednorazowy audyt SEO: od 700 zł netto
+- Obsługa kampanii Google Ads i Meta Ads: od 700 zł/mies. netto (uruchomienie 800 zł, gratis przy umowie na 3 mies.); pozycjonowanie lokalne (wizytówka Google, do 10 fraz z miejscowością): od 850 zł/mies. netto; pozycjonowanie stron: od 1 500 zł/mies. netto; jednorazowy audyt SEO: od 700 zł netto
 - Bezpłatna wycena: https://web-canvas.pl/wycena.html
 
 ## Realizacje

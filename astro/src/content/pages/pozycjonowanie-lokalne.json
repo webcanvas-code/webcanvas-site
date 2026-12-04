@@ -2,7 +2,7 @@
   "slug": "pozycjonowanie-lokalne",
   "kind": "service",
   "title": "Pozycjonowanie lokalne i wizytówka Google dla firm | WebCanvas",
-  "description": "Pozycjonowanie lokalne od 700 zł netto miesięcznie: wizytówka Google, Mapy, opinie i frazy z nazwą miejscowości. Co miesiąc raport z telefonów i tras, bez umowy na rok.",
+  "description": "Pozycjonowanie lokalne od 850 zł netto miesięcznie: wizytówka Google, Mapy, opinie i frazy z nazwą miejscowości. Co miesiąc raport z telefonów i tras, bez umowy na rok.",
   "ogTitle": "Pozycjonowanie lokalne i wizytówka Google | WebCanvas",
   "ogImage": "/img/og-image.png",
   "path": "/pozycjonowanie-lokalne.html",
@@ -17,10 +17,10 @@
       "offers": {
         "@type": "Offer",
         "priceCurrency": "PLN",
-        "price": "700",
+        "price": "850",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
-          "price": "700",
+          "price": "850",
           "priceCurrency": "PLN",
           "unitText": "miesiąc",
           "valueAddedTaxIncluded": false
@@ -261,7 +261,7 @@
           "name": "Pozycjonowanie lokalne",
           "note": "Abonament miesięczny",
           "who": "Dla firmy, która obsługuje klientów z jednego miasta i okolic.",
-          "amount": "od 700 zł",
+          "amount": "od 850 zł",
           "unit": "netto / mies.",
           "items": ["Analiza wizytówki i strony na start", "Do 10 fraz z nazwą miejscowości", "Prowadzenie wizytówki Google: usługi, zdjęcia, wpisy", "Poprawki na stronie pod frazy lokalne", "Porządek z danymi firmy w katalogach", "Miesięczny raport z telefonów i tras"],
           "cta": "Zapytaj o wycenę",
@@ -303,7 +303,7 @@
       "h2": "Najczęstsze pytania o pozycjonowanie lokalne",
       "items": [
         { "q": "Czym jest pozycjonowanie lokalne?", "a": "<p>To działania, dzięki którym firma pojawia się wyżej w Google i Mapach Google, gdy ktoś szuka usługi w swojej okolicy, na przykład „elektryk Konin” albo „kosmetyczka w pobliżu”. Obejmuje wizytówkę Google, opinie, dane firmy w katalogach i stronę dopasowaną do miejscowości.</p>" },
-        { "q": "Ile kosztuje pozycjonowanie lokalne?", "a": "<p>Od 700 zł netto miesięcznie. Cena zależy od branży, konkurencji w mieście i liczby miejscowości. Dokładną kwotę podaję po bezpłatnej analizie wizytówki.</p>" },
+        { "q": "Ile kosztuje pozycjonowanie lokalne?", "a": "<p>Od 850 zł netto miesięcznie. Cena zależy od branży, konkurencji w mieście i liczby miejscowości. Dokładną kwotę podaję po bezpłatnej analizie wizytówki.</p>" },
         { "q": "Po jakim czasie widać efekty?", "a": "<p>Porządek w wizytówce często widać w statystykach już w pierwszym miesiącu. Wyższe pozycje w Mapach pojawiają się zwykle po 2–4 miesiącach, a stabilne wyniki po 6–12 miesiącach regularnej pracy.</p>" },
         { "q": "Czym pozycjonowanie lokalne różni się od pozycjonowania stron?", "a": "<p>Lokalne skupia się na klientach z okolicy: Mapach, wizytówce i frazach z nazwą miasta. <a href=\"/pozycjonowanie-stron.html\">Pozycjonowanie stron</a> obejmuje więcej fraz bez nazwy miejscowości, treści i linki, i sprawdza się, gdy sprzedajesz w całej Polsce.</p>" },
         { "q": "Czy wystarczy sama wizytówka, bez strony internetowej?", "a": "<p>Na start wizytówka wystarczy, żeby pojawiać się w Mapach. Strona pomaga jednak w dwóch rzeczach: Google sprawdza na niej, czym się zajmujesz i gdzie, a klient może zobaczyć ofertę i realizacje. Jeśli nie masz strony, mogę ją <a href=\"/tworzenie-stron-internetowych.html\">zrobić</a>.</p>" },

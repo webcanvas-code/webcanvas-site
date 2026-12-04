@@ -2,7 +2,7 @@
   "slug": "kampanie-meta-ads",
   "kind": "service",
   "title": "Kampanie Facebook Ads i Instagram Ads (Meta Ads) dla firm | WebCanvas",
-  "description": "Kampanie Facebook Ads i Instagram Ads (Meta Ads) dla firm z całej Polski: pozyskiwanie kontaktów, wiadomości, sprzedaż, remarketing i rolki. Obsługa od 600 zł netto miesięcznie, budżet płacisz bezpośrednio do Meta.",
+  "description": "Kampanie Facebook Ads i Instagram Ads (Meta Ads) dla firm z całej Polski: pozyskiwanie kontaktów, wiadomości, sprzedaż, remarketing i rolki. Obsługa od 700 zł netto miesięcznie, budżet płacisz bezpośrednio do Meta.",
   "ogTitle": "Kampanie Facebook Ads i Instagram Ads (Meta Ads) dla firm | WebCanvas",
   "ogImage": "/img/og-image.png",
   "path": "/kampanie-meta-ads.html",
@@ -17,8 +17,8 @@
       "offers": {
         "@type": "Offer",
         "priceCurrency": "PLN",
-        "price": "600",
-        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "600", "priceCurrency": "PLN", "unitText": "miesiąc", "valueAddedTaxIncluded": false }
+        "price": "700",
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "700", "priceCurrency": "PLN", "unitText": "miesiąc", "valueAddedTaxIncluded": false }
       },
       "provider": {
         "@type": "ProfessionalService",
@@ -214,36 +214,45 @@
       "items": [
         {
           "name": "Start",
-          "note": "Abonament miesięczny",
+          "note": "Uruchomienie 800 zł, gratis przy umowie na 3 mies.",
           "who": "Dla firm stawiających pierwsze kroki w reklamach Meta.",
-          "amount": "od 600 zł",
+          "amount": "700 zł",
           "unit": "netto / mies.",
-          "items": ["1 kampania (Facebook lub Instagram)", "Konfiguracja Meta Piksela", "Kreacje graficzne (2 warianty)", "Miesięczny raport"],
+          "items": ["1 zestaw reklam", "3 kreacje graficzne", "Konfiguracja konta i kanału kontaktu", "Miesięczny raport"],
           "cta": "Zapytaj o wycenę",
           "featured": false
         },
         {
-          "name": "Rozwój",
-          "note": "Abonament miesięczny",
-          "who": "Dla firm chcących skalować wyniki na Facebooku i Instagramie.",
-          "amount": "od 1 200 zł",
+          "name": "Standard",
+          "note": "Uruchomienie 800 zł, gratis przy umowie na 3 mies.",
+          "who": "Dla firm, które chcą dotrzeć do kilku grup klientów.",
+          "amount": "900 zł",
           "unit": "netto / mies.",
-          "items": ["Do 3 kampanii (Feed, Stories, Remarketing)", "Testy A/B kreacji i grup odbiorców", "Grupy Lookalike i zaawansowany remarketing", "Raport z omówieniem wyników"],
+          "items": ["2 zestawy reklam (np. różne grupy odbiorców)", "5 kreacji, w tym 1 wideo", "Nowa kreacja co miesiąc", "Raport i 30 minut rozmowy"],
           "cta": "Zapytaj o wycenę",
           "featured": true
         },
         {
-          "name": "Zaawansowany",
-          "note": "Abonament miesięczny",
-          "who": "Dla firm z dużym budżetem, wieloma kampaniami i katalogiem produktów.",
-          "amount": "od 2 000 zł",
+          "name": "Rozwój",
+          "note": "Uruchomienie 800 zł, gratis przy umowie na 3 mies.",
+          "who": "Dla firm chcących skalować wyniki na Facebooku i Instagramie.",
+          "amount": "1 300 zł",
           "unit": "netto / mies.",
-          "items": ["Nieograniczona liczba kampanii", "Kampanie katalogowe (sklepy e-commerce)", "Stały, bezpośredni kontakt ze mną", "Raport + call strategiczny co miesiąc"],
+          "items": ["3 zestawy reklam i remarketing (ponowne reklamy dla osób, które były na profilu lub stronie)", "Wideo i karuzele, testy wariantów", "Dwie nowe kreacje miesięcznie", "Raport i rozmowa co miesiąc"],
           "cta": "Zapytaj o wycenę",
           "featured": false
         }
       ],
-      "note": "Ceny netto, doliczam 23% VAT. Minimalny rekomendowany budżet reklamowy to 800 zł miesięcznie, płatny bezpośrednio do Meta."
+      "calculator": {
+        "title": "Policz miesięczny koszt kampanii",
+        "label": "Miesięczny budżet reklamowy (płatny do Meta)",
+        "min": 600,
+        "max": 2400,
+        "step": 100,
+        "value": 900,
+        "hint": "Na początek rekomenduję 25–40 zł dziennie, czyli około 750–1 200 zł miesięcznie."
+      },
+      "note": "Ceny netto, doliczam 23% VAT. Uruchomienie kampanii kosztuje 800 zł jednorazowo, a przy umowie na 3 miesiące jest gratis. Budżet reklamowy płacisz bezpośrednio do Meta."
     },
     {
       "type": "timeline",
@@ -271,14 +280,14 @@
       "eyebrow": "Pytania",
       "h2": "Najczęstsze pytania o kampanie Meta Ads",
       "items": [
-        { "q": "Ile kosztuje reklama na Facebooku i Instagramie?", "a": "<p>Koszty składają się z dwóch części: budżetu reklamowego płatnego bezpośrednio do Meta i miesięcznej opłaty za obsługę od 600 zł netto. Minimalny rekomendowany budżet reklamowy to 800 zł miesięcznie. Całkowity koszt ustalamy po analizie celów i branży.</p>" },
+        { "q": "Ile kosztuje reklama na Facebooku i Instagramie?", "a": "<p>Koszty składają się z dwóch części: budżetu reklamowego płatnego bezpośrednio do Meta i miesięcznej opłaty za obsługę od 700 zł netto. Na początek rekomenduję budżet 25–40 zł dziennie, czyli około 750–1 200 zł miesięcznie. Uruchomienie kampanii kosztuje 800 zł jednorazowo, a przy umowie na 3 miesiące jest gratis. Całkowity koszt ustalamy po analizie celów i branży.</p>" },
         { "q": "Kiedy pojawią się pierwsze wyniki kampanii?", "a": "<p>Reklamy są aktywne niemal od razu po akceptacji przez Meta. Algorytm potrzebuje zazwyczaj 7 do 14 dni na wyjście z fazy uczenia. Pełną ocenę efektywności kampanii można przeprowadzić po 4 do 6 tygodniach zbierania danych.</p>" },
-        { "q": "Czy tworzysz grafiki do reklam?", "a": "<p>Tak. W ramach obsługi przygotowuję grafiki i teksty reklamowe. W planach Rozwój i Zaawansowany tworzę kilka wariantów kreacji i testuję, które przynoszą najlepsze wyniki przy najniższym koszcie.</p>" },
+        { "q": "Czy tworzysz grafiki do reklam?", "a": "<p>Tak. W ramach obsługi przygotowuję grafiki i teksty reklamowe. W pakietach Standard i Rozwój tworzę kilka wariantów kreacji i testuję, które przynoszą najlepsze wyniki przy najniższym koszcie.</p>" },
         { "q": "Nie mam profesjonalnych zdjęć. Czy to problem?", "a": "<p>Nie. Często lepiej działają zwykłe zdjęcia z telefonu z realizacji albo krótkie nagrania z pracy niż stockowe obrazki. Podpowiem, co nagrać, i przygotuję z tego kreacje.</p>" },
         { "q": "Formularz w reklamie czy formularz na stronie?", "a": "<p>Formularz w reklamie daje więcej kontaktów i taniej, bo klient nie wychodzi z Facebooka. Formularz na stronie daje mniej, ale zwykle lepszych zapytań. Często zaczynam od formularza w reklamie z jednym pytaniem, które odsiewa przypadkowe osoby.</p>" },
         { "q": "Czym różni się Meta Ads od Google Ads?", "a": "<p>Google Ads dociera do osób, które aktywnie szukają danego produktu. Meta Ads trafia do odbiorców na podstawie zainteresowań, demografii i zachowań, zanim zaczną szukać. Oba kanały uzupełniają się i wiele firm prowadzi kampanie równolegle w obu systemach. Zobacz też <a href=\"/kampanie-google-ads.html\">kampanie Google Ads</a>.</p>" },
         { "q": "Czy Meta Ads działa w B2B?", "a": "<p>Tak, choć inaczej niż w sprzedaży do klientów indywidualnych. W B2B lepiej sprawdza się remarketing do osób, które były na stronie, i reklamy z konkretną ofertą dla określonej branży niż szerokie kampanie zasięgowe.</p>" },
-        { "q": "Czy podpisujemy umowę na rok?", "a": "<p>Nie. Rozliczamy się co miesiąc i możesz zrezygnować w dowolnym momencie.</p>" },
+        { "q": "Czy podpisujemy umowę na rok?", "a": "<p>Nie. Umowa obejmuje minimum 3 miesiące, bo tyle trwa sensowne przetestowanie kampanii. Potem możesz zakończyć obsługę z 14-dniowym wyprzedzeniem. Przy rezygnacji przed upływem 3 miesięcy doliczam opłatę za uruchomienie, 800 zł.</p>" },
         { "q": "Co dzieje się z kontem i kreacjami po zakończeniu współpracy?", "a": "<p>Wszystko zostaje u Ciebie: konto reklamowe, Piksel, grupy odbiorców i przygotowane kreacje.</p>" },
         { "q": "Czy prowadzisz kampanie dla firm spoza Konina?", "a": "<p>Tak, obsługuję firmy z całej Polski. Całą współpracę prowadzę zdalnie. Lokalizacja klienta nie ma znaczenia dla jakości i zakresu działań.</p>" }
       ]

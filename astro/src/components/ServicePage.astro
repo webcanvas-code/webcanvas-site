@@ -112,6 +112,39 @@ const id = (s: any, i: number) => s.id ?? `s${i}`;
               </li>
             )}
           </ul>
+          {s.calculator && (() => {
+            const c = s.calculator;
+            const pkgs = s.items.map((p: any) => ({ name: p.name, price: Number(String(p.amount).replace(/\D/g, '')) }));
+            const start = Math.max(0, s.items.findIndex((p: any) => p.featured));
+            const zl = (n: number) => n.toLocaleString('pl-PL').replace(/\s/g, ' ') + ' zł';
+            return (
+              <div class="s-calc" data-calc>
+                <h3 class="s-calc__title">{c.title}</h3>
+                <div class="s-calc__row">
+                  <div class="s-calc__in">
+                    <fieldset class="s-calc__pkgs">
+                      <legend>Pakiet obsługi</legend>
+                      {pkgs.map((p: any, k: number) => (
+                        <label>
+                          <input type="radio" name={`${id(s, i)}-pkg`} value={p.price} data-name={p.name} checked={k === start} />
+                          <span>{p.name} <small>{zl(p.price)}</small></span>
+                        </label>
+                      ))}
+                    </fieldset>
+                    <label class="s-calc__label" for={`${id(s, i)}-bud`}>{c.label ?? 'Miesięczny budżet reklamowy'}: <strong data-out="bud">{zl(c.value)}</strong></label>
+                    <input class="s-calc__range" type="range" id={`${id(s, i)}-bud`} min={c.min} max={c.max} step={c.step} value={c.value} />
+                    <div class="s-calc__scale"><span>{zl(c.min)}</span><span>{zl(c.max)}</span></div>
+                    {c.hint && <p class="s-calc__hint">{c.hint}</p>}
+                  </div>
+                  <dl class="s-calc__out" aria-live="polite">
+                    <div><dt>Budżet dzienny</dt><dd data-out="day">{zl(Math.round(c.value / 30))}</dd></div>
+                    <div><dt>Obsługa, pakiet <span data-out="name">{pkgs[start].name}</span></dt><dd data-out="pkg">{zl(pkgs[start].price)}</dd></div>
+                    <div class="s-calc__total"><dt>Łączny koszt miesięczny</dt><dd data-out="tot">{zl(c.value + pkgs[start].price)}</dd></div>
+                  </dl>
+                </div>
+              </div>
+            );
+          })()}
           <p class="s-plans__extra">{s.plans === 'web' ? <>{hourlyRate.label}: <strong>{hourlyRate.amount}</strong>. </> : null}{s.note ?? pricingNote}</p>
         </div>
       </section>
@@ -460,6 +493,28 @@ const id = (s: any, i: number) => s.id ?? `s${i}`;
     root.addEventListener('mouseleave', () => set());
   });
 
+  // Kalkulator kosztu kampanii: budżet z suwaka + wybrany pakiet obsługi.
+  document.querySelectorAll<HTMLElement>('[data-calc]').forEach((root) => {
+    const range = root.querySelector<HTMLInputElement>('input[type="range"]');
+    const radios = Array.from(root.querySelectorAll<HTMLInputElement>('input[type="radio"]'));
+    const out = (k: string) => root.querySelector<HTMLElement>(`[data-out="${k}"]`);
+    const zl = (n: number) => n.toLocaleString('pl-PL').replace(/\s/g, ' ') + ' zł';
+    if (!range) return;
+    const calc = () => {
+      const b = Number(range.value);
+      const sel = radios.find((r) => r.checked) ?? radios[0];
+      const p = Number(sel.value);
+      out('bud')!.textContent = zl(b);
+      out('day')!.textContent = zl(Math.round(b / 30));
+      out('name')!.textContent = sel.dataset.name ?? '';
+      out('pkg')!.textContent = zl(p);
+      out('tot')!.textContent = zl(b + p);
+    };
+    range.addEventListener('input', calc);
+    radios.forEach((r) => r.addEventListener('change', calc));
+    calc();
+  });
+
   // Zakładki: bez JS wszystkie panele są widoczne jedna pod drugą.
   document.querySelectorAll<HTMLElement>('[data-tabs]').forEach((root) => {
     const list = root.querySelector<HTMLElement>('[role="tablist"]');
@@ -707,6 +762,31 @@ const id = (s: any, i: number) => s.id ?? `s${i}`;
   .s-plans__aside { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: clamp(28px, 3vw, 40px); border-radius: var(--r-lg); border: 1px dashed var(--line-strong); }
   .s-plans__aside h3 { font-size: var(--t-h3); }
   .s-plans__aside .prose { font-size: 1rem; color: var(--fg-muted); }
+  .s-calc { margin-top: 32px; padding: clamp(24px, 3vw, 40px); border-radius: var(--r-lg); background: var(--card); border: 1px solid var(--line); }
+  .s-calc__title { font-size: var(--t-h3); margin-bottom: 20px; }
+  .s-calc__row { display: grid; gap: 32px; grid-template-columns: minmax(0, 1fr); align-items: center; }
+  @media (min-width: 860px) { .s-calc__row { grid-template-columns: 1.3fr 1fr; gap: 48px; } }
+  .s-calc__pkgs { border: 0; padding: 0; margin: 0 0 24px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .s-calc__pkgs legend { font-weight: 600; margin-bottom: 10px; padding: 0; }
+  .s-calc__pkgs label { cursor: pointer; }
+  .s-calc__pkgs input { position: absolute; opacity: 0; pointer-events: none; }
+  .s-calc__pkgs span { display: inline-flex; align-items: baseline; gap: 8px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line-strong); transition: border-color .2s var(--ease), background-color .2s var(--ease); }
+  .s-calc__pkgs small { color: var(--fg-muted); font-size: var(--t-small); }
+  .s-calc__pkgs label:hover span { border-color: var(--fg); }
+  .s-calc__pkgs input:checked + span { border-color: var(--rose); background: rgb(225 29 72 / 0.14); }
+  .s-calc__pkgs input:focus-visible + span { outline: 2px solid var(--rose); outline-offset: 2px; }
+  .s-calc__label { display: block; font-weight: 600; margin-bottom: 8px; }
+  .s-calc__label strong { color: var(--accent-fg); font-weight: 680; white-space: nowrap; }
+  .s-calc__range { width: 100%; height: 30px; accent-color: var(--rose); cursor: pointer; }
+  .s-calc__scale { display: flex; justify-content: space-between; color: var(--fg-muted); font-size: var(--t-small); }
+  .s-calc__hint { margin-top: 14px; color: var(--fg-muted); font-size: 0.95rem; }
+  .s-calc__out { display: grid; gap: 12px; margin: 0; }
+  .s-calc__out div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 10px; border-bottom: 1px dashed var(--line-strong); }
+  .s-calc__out dt { color: var(--fg-muted); }
+  .s-calc__out dd { margin: 0; font-weight: 620; white-space: nowrap; }
+  .s-calc__total { border-bottom: 0 !important; padding-top: 6px; }
+  .s-calc__total dt { color: var(--fg); font-weight: 600; }
+  .s-calc__total dd { font-size: clamp(1.6rem, 1.3rem + 1vw, 2.2rem); letter-spacing: -0.03em; color: var(--fg); }
   .s-plans__extra { margin-top: 28px; color: var(--fg-muted); text-align: center; }
   .s-plans__extra strong { color: var(--fg); font-weight: 620; }
 

@@ -2,7 +2,7 @@
   "slug": "pozycjonowanie-stron-konin",
   "kind": "city-service",
   "title": "Pozycjonowanie stron Konin | SEO lokalne | WebCanvas",
-  "description": "Pozycjonowanie stron dla firm z Konina i powiatu konińskiego: audyt, wizytówka Google, treści i miesięczny raport. Od 700 zł netto, bez długiej umowy.",
+  "description": "Pozycjonowanie stron dla firm z Konina i powiatu konińskiego: audyt, wizytówka Google, treści i miesięczny raport. Od 850 zł netto, bez długiej umowy.",
   "ogTitle": "Pozycjonowanie stron Konin | SEO lokalne | WebCanvas",
   "ogImage": "/img/og-image.png",
   "path": "/pozycjonowanie-stron-konin.html",
@@ -33,7 +33,7 @@
         "url": "https://web-canvas.pl/pozycjonowanie-stron-konin.html",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
-          "minPrice": 700,
+          "minPrice": 850,
           "priceCurrency": "PLN",
           "unitText": "miesiąc",
           "valueAddedTaxIncluded": false
@@ -46,7 +46,7 @@
         "url": "https://web-canvas.pl/",
         "telephone": "+48739043596",
         "email": "kontakt@web-canvas.pl",
-        "priceRange": "od 700 PLN",
+        "priceRange": "od 850 PLN",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Biele 126",
@@ -89,7 +89,7 @@
           "name": "Ile kosztuje pozycjonowanie strony w Koninie?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Miesięczna obsługa zaczyna się od 700 zł netto. Ostateczna cena zależy od branży, liczby fraz i stanu strony, dlatego podaję ją po bezpłatnym audycie."
+            "text": "Miesięczna obsługa zaczyna się od 850 zł netto. Ostateczna cena zależy od branży, liczby fraz i stanu strony, dlatego podaję ją po bezpłatnym audycie."
           }
         },
         {
@@ -251,7 +251,7 @@
           "price": {
             "featured": false,
             "note": "Dla małych firm i lokalnych usługodawców.",
-            "amount": "od 700",
+            "amount": "od 850",
             "unit": "PLN / mies. netto",
             "list": [
               "Audyt SEO na start",
@@ -329,7 +329,7 @@
       "items": [
         {
           "title": "Ile kosztuje pozycjonowanie strony w Koninie?",
-          "html": "<p>Miesięczna obsługa zaczyna się od 700 zł netto. Ostateczna cena zależy od branży, liczby fraz i stanu strony, dlatego podaję ją po bezpłatnym audycie.</p>"
+          "html": "<p>Miesięczna obsługa zaczyna się od 850 zł netto. Ostateczna cena zależy od branży, liczby fraz i stanu strony, dlatego podaję ją po bezpłatnym audycie.</p>"
         },
         {
           "title": "Kiedy zobaczę pierwsze efekty?",

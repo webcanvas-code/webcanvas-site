@@ -69,11 +69,11 @@
  Montaż fotowoltaiki, pompy ciepła czy budowa domu to decyzje za kilkadziesiąt, a czasem kilkaset tysięcy złotych. Nikt nie podejmuje ich po jednym telefonie. Klient z Kleczewa, Tuliszkowa czy Kłodawy porównuje kilka firm, czyta opinie, ogląda zdjęcia realizacji i sprawdza, czy firma w ogóle wygląda na poważną.
  </p>
  <p>
- Profil na Facebooku pomaga, ale nie odpowiada na najważniejsze pytania: jaki jest zakres usług, gdzie firma działa, ile mniej więcej to kosztuje i jak wygląda proces. To jest zadanie strony internetowej. Szerzej porównujemy oba kanały w artykule <a href="/blog-strona-www-czy-facebook.html">strona www czy Facebook</a>.
+ Profil na Facebooku pomaga, ale nie odpowiada na najważniejsze pytania: jaki jest zakres usług, gdzie firma działa, ile mniej więcej to kosztuje i jak wygląda proces. To jest zadanie strony internetowej. Szerzej porównuję oba kanały w artykule <a href="/blog-strona-www-czy-facebook.html">strona www czy Facebook</a>.
  </p>
  <h2>Osobna podstrona dla każdej usługi</h2>
  <p>
- Najczęstszy błąd, który widzimy na stronach firm budowlanych z regionu: jedna podstrona „Oferta” z listą wszystkiego. Fotowoltaika, pompy ciepła, docieplenia, dachy i wykończenia w pięciu punktach. Dla Google to sygnał, że firma o niczym nie pisze konkretnie.
+ Najczęstszy błąd, który widzę na stronach firm budowlanych z regionu: jedna podstrona „Oferta” z listą wszystkiego. Fotowoltaika, pompy ciepła, docieplenia, dachy i wykończenia w pięciu punktach. Dla Google to sygnał, że firma o niczym nie pisze konkretnie.
  </p>
  <p>
  Dużo lepiej działa osobna podstrona dla każdej głównej usługi. Każda odpowiada na pytania, które klient faktycznie zadaje:
@@ -90,7 +90,7 @@
  Galeria z podpisem „Realizacja 14” nie mówi nic ani klientowi, ani Google. Wpis „Pompa ciepła 10 kW w domu z lat 80. w Golinie: wymiana kotła węglowego” mówi bardzo dużo. Pokazuje konkretny problem, rozwiązanie i to, że firma pracuje w tej okolicy.
  </p>
  <p>
- Jeśli robisz kilka realizacji miesięcznie, każda z nich to gotowy materiał na krótki wpis. Po roku masz kilkadziesiąt stron, które naturalnie pokrywają Konin, Turek, Koło i okoliczne gminy. Bez sztucznego wpychania nazw miast i bez ryzyka kary od Google. Dlaczego masowe „podstrony miast” są ryzykowne, opisujemy w poradniku o <a href="/blog-firma-w-kilku-miastach-konin-turek-kolo-slupca.html">firmie działającej w kilku miastach</a>.
+ Jeśli robisz kilka realizacji miesięcznie, każda z nich to gotowy materiał na krótki wpis. Po roku masz kilkadziesiąt stron, które naturalnie pokrywają Konin, Turek, Koło i okoliczne gminy. Bez sztucznego wpychania nazw miast i bez ryzyka kary od Google. Dlaczego masowe „podstrony miast” są ryzykowne, opisuję w poradniku o <a href="/blog-firma-w-kilku-miastach-konin-turek-kolo-slupca.html">firmie działającej w kilku miastach</a>.
  </p>
  <h2>Formularz, który zbiera konkretne dane</h2>
  <p>
@@ -116,7 +116,7 @@
  </p>
  <h2>Najczęstsze błędy na stronach firm budowlanych z regionu</h2>
  <p>
- Przeglądając strony firm z okolic Konina, Turku i Koła, widzimy wciąż te same problemy. Każdy z nich kosztuje zapytania:
+ Przeglądając strony firm z okolic Konina, Turku i Koła, widzę wciąż te same problemy. Każdy z nich kosztuje zapytania:
  </p>
  <ul>
  <li><strong>Brak cen</strong>. Klient, który nie wie, czy to wydatek na 20 czy 80 tysięcy, często w ogóle nie dzwoni.</li>
@@ -126,11 +126,11 @@
  <li><strong>Brak informacji o obszarze działania</strong>. Klient z Dobrej czy Babiaka nie wie, czy w ogóle do niego przyjedziesz.</li>
  </ul>
  <p>
- Więcej typowych problemów opisujemy w artykule o <a href="/blog-bledy-przy-tworzeniu-strony.html">błędach przy tworzeniu strony</a>.
+ Więcej typowych problemów opisuję w artykule o <a href="/blog-bledy-przy-tworzeniu-strony.html">błędach przy tworzeniu strony</a>.
  </p>
  <h2>Ile kosztuje taka strona</h2>
  <p>
- Strona firmy budowlanej lub OZE z kilkoma podstronami usług, galerią realizacji i dobrym formularzem to zwykle więcej niż prosta wizytówka, ale nie musi kosztować fortuny. Najważniejsze, żeby od początku była zaplanowana pod rozbudowę: dodawanie realizacji i nowych usług bez przebudowy całości. Orientacyjne widełki i to, co wpływa na cenę, rozpisujemy w artykule <a href="/blog-ile-kosztuje-strona-internetowa.html">ile kosztuje strona internetowa</a>.
+ Strona firmy budowlanej lub OZE z kilkoma podstronami usług, galerią realizacji i dobrym formularzem to zwykle więcej niż prosta wizytówka, ale nie musi kosztować fortuny. Najważniejsze, żeby od początku była zaplanowana pod rozbudowę: dodawanie realizacji i nowych usług bez przebudowy całości. Orientacyjne widełki i to, co wpływa na cenę, rozpisuję w artykule <a href="/blog-ile-kosztuje-strona-internetowa.html">ile kosztuje strona internetowa</a>.
  </p>
  <p>
  Warto też policzyć to od drugiej strony. Jedna dodatkowa instalacja fotowoltaiczna czy pompa ciepła miesięcznie zwykle z nawiązką pokrywa koszt strony w ciągu kilku miesięcy.
@@ -140,7 +140,7 @@
  Jeśli masz już stronę, sprawdź trzy rzeczy: czy każda główna usługa ma osobną podstronę, czy w galerii są realizacje z nazwami miejscowości i czy telefon da się kliknąć na komórce. Jeśli którejś z tych rzeczy brakuje, to najszybsze poprawki z realnym wpływem na liczbę zapytań.
  </p>
  <p>
- Działasz w okolicy Konina? Zobacz, jak pracujemy z firmami z <a href="/strony-internetowe-konin.html">Konina</a>, <a href="/strony-internetowe-turek.html">Turku</a> i <a href="/strony-internetowe-kolo.html">Koła</a>.
+ Działasz w okolicy Konina? Zobacz, jak pracuję z firmami z <a href="/strony-internetowe-konin.html">Konina</a>, <a href="/strony-internetowe-turek.html">Turku</a> i <a href="/strony-internetowe-kolo.html">Koła</a>.
  </p>
  <p>Prowadzisz firmę budowlaną lub OZE w regionie konińskim? Bezpłatnie przejrzę Twoją stronę i wizytówkę Google i pokażę, co poprawić w pierwszej kolejności.</p>
  <a href="/#kontakt">

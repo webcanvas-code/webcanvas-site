@@ -65,7 +65,9 @@
       "images": [
         {
           "src": "/img/opti_group.webp",
-          "alt": "Pełny widok strony internetowej Opti Group"
+          "alt": "Pełny widok strony internetowej Opti Group",
+          "width": 1221,
+          "height": 900
         }
       ],
       "url": "optigroup.pl"

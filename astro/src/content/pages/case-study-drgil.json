@@ -64,8 +64,10 @@
       "type": "shot",
       "images": [
         {
-          "src": "/img/drgil-cennik-przed.png",
-          "alt": "Stary cennik drgil.pl - wszystkie ceny widoczne naraz na jednej długiej stronie"
+          "src": "/img/drgil-cennik-przed-gora.webp",
+          "alt": "Stary cennik drgil.pl - wszystkie ceny widoczne naraz na jednej długiej stronie",
+          "width": 1200,
+          "height": 1500
         }
       ]
     },
@@ -119,7 +121,7 @@
       "eyebrow": "Efekt",
       "h2": "Ta sama treść, zupełnie inne doświadczenie",
       "intro": [],
-      "before": "<p>\n Przy okazji przeprojektowania zaktualizowany został też sam cennik: odświeżone ceny i oferta zabiegów. Zmiana interfejsu i aktualizacja treści weszły w życie jednocześnie, dzięki czemu klienci trafiają na cennik aktualny i łatwy w obsłudze.\n </p>\n <p>\n Efekt jest szczególnie zauważalny na telefonie. Strona, która miała ponad 24 000 pikseli wysokości, po zwinięciu kategorii wyświetla pełną listę zabiegów na jednym ekranie. Użytkownik od razu widzi całą strukturę oferty i sam decyduje, co go interesuje.\n </p>\n<p>Przed</p>\n <img src=\"/img/drgil-cennik-przed.png\" alt=\"Cennik drgil.pl przed redesignem\" loading=\"lazy\">\n <p>Po</p>\n <img src=\"/img/drgil-cennik-po.png\" alt=\"Cennik drgil.pl po redesignie ze zwijanymi kategoriami\" loading=\"lazy\">\n<p>24k px</p>\n <p>wysokość strony przed zmianą</p>\n <p>1 klik</p>\n <p>żeby otworzyć dowolną kategorię</p>\n <p>Mobile</p>\n <p>największy zysk na urządzeniach mobilnych</p>"
+      "before": "<p>\n Przy okazji przeprojektowania zaktualizowany został też sam cennik: odświeżone ceny i oferta zabiegów. Zmiana interfejsu i aktualizacja treści weszły w życie jednocześnie, dzięki czemu klienci trafiają na cennik aktualny i łatwy w obsłudze.\n </p>\n <p>\n Efekt jest szczególnie zauważalny na telefonie. Strona, która miała ponad 24 000 pikseli wysokości, po zwinięciu kategorii wyświetla pełną listę zabiegów na jednym ekranie. Użytkownik od razu widzi całą strukturę oferty i sam decyduje, co go interesuje.\n </p>\n<p>Przed</p>\n <img src=\"/img/drgil-cennik-przed.webp\" width=\"1200\" height=\"15158\" alt=\"Cennik drgil.pl przed redesignem\" loading=\"lazy\">\n <p>Po</p>\n <img src=\"/img/drgil-cennik-po.webp\" width=\"1390\" height=\"2349\" alt=\"Cennik drgil.pl po redesignie ze zwijanymi kategoriami\" loading=\"lazy\">\n<p>24k px</p>\n <p>wysokość strony przed zmianą</p>\n <p>1 klik</p>\n <p>żeby otworzyć dowolną kategorię</p>\n <p>Mobile</p>\n <p>największy zysk na urządzeniach mobilnych</p>"
     },
     {
       "eyebrow": "Kolejny krok",

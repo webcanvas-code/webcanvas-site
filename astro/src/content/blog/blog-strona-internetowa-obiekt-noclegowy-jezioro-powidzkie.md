@@ -100,7 +100,7 @@
  </ul>
  <h2>Wizytówka Google: mapa to Twoja witryna</h2>
  <p>
- Wielu turystów wybiera nocleg, przeglądając mapę Google w okolicy jeziora. Wizytówka obiektu z aktualnymi zdjęciami, opiniami i linkiem do strony to absolutna podstawa. Jak ją uzupełnić krok po kroku, opisujemy w <a href="/blog-google-moja-firma-wizytowka.html">poradniku o wizytówce Google</a>.
+ Wielu turystów wybiera nocleg, przeglądając mapę Google w okolicy jeziora. Wizytówka obiektu z aktualnymi zdjęciami, opiniami i linkiem do strony to absolutna podstawa. Jak ją uzupełnić krok po kroku, opisuję w <a href="/blog-google-moja-firma-wizytowka.html">poradniku o wizytówce Google</a>.
  </p>
  <p>
  Po sezonie poproś zadowolonych gości o opinię w Google. Opinie, w których goście wspominają jezioro, ciszę czy konkretne udogodnienia, pomagają w lokalnych wynikach bardziej niż ogólne „polecam”.
@@ -125,16 +125,16 @@
  Turyści planują wakacyjne wyjazdy dużo wcześniej, niż się wydaje. Rezerwacje na lipiec i sierpień w popularnych miejscach nad jeziorami zaczynają się zimą i wczesną wiosną. Jeśli strona ma pracować na najbliższy sezon, najlepiej zacząć ją robić jesienią lub zimą, a najpóźniej na przełomie zimy i wiosny.
  </p>
  <p>
- Strona potrzebuje też czasu, żeby Google ją poznał i zaczął pokazywać na frazy lokalne. Ile trwa sam projekt, opisujemy w artykule <a href="/blog-ile-trwa-tworzenie-strony-internetowej.html">ile trwa tworzenie strony internetowej</a>. Sesję zdjęciową warto zaplanować w poprzednim sezonie, kiedy jest zielono i słonecznie.
+ Strona potrzebuje też czasu, żeby Google ją poznał i zaczął pokazywać na frazy lokalne. Ile trwa sam projekt, opisuję w artykule <a href="/blog-ile-trwa-tworzenie-strony-internetowej.html">ile trwa tworzenie strony internetowej</a>. Sesję zdjęciową warto zaplanować w poprzednim sezonie, kiedy jest zielono i słonecznie.
  </p>
  <h2>Podsumowanie</h2>
  <p>
  Dobra strona obiektu noclegowego to zdjęcia, opis okolicy, cennik, dostępność i szybki kontakt. Do tego wizytówka Google i opinie. Taki zestaw stopniowo przejmuje część rezerwacji od portali i buduje bazę gości, którzy wracają bezpośrednio.
  </p>
  <p>
- Prowadzisz obiekt w powiecie słupeckim? Zobacz, jak pracujemy z firmami ze <a href="/strony-internetowe-slupca.html">Słupcy i okolic</a>.
+ Prowadzisz obiekt w powiecie słupeckim? Zobacz, jak pracuję z firmami ze <a href="/strony-internetowe-slupca.html">Słupcy i okolic</a>.
  </p>
- <p>Masz obiekt noclegowy nad Jeziorem Powidzkim lub w okolicy Słupcy? Przyjedziemy, zobaczymy obiekt i zaproponujemy stronę, która zbiera rezerwacje bezpośrednie.</p>
+ <p>Masz obiekt noclegowy nad Jeziorem Powidzkim lub w okolicy Słupcy? Przyjadę, zobaczę obiekt i zaproponuję stronę, która zbiera rezerwacje bezpośrednie.</p>
  <a href="/#kontakt">
  Umów bezpłatną konsultację
  </a>

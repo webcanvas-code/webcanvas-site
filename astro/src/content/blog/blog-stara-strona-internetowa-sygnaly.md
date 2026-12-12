@@ -1,7 +1,7 @@
 ---
 {
   "title": "5 sygnałów, że strona internetowa wymaga przebudowy | WebCanvas",
-  "description": "",
+  "description": "Strona działa, ale klienci z niej nie dzwonią? Pięć sygnałów, że strona internetowa wymaga przebudowy: telefon, szybkość, kontakt, wygląd i widoczność w Google.",
   "ogImage": "/img/og-image.png",
   "h1": "5 sygnałów, że Twoja stara strona internetowa odstrasza klientów",
   "lead": [
@@ -10,7 +10,7 @@
   "category": "UX",
   "dateText": "12 lipca 2026",
   "readTime": "6 min",
-  "datePublished": "",
+  "datePublished": "2026-07-12",
   "dateModified": "",
   "crumb": "5 sygnałów starej strony",
   "excerpt": "Strona, która „technicznie działa\", wcale nie znaczy, że dobrze pracuje na Twoją firmę.",
@@ -58,12 +58,15 @@
  <p>
  Żaden z tych sygnałów automatycznie nie oznacza, że trzeba budować stronę od zera. Czasem
  wystarczą celowane poprawki: szybsze ładowanie, czytelniejsze menu, widoczny numer telefonu.
- Jeśli nie wiesz, od czego zacząć, chętnie przejrzymy Twoją obecną stronę i powiemy szczerze,
+ Jeśli nie wiesz, od czego zacząć, chętnie przejrzę Twoją obecną stronę i powiem szczerze,
  co warto poprawić, a co już działa dobrze.
  </p>
  <p>
- Chcesz wiedzieć, jak wypada Twoja obecna strona? Napisz do nas, bezpłatnie
- spojrzymy na nią i podpowiemy, co warto zmienić.
+ Jeśli przebudowa okaże się lepszym wyjściem, przenoszę starą stronę z przekierowaniami 301, żeby nie stracić pozycji w Google. Szczegóły na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
+ </p>
+ <p>
+ Chcesz wiedzieć, jak wypada Twoja obecna strona? Napisz do mnie, bezpłatnie
+ spojrzę na nią i podpowiem, co warto zmienić.
  </p>
  <a href="/#kontakt">
  Poproś o szybki przegląd strony

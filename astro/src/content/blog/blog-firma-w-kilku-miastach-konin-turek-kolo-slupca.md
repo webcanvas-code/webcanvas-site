@@ -99,14 +99,14 @@
  <li><strong>Jasne wezwanie do kontaktu.</strong> Numer telefonu widoczny od razu, krótki formularz i informacja, jak szybko odpowiadasz.</li>
  </ul>
  <p>
- Przykład takiego podejścia znajdziesz u nas: osobno opisujemy
+ Przykład takiego podejścia znajdziesz u mnie: osobno opisuję
  <a href="/strony-internetowe-konin.html">strony internetowe w Koninie</a>,
  <a href="/strony-internetowe-turek.html">w Turku</a>,
  <a href="/strony-internetowe-kolo.html">w Kole</a> i
  <a href="/strony-internetowe-slupca.html">w Słupcy</a>.
  </p>
  <p>
- Obsługujesz klientów w kilku miastach regionu? Sprawdzimy, na które lokalne frazy Twoja firma jest dziś widoczna, i zaproponujemy strukturę podstron dla miast, które są dla Ciebie najważniejsze.
+ Obsługujesz klientów w kilku miastach regionu? Sprawdzę, na które lokalne frazy Twoja firma jest dziś widoczna, i zaproponuję strukturę podstron dla miast, które są dla Ciebie najważniejsze.
  </p>
  <a href="/#kontakt">
  Zamów bezpłatną analizę
@@ -133,7 +133,7 @@
  Budowanie widoczności organicznej w nowym mieście zwykle trwa kilka miesięcy. Jeśli potrzebujesz zleceń z danego rejonu szybciej, możesz uruchomić kampanię Google Ads kierowaną wyłącznie na wybrane miasta, na przykład tylko na Turek i Koło. Najlepiej, żeby reklama prowadziła prosto na podstronę danego miasta, a nie na stronę główną. Klient, który kliknął w reklamę „Elektryk Turek”, powinien od razu zobaczyć realizacje z Turku i numer telefonu.
  </p>
  <p>
- Takie połączenie działa w obie strony: reklamy dają szybkie zapytania, a podstrona miasta z czasem zaczyna przyciągać ruch także bez płatnych kliknięć. Więcej o tym, jak prowadzimy takie kampanie, przeczytasz na stronie o
+ Takie połączenie działa w obie strony: reklamy dają szybkie zapytania, a podstrona miasta z czasem zaczyna przyciągać ruch także bez płatnych kliknięć. Więcej o tym, jak prowadzę takie kampanie, przeczytasz na stronie o
  <a href="/kampanie-google-ads.html">kampaniach Google Ads</a>.
  </p>
  <h2>Najczęstsze błędy firm działających w kilku miastach</h2>
@@ -153,6 +153,6 @@
  </p>
  <p>
  Jeśli chcesz, żebyśmy zaplanowali i przygotowali podstrony dla miast, w których działa Twoja firma,
- <a href="/#kontakt">odezwij się do nas</a>.
- Zaczniemy od analizy tego, gdzie jesteś widoczny dziś, i wspólnie wybierzemy miasta z największym potencjałem.
+ <a href="/#kontakt">odezwij się do mnie</a>.
+ Zacznę od analizy tego, gdzie jesteś widoczny dziś, a potem wspólnie wybierzemy miasta z największym potencjałem.
  </p>

@@ -79,7 +79,7 @@
  </p>
  <p>
  Jeśli chcesz zobaczyć, jak powinno wyglądać rzetelne portfolio,
- <a href="/realizacje.html">zajrzyj do naszych realizacji</a>.
+ <a href="/realizacje.html">zajrzyj do moich realizacji</a>.
  Każdy projekt ma opis kontekstu i efektu, nie tylko zrzut ekranu.
  </p>
  <h2>Agencja własna czy pośrednik — kto faktycznie robi Twoją stronę</h2>
@@ -108,7 +108,7 @@
  </p>
  <p>
  Jeśli chcesz dowiedzieć się, jak powinien wyglądać dobrze zaplanowany proces tworzenia
- strony, przeczytaj nasz artykuł o
+ strony, przeczytaj mój artykuł o
  <a href="/blog-proces-tworzenia-strony-internetowej.html">procesie tworzenia strony internetowej krok po kroku</a>.
  Jeśli agencja, z którą rozmawiasz, nie potrafi odpowiedzieć na pytanie "co się dzieje
  po drodze między briefem a wdrożeniem", to sygnał ostrzegawczy, który warto potraktować
@@ -133,8 +133,8 @@
  <a href="/blog-ile-kosztuje-strona-internetowa.html">koszcie strony internetowej</a>.
  </p>
  <p>
- Chcesz zobaczyć, jak wygląda nasza wycena i zakres? Opisz nam projekt,
- a wyślemy bezpłatną ofertę bez zobowiązań.
+ Chcesz zobaczyć, jak wygląda moja wycena i zakres? Opisz mi projekt,
+ a wyślę bezpłatną ofertę bez zobowiązań.
  </p>
  <a href="/#kontakt">
  Zapytaj o bezpłatną wycenę
@@ -199,8 +199,11 @@
  w małym druku i nie znika po wdrożeniu.
  </p>
  <p>
- Jeśli chcesz sprawdzić, jak wyglądamy na tle tych kryteriów, zapraszamy do rozmowy.
- Odpowiemy na każde pytanie zanim cokolwiek podpiszesz.
- <a href="/#kontakt">Skontaktuj się z nami</a>
- i przekonaj się, jak wygląda nasza oferta i proces współpracy.
+ Jak wygląda u mnie zakres, terminy i cena, opisuję na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
+ </p>
+ <p>
+ Jeśli chcesz sprawdzić, jak wypadam na tle tych kryteriów, zapraszam do rozmowy.
+ Odpowiem na każde pytanie zanim cokolwiek podpiszesz.
+ <a href="/#kontakt">Skontaktuj się ze mną</a>
+ i przekonaj się, jak wygląda moja oferta i proces współpracy.
  </p>

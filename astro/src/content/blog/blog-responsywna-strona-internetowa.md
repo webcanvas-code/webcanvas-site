@@ -105,7 +105,7 @@
  Chcesz sprawdzić, czy Twoja obecna strona jest responsywna i jak wygląda na telefonach Twoich klientów?
  </p>
  <a href="/#kontakt">
- Skontaktuj się z nami, bezpłatnie ocenimy Twoją stronę
+ Skontaktuj się ze mną, bezpłatnie ocenię Twoją stronę
  </a>
  <h2>Jak sprawdzić, czy Twoja strona jest responsywna</h2>
  <p>
@@ -187,7 +187,10 @@
  Responsywna strona internetowa to nie opcjonalny dodatek ani trend. To standard, który obowiązuje od lat i bezpośrednio wpływa na trzy rzeczy: widoczność w Google, doświadczenie użytkownika i liczbę zapytań od potencjalnych klientów. Strona, która działa poprawnie tylko na komputerze, jest dziś strona, która ignoruje większość swojego ruchu.
  </p>
  <p>
+ Każdą stronę projektuję najpierw na telefon. Więcej o tym, jak pracuję, przeczytasz na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
+ </p>
+ <p>
  Jeśli nie wiesz, czy Twoja strona jest responsywna lub masz wątpliwości, jak wygląda na telefonach Twoich klientów, zacznij od sprawdzenia jej w Google PageSpeed Insights i na kilku różnych smartfonach. Jeśli wyniki Cię niepokoją,
- <a href="/#kontakt">napisz do nas</a>,
- bezpłatnie ocenimy aktualny stan strony i powiemy, co warto zmienić.
+ <a href="/#kontakt">napisz do mnie</a>,
+ bezpłatnie ocenię aktualny stan strony i powiem, co warto zmienić.
  </p>

@@ -62,7 +62,7 @@ const rendered = sections.map((s, i) => {
           {s.images.map((img: any, n: number) => (
             <figure class="sx-shot__frame">
               <div class="sx-shot__bar" aria-hidden="true"><i></i><i></i><i></i>{s.url && n === 0 && <span>{s.url}</span>}</div>
-              <img src={img.src} alt={img.alt} loading={n === 0 ? 'eager' : 'lazy'} />
+              <img src={img.src} alt={img.alt} width={img.width} height={img.height} loading={n === 0 ? 'eager' : 'lazy'} fetchpriority={n === 0 ? 'high' : undefined} />
             </figure>
           ))}
         </div>
@@ -277,7 +277,7 @@ const rendered = sections.map((s, i) => {
   .sx-shot__bar i { width: 9px; height: 9px; border-radius: 50%; background: rgb(255 255 255 / 0.18); }
   .sx-shot__bar i:first-child { background: var(--rose); }
   .sx-shot__bar span { margin-left: auto; margin-right: auto; padding: 0 12px; height: 20px; line-height: 20px; border-radius: 6px; background: rgb(255 255 255 / 0.07); color: rgb(255 255 255 / 0.6); font-size: 11px; }
-  .sx-shot__frame img { width: 100%; max-height: 760px; object-fit: cover; object-position: top; background: #fff; }
+  .sx-shot__frame img { width: 100%; height: auto; max-height: 760px; object-fit: cover; object-position: top; background: #fff; }
 
   /* fakty (case study) */
   .sx-facts { background: var(--paper); padding-bottom: clamp(56px, 6vw, 96px); }

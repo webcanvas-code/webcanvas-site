@@ -65,7 +65,9 @@
       "images": [
         {
           "src": "/img/woodbud.webp",
-          "alt": "Pełny widok strony internetowej Woodbud"
+          "alt": "Pełny widok strony internetowej Woodbud",
+          "width": 1221,
+          "height": 900
         }
       ],
       "url": "woodbud.pl"

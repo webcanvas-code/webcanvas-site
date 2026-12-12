@@ -6,7 +6,7 @@
   "ogImage": "/img/og-image.png",
   "h1": "Ile kosztuje strona internetowa? Realne ceny stron www w 2026 roku",
   "lead": [
-    "\n „Ile kosztuje strona internetowa?\" to pytanie, które słyszymy najczęściej. Odpowiedź brzmi: to zależy. Ale to nie znaczy, że nie da się podać konkretnych kwot. W tym artykule rozkładam na części składowe koszty tworzenia stron www, pokazuję realne widełki cenowe na 2026 rok i tłumaczę, co tak naprawdę wpływa na finalną cenę. Bez ogólników i bez zaniżonych stawek, które potem rosną na fakturze.\n "
+    "\n „Ile kosztuje strona internetowa?\" to pytanie, które słyszę najczęściej. Odpowiedź brzmi: to zależy. Ale to nie znaczy, że nie da się podać konkretnych kwot. W tym artykule rozkładam na części składowe koszty tworzenia stron www, pokazuję realne widełki cenowe na 2026 rok i tłumaczę, co tak naprawdę wpływa na finalną cenę. Bez ogólników i bez zaniżonych stawek, które potem rosną na fakturze.\n "
   ],
   "category": "Poradnik",
   "dateText": "18 października 2026",
@@ -201,6 +201,9 @@
  </ul>
  <p>
  Pamiętaj, że najtańsza strona to nie ta, która kosztuje najmniej na fakturze. Najtańsza strona to ta, która przynosi największy zwrot w stosunku do zainwestowanej kwoty. Dobrze przemyślany projekt, solidne treści i profesjonalne wykonanie to inwestycja, która pracuje na Twoją firmę każdego dnia.
+ </p>
+ <p>
+ Co dokładnie zawiera każdy pakiet, opisuję na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>, a ceny sklepów na stronie o <a href="/tworzenie-sklepow-internetowych.html">tworzeniu sklepów internetowych</a>.
  </p>
  <p>
  Jeśli chcesz poznać dokładny koszt strony dopasowanej do potrzeb Twojej firmy,

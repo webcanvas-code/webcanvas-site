@@ -73,6 +73,8 @@
  Problem pojawia się wtedy, gdy zaczynasz liczyć na to narzędzie jako główne źródło nowych
  klientów. Facebook nie jest platformą dla firm, która chce, żebyś miał stabilny i niezależny
  kanał pozyskiwania klientów. Jest platformą reklamową, która chce, żebyś płacił za zasięgi.
+ Jak zacząć od własnej strony bez dużego budżetu, piszę w przewodniku
+ <a href="/blog-strona-internetowa-dla-malej-firmy.html">strona internetowa dla małej firmy</a>.
  </p>
  <h2>Co tracisz, budując firmę wyłącznie na Facebooku</h2>
  <p>
@@ -111,7 +113,7 @@
  </p>
  <p>
  Jeśli zastanawiasz się, jakie konkretnie elementy powinna zawierać skuteczna strona firmowa,
- przeczytaj nasz artykuł o
+ przeczytaj mój artykuł o
  <a href="/blog-co-powinna-zawierac-strona-internetowa.html">tym, co powinna zawierać strona internetowa firmy</a>.
  </p>
  <h2>Czym różni się ruch z Google od ruchu z Facebooka</h2>
@@ -129,7 +131,7 @@
  </p>
  <p>
  Chcesz wiedzieć, ile kosztuje strona, która naprawdę przyciąga klientów z Google?
- Wyceniamy bezpłatnie, bez zobowiązań.
+ Wyceniam bezpłatnie, bez zobowiązań.
  </p>
  <a href="/#kontakt">
  Zapytaj o bezpłatną wycenę
@@ -152,7 +154,7 @@
  </p>
  <p>
  Jeśli chcesz zrozumieć, kiedy zamiast pełnej strony firmowej wystarczy landing page i do
- czego każde z tych rozwiązań najlepiej służy, przeczytaj nasz artykuł o
+ czego każde z tych rozwiązań najlepiej służy, przeczytaj mój artykuł o
  <a href="/blog-landing-page-vs-strona-firmowa.html">różnicach między landing page a stroną firmową</a>.
  </p>
  <h2>Od czego zacząć, jeśli masz tylko profil na Facebooku</h2>
@@ -186,8 +188,8 @@
  <p>
  Zaczniemy od strony, bo to ona przynosi klientów z wyszukiwarki. Media społecznościowe
  dołożysz, kiedy będziesz gotowy. Jeśli chcesz zobaczyć, jak wygląda taka strona w praktyce,
- <a href="/realizacje.html">zajrzyj do naszych realizacji</a>
- albo napisz do nas i porozmawiajmy o Twojej sytuacji.
+ <a href="/realizacje.html">zajrzyj do moich realizacji</a>
+ albo napisz do mnie i porozmawiajmy o Twojej sytuacji.
  </p>
  <p>
  Prowadzisz firmę we wschodniej Wielkopolsce? Zajmuję się tworzeniem stron internetowych w <a href="/strony-internetowe-konin.html">Koninie</a>, <a href="/strony-internetowe-turek.html">Turku</a>, <a href="/strony-internetowe-kolo.html">Kole</a>, <a href="/strony-internetowe-slupca.html">Słupcy</a>, <a href="/strony-internetowe-slesin.html">Ślesinie</a> i <a href="/strony-internetowe-sompolno.html">Sompolnie</a>.

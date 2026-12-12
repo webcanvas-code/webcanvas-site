@@ -138,23 +138,23 @@
  </p>
  <ol>
  <li>
- <strong>Audyt startowy.</strong> Sprawdzamy, jak firma
+ <strong>Audyt startowy.</strong> Sprawdzam, jak firma
  jest widoczna w Google w tej chwili, które frazy mają realny potencjał i co robi
  bezpośrednia konkurencja w Twoim mieście.
  </li>
  <li>
  <strong>Optymalizacja wizytówki Google.</strong>
- Uzupełniamy wszystkie dane, dodajemy profesjonalne zdjęcia i tworzymy pierwsze wpisy
+ Uzupełniam wszystkie dane, dodaję profesjonalne zdjęcia i tworzę pierwsze wpisy
  na profilu.
  </li>
  <li>
  <strong>Optymalizacja strony internetowej.</strong>
- Wprowadzamy zmiany w treściach, tytułach podstron, opisach meta i danych strukturalnych,
+ Wprowadzam zmiany w treściach, tytułach podstron, opisach meta i danych strukturalnych,
  żeby strona mówiła Google dokładnie to, co chcesz komunikować klientom.
  </li>
  <li>
- <strong>Sygnały lokalne.</strong> Dodajemy firmę do
- lokalnych katalogów branżowych, dbamy o spójność danych w całym internecie i wspieramy
+ <strong>Sygnały lokalne.</strong> Dodaję firmę do
+ lokalnych katalogów branżowych, dbam o spójność danych w całym internecie i wspieram
  klientów w wystawianiu opinii.
  </li>
  <li>
@@ -188,7 +188,7 @@
  SEO to inwestycja długoterminowa, nie jednorazowa akcja. Pierwsze sygnały widać zwykle
  po kilku tygodniach od uruchomienia wizytówki i podstawowej optymalizacji strony. Realne
  przesunięcia w wynikach organicznych zachodzą w dłuższym horyzoncie, zależnie od
- konkurencyjności branży i stanu, od którego zaczynamy.
+ konkurencyjności branży i stanu, od którego zaczynam.
  </p>
  <p>
  Ważne jest to, że pozycje budowane organicznie są stabilne. W przeciwieństwie do kampanii

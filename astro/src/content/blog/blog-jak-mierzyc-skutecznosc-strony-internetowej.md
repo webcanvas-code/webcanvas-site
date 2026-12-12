@@ -1,6 +1,6 @@
 ---
 {
-  "title": "Jak mierzyć skuteczność strony internetowej? Google Analytics i konwersje | WebCanvas",
+  "title": "Jak mierzyć skuteczność strony internetowej? | WebCanvas",
   "description": "Co śledzić w Google Analytics 4 i Google Search Console, jak ustawić konwersje i wyciągać wnioski z danych. Praktyczny przewodnik dla właścicieli firm.",
   "ogTitle": "Jak mierzyć skuteczność strony internetowej? Google Analytics i konwersje",
   "ogImage": "/img/og-image.png",
@@ -174,7 +174,7 @@
  </p>
  <p>
  Chcesz wiedzieć, czy Twoja strona jest poprawnie skonfigurowana pod analitykę
- i śledzenie konwersji? Sprawdzimy to bezpłatnie i wskażemy co warto poprawić.
+ i śledzenie konwersji? Sprawdzę to bezpłatnie i wskażę, co warto poprawić.
  </p>
  <a href="/#kontakt">
  Zamów bezpłatny audyt
@@ -206,7 +206,7 @@
  zaindeksować Twoje strony? Czy nie ma błędów 404? Czy mapa witryny jest
  przesłana i akceptowana? Te informacje są kluczowe dla każdej strony dbającej
  o widoczność w wyszukiwarce. O tym, jak pozycjonowanie wpływa na wyniki
- biznesowe, przeczytasz szerzej na naszej stronie o
+ biznesowe, przeczytasz szerzej na mojej stronie o
  <a href="/pozycjonowanie-stron.html">pozycjonowaniu SEO</a>.
  </p>
  <h2>Jak ustawić śledzenie konwersji w GA4</h2>
@@ -284,7 +284,7 @@
  Jeśli strona dopiero powstaje, warto zadbać o analitykę już na etapie wdrożenia.
  Dobra agencja internetowa konfiguruje śledzenie konwersji jako standard,
  a nie opcję dodatkową. Czym różni się profesjonalne podejście do budowy strony,
- przeczytasz na naszej stronie o
+ przeczytasz na mojej stronie o
  <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
  </p>
  <h2>Podsumowanie</h2>
@@ -300,7 +300,7 @@
  </p>
  <p>
  Jeśli masz stronę i chcesz sprawdzić, czy analityka jest dobrze skonfigurowana
- i czy strona w ogóle generuje konwersje, napisz do nas.
- <a href="/#kontakt">Bezpłatnie przeanalizujemy Twoją sytuację</a>
- i wskażemy, co warto zmienić.
+ i czy strona w ogóle generuje konwersje, napisz do mnie.
+ <a href="/#kontakt">Bezpłatnie przeanalizuję Twoją sytuację</a>
+ i wskażę, co warto zmienić.
  </p>

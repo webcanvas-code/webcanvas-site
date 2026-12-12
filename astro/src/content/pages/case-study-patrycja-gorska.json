@@ -65,7 +65,9 @@
       "images": [
         {
           "src": "/img/patrycjagorska.pl.webp",
-          "alt": "Pełny widok strony internetowej Patrycja Górska Psychoterapia"
+          "alt": "Pełny widok strony internetowej Patrycja Górska Psychoterapia",
+          "width": 1200,
+          "height": 675
         }
       ],
       "url": "patrycjagorska.pl"

@@ -74,6 +74,7 @@
  Przed zleceniem projektu warto odpowiedzieć na pytania: kto jest docelowym użytkownikiem tej strony, co ten użytkownik chce znaleźć, jaka akcja z jego strony jest dla firmy najcenniejsza. Dopiero z tymi odpowiedziami można projektować stronę, która faktycznie realizuje swoje zadanie. Więcej o tym, jak się do tego przygotować, piszę w artykule o
  <a href="/blog-jak-przygotowac-sie-do-tworzenia-strony.html">tym, jak dobrze przygotować się do tworzenia strony</a>.
  </p>
+ <p>Nie wiesz, czy Twoja obecna strona ma ten problem? Sprawdź <a href="/blog-stara-strona-internetowa-sygnaly.html">5 sygnałów, że strona wymaga przebudowy</a>.</p>
  <h2>Projektowanie strony bez myślenia o urządzeniach mobilnych</h2>
  <p>
  Jeszcze kilka lat temu można to było tłumaczyć brakiem wiedzy. Dziś jest to błąd, który trudno usprawiedliwić. Ponad połowa ruchu w internecie pochodzi ze smartfonów, a w wielu branżach usługowych ten odsetek jest jeszcze wyższy. Ktoś, kto szuka firmy w okolicy, robi to ze smartfona. Ktoś, kto trafia na stronę przez reklamę, też najczęściej jest na telefonie.
@@ -97,10 +98,10 @@
  <a href="/blog-szybkosc-strony-internetowej.html">szybkości strony internetowej i jej wpływie na SEO</a>.
  </p>
  <p>
- Chcesz sprawdzić, ile punktów tracisz w Google PageSpeed i co to oznacza dla Twojej widoczności? Bezpłatnie ocenimy Twoją obecną stronę.
+ Chcesz sprawdzić, ile punktów tracisz w Google PageSpeed i co to oznacza dla Twojej widoczności? Bezpłatnie ocenię Twoją obecną stronę.
  </p>
  <a href="/#kontakt">
- Skontaktuj się z nami
+ Skontaktuj się ze mną
  </a>
  <h2>Słaba treść lub brak treści dopasowanej do użytkownika</h2>
  <p>
@@ -171,7 +172,10 @@
  Błędy przy tworzeniu strony internetowej można podzielić na dwie kategorie: te, które widać od razu (zła nawigacja, brak CTA, słabe zdjęcia), i te, które ujawniają się z opóźnieniem (brak ruchu z Google, wysokie wskaźniki odrzuceń, zero zapytań ze strony). Obie kategorie mają to samo źródło: strona była tworzona bez wyraźnego celu, bez wiedzy o użytkowniku i bez myślenia o tym, co ma się wydarzyć po uruchomieniu.
  </p>
  <p>
+ Jak unikam tych błędów we własnych projektach, opisuję na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych dla firm</a>.
+ </p>
+ <p>
  Dobra strona internetowa to nie kwestia gustu ani szczęścia. To efekt przemyślanego procesu: od określenia celu, przez projekt i treść, aż po wdrożenie i mierzenie efektów. Jeśli chcesz mieć pewność, że Twoja strona uniknie tych błędów,
- <a href="/#kontakt">napisz do nas</a>.
- Bezpłatnie ocenimy Twoją obecną stronę lub porozmawiamy o tym, jak powinna wyglądać nowa.
+ <a href="/#kontakt">napisz do mnie</a>.
+ Bezpłatnie ocenię Twoją obecną stronę lub porozmawiamy o tym, jak powinna wyglądać nowa.
  </p>

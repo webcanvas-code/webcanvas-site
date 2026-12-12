@@ -15,7 +15,7 @@
   "dateModified": "",
   "crumb": "Ile trwa stworzenie strony internetowej",
   "excerpt": "Od briefu po wdrożenie. Sprawdź, ile czasu zajmuje każdy etap i co najczęściej opóźnia projekty stron internetowych.",
-  "ctaHeading": "Masz termin? Sprawdźmy, czy zdążymy.",
+  "ctaHeading": "Masz termin? Sprawdzę, czy zdążę.",
   "schema": [
     {
       "@context": "https://schema.org",
@@ -102,7 +102,7 @@
  W przypadku sklepów dochodzi też czas na wprowadzenie produktów do katalogu, konfigurację metod płatności i dostawy oraz testy procesu zakupowego. To elementy, które często są niedoszacowane na etapie planowania.
  </p>
  <p>
- Chcesz wiedzieć, ile zajmie realizacja Twojego konkretnego projektu? Opisz nam zakres, a podamy Ci realistyczny termin.
+ Chcesz wiedzieć, ile zajmie realizacja Twojego konkretnego projektu? Opisz mi zakres, a podam Ci realistyczny termin.
  </p>
  <a href="/#kontakt">
  Zapytaj o wycenę i harmonogram
@@ -191,7 +191,10 @@
  Największy wpływ na termin realizacji ma nie agencja, ale szybkość dostarczania materiałów i sprawność akceptacji po stronie klienta. Jeśli chcesz, żeby projekt zakończył się zgodnie z planem, przygotuj materiały zawczasu i zadbaj o to, żeby decyzje po Twojej stronie nie czekały w kolejce.
  </p>
  <p>
+ Terminy dla poszczególnych pakietów znajdziesz też na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
+ </p>
+ <p>
  Jeśli masz konkretny termin i chcesz sprawdzić, czy projekt jest możliwy do realizacji w Twoich ramach czasowych,
- <a href="/#kontakt">napisz do nas</a>.
- Powiemy wprost, czy damy radę i co trzeba by przyspieszyć.
+ <a href="/#kontakt">napisz do mnie</a>.
+ Powiem wprost, czy dam radę i co trzeba by przyspieszyć.
  </p>

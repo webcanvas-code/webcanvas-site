@@ -86,7 +86,7 @@
  Swarzędz, Luboń, Suchy Las, Komorniki, Tarnowo Podgórne, Dopiewo czy Kórnik szybko rosną. Mieszkają tam tysiące rodzin, które szukają usług blisko domu, a lokalna konkurencja w Google jest dużo słabsza niż w centrum Poznania.
  </p>
  <p>
- Jeśli Twoja firma ma siedzibę w jednej z tych gmin, to Twoja największa przewaga. „Weterynarz Suchy Las” czy „hydraulik Swarzędz” to frazy, na które da się realnie być w pierwszej trójce. Jeśli dojeżdżasz do klientów w kilku gminach, możesz zbudować dla nich osobne treści, ale tylko wtedy, gdy masz tam coś konkretnego do powiedzenia. Jak to zrobić bez ryzyka kary, opisujemy w artykule o <a href="/blog-firma-w-kilku-miastach-konin-turek-kolo-slupca.html">firmie działającej w kilku miastach</a>.
+ Jeśli Twoja firma ma siedzibę w jednej z tych gmin, to Twoja największa przewaga. „Weterynarz Suchy Las” czy „hydraulik Swarzędz” to frazy, na które da się realnie być w pierwszej trójce. Jeśli dojeżdżasz do klientów w kilku gminach, możesz zbudować dla nich osobne treści, ale tylko wtedy, gdy masz tam coś konkretnego do powiedzenia. Jak to zrobić bez ryzyka kary, opisuję w artykule o <a href="/blog-firma-w-kilku-miastach-konin-turek-kolo-slupca.html">firmie działającej w kilku miastach</a>.
  </p>
  <h2>Wizytówka Google w dużym mieście</h2>
  <p>
@@ -107,7 +107,7 @@
  Większość stron firm usługowych z Poznania wygląda podobnie: „O nas”, „Oferta”, „Kontakt”. Wystarczy kilka konkretnych podstron lub wpisów, żeby się wyróżnić: opis każdej usługi z cennikiem, odpowiedzi na pytania, które klienci zadają przez telefon, realizacje z okolicy. Google nagradza strony, które odpowiadają na konkretne pytania, a klienci dzwonią do firm, które wydają się kompetentne.
  </p>
  <p>
- Przykład z naszej praktyki: dla <a href="/case-study-zkzl.html">ZKZL i Dworca Autobusowego w Poznaniu</a> kluczowe było uporządkowanie informacji tak, żeby pasażer szybko znalazł to, czego szuka. Ta sama zasada działa w małej firmie: jasna struktura i konkret wygrywają z ogólnikami.
+ Przykład z mojej praktyki: dla <a href="/case-study-zkzl.html">ZKZL i Dworca Autobusowego w Poznaniu</a> kluczowe było uporządkowanie informacji tak, żeby pasażer szybko znalazł to, czego szuka. Ta sama zasada działa w małej firmie: jasna struktura i konkret wygrywają z ogólnikami.
  </p>
  <h2>Błędy, które w Poznaniu kosztują najwięcej</h2>
  <p>
@@ -124,14 +124,14 @@
  Pozycjonowanie w Poznaniu wymaga cierpliwości. Jeśli potrzebujesz klientów od razu, dobrym uzupełnieniem są reklamy Google Ads ustawione tylko na Twoją dzielnicę lub kilka kilometrów wokół firmy. Przy takim zawężeniu budżet nie przepala się na kliknięcia z drugiego końca województwa, a dane z kampanii pokazują, które frazy naprawdę dają telefony. Te frazy warto potem rozwijać w SEO.
  </p>
  <p>
- Jak ustawiamy takie kampanie, opisujemy na stronie <a href="/kampanie-google-ads.html">kampanii Google Ads</a>.
+ Jak ustawiam takie kampanie, opisuję na stronie <a href="/kampanie-google-ads.html">kampanii Google Ads</a>.
  </p>
  <h2>Kiedy zobaczysz efekty</h2>
  <p>
- Frazy z dzielnicą lub gminą zwykle zaczynają przynosić ruch po 2 do 4 miesięcy od wdrożenia zmian. Ogólne frazy z samym „Poznań” to praca na rok lub dłużej. Dlatego warto zacząć od tego, co realne, a ogólne frazy traktować jako cel długoterminowy. Więcej o tym, jak mierzyć efekty, piszemy w artykule <a href="/blog-jak-mierzyc-skutecznosc-strony-internetowej.html">jak mierzyć skuteczność strony</a>.
+ Frazy z dzielnicą lub gminą zwykle zaczynają przynosić ruch po 2 do 4 miesięcy od wdrożenia zmian. Ogólne frazy z samym „Poznań” to praca na rok lub dłużej. Dlatego warto zacząć od tego, co realne, a ogólne frazy traktować jako cel długoterminowy. Więcej o tym, jak mierzyć efekty, piszę w artykule <a href="/blog-jak-mierzyc-skutecznosc-strony-internetowej.html">jak mierzyć skuteczność strony</a>.
  </p>
  <p>
- Prowadzisz firmę w Poznaniu lub okolicy? Zobacz, jak pracujemy z firmami z <a href="/strony-internetowe-poznan.html">Poznania</a>.
+ Prowadzisz firmę w Poznaniu lub okolicy? Zobacz, jak pracuję z firmami z <a href="/strony-internetowe-poznan.html">Poznania</a>.
  </p>
  <p>Chcesz wiedzieć, na jakie frazy lokalne Twoja firma z Poznania ma realną szansę? Bezpłatnie sprawdzę Twoją stronę i wizytówkę i wskażę, od czego zacząć.</p>
  <a href="/#kontakt">

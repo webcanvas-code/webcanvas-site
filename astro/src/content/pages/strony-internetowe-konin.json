@@ -177,7 +177,7 @@
           "html": "<p>Fraza „strony internetowe Konin” jest konkurencyjna, ale frazy usługowe z nazwą dzielnicy lub gminy są dużo łatwiejsze. Od nich zaczynam.</p>"
         }
       ],
-      "before": "<p>Konin to dwa miasta w jednym: Stare Miasto po południowej stronie Warty i osiedla Nowego Konina po północnej. Dla firmy usługowej ma to praktyczne znaczenie. Klient z Chorznia czy Glinki szuka w Google „hydraulik Konin” albo „mechanik Konin”, ale wybiera tego, kto jest blisko i ma porządną stronę z opisem usług, cennikiem i numerem, w który można kliknąć z telefonu.</p>\n <p>Wschodnia Wielkopolska przechodzi transformację po zakończeniu wydobycia węgla. Powstaje dużo nowych firm, zwłaszcza w budownictwie, fotowoltaice, pompach ciepła i usługach dla domu, a istniejące przebranżawiają się. Każda z nich potrzebuje strony, która od razu jasno mówi, czym się zajmuje i dla kogo. Tego nie zrobi szablon z kreatora.</p>\n <p>Na stronie dla firmy z Konina od początku ustawiam SEO lokalne: osobne sekcje lub podstrony dla usług, nazwy miejscowości tam, gdzie faktycznie pracujesz, dane NAP zgodne z <a href=\"/blog-google-moja-firma-wizytowka.html\">wizytówką Google</a> i dane strukturalne. Jeśli obsługujesz też Koło, Turek czy Słupcę, zobacz <a href=\"/blog-firma-w-kilku-miastach-konin-turek-kolo-slupca.html\">jak być widocznym w kilku miastach naraz</a>.</p>\n <p>Prowadzisz firmę budowlaną, fotowoltaiczną lub montujesz pompy ciepła? Przeczytaj, <a href=\"/blog-strona-internetowa-firma-budowlana-oze-konin.html\">co musi mieć strona firmy budowlanej i OZE z regionu konińskiego</a>.</p>"
+      "before": "<p>Konin to dwa miasta w jednym: Stare Miasto po południowej stronie Warty i osiedla Nowego Konina po północnej. Dla firmy usługowej ma to praktyczne znaczenie. Klient z Chorznia czy Glinki szuka w Google „hydraulik Konin” albo „mechanik Konin”, ale wybiera tego, kto jest blisko i ma porządną stronę z opisem usług, cennikiem i numerem, w który można kliknąć z telefonu.</p>\n <p>Wschodnia Wielkopolska przechodzi transformację po zakończeniu wydobycia węgla. Powstaje dużo nowych firm, zwłaszcza w budownictwie, fotowoltaice, pompach ciepła i usługach dla domu, a istniejące przebranżawiają się. Każda z nich potrzebuje strony, która od razu jasno mówi, czym się zajmuje i dla kogo. Tego nie zrobi szablon z kreatora.</p>\n <p>Na stronie dla firmy z Konina od początku ustawiam SEO lokalne: osobne sekcje lub podstrony dla usług, nazwy miejscowości tam, gdzie faktycznie pracujesz, dane NAP zgodne z <a href=\"/blog-google-moja-firma-wizytowka.html\">wizytówką Google</a> i dane strukturalne. Jeśli obsługujesz też Koło, Turek czy Słupcę, zobacz <a href=\"/blog-firma-w-kilku-miastach-konin-turek-kolo-slupca.html\">jak być widocznym w kilku miastach naraz</a>.</p>\n <p>Prowadzisz firmę budowlaną, fotowoltaiczną lub montujesz pompy ciepła? Przeczytaj, <a href=\"/blog-strona-internetowa-firma-budowlana-oze-konin.html\">co musi mieć strona firmy budowlanej i OZE z regionu konińskiego</a>.</p>\n <p>Firmom z Konina najczęściej robię dwa rodzaje stron. Pierwszy to strona firmowa z osobną podstroną dla każdej usługi (od 2 500 zł netto): dobra dla warsztatu, firmy budowlanej czy gabinetu, które chcą być znalezione w Google na kilka różnych usług. Drugi to landing page pod jedną usługę albo kampanię <a href=\"/kampanie-google-ads.html\">Google Ads</a> (od 1 500 zł netto), gdy liczy się szybki start i telefony z reklamy. Projektowanie strony www zaczynam zawsze od pytania, czego szukają Twoi klienci, a dopiero potem wybieram układ i grafikę.</p>"
     },
     {
       "eyebrow": "Branże",
@@ -198,6 +198,21 @@
           "icon": "briefcase",
           "title": "Firmy B2B i nowe działalności",
           "html": "<p>W regionie powstają nowe firmy, a istniejące zmieniają profil. Strona jasno pokazuje ofertę, doświadczenie i sposób współpracy z klientem biznesowym.</p>"
+        },
+        {
+          "icon": "heart",
+          "title": "Gabinety, zdrowie i uroda",
+          "html": "<p>Cennik, który da się przejrzeć na telefonie, opis zabiegów i telefon lub zapis jednym kliknięciem. Tak przebudowałem <a href=\"/case-study-drgil.html\">cennik kliniki medycyny estetycznej</a> i zaprojektowałem stronę <a href=\"/case-study-patrycja-gorska.html\">gabinetu psychoterapii</a>.</p>"
+        },
+        {
+          "icon": "list",
+          "title": "Szkoły, kursy i szkolenia",
+          "html": "<p>Terminy, oddziały i zapisy ułożone tak, żeby kursant od razu trafił na właściwy kurs. Przykład: <a href=\"/case-study-szkolenia-kierowcy.html\">strona Centrum Szkoleń Kierowców</a> z dwoma oddziałami.</p>"
+        },
+        {
+          "icon": "cart",
+          "title": "Sklepy i sprzedaż online",
+          "html": "<p>Sklep na WooCommerce z płatnościami Przelewy24, PayU lub Tpay i wysyłką InPost. Szczegóły na stronie o <a href=\"/tworzenie-sklepow-internetowych.html\">tworzeniu sklepów internetowych</a>.</p>"
         }
       ]
     },
@@ -205,7 +220,7 @@
       "eyebrow": "Dlaczego ja",
       "h2": "Co dostajesz w WebCanvas",
       "intro": [],
-      "before": "<ul>\n <li><strong>Projekt mobile-first:</strong> większość klientów ogląda stronę na telefonie.</li>\n <li><strong>SEO od pierwszego dnia:</strong> nagłówki, meta dane, dane strukturalne i szybkość ustawione przy wdrożeniu.</li>\n <li><strong>Lekki, szybki kod:</strong> bez zbędnych wtyczek i bibliotek.</li>\n <li><strong>Jedna osoba:</strong> projekt, kod i wdrożenie bez pośredników i podwykonawców.</li>\n <li><strong>Wsparcie po starcie:</strong> drobne zmiany, hosting i domena.</li>\n <li><strong>Jasna wycena:</strong> zakres i cena znane przed rozpoczęciem prac.</li>\n </ul>\n<p>\n Poza stronami zajmuję się też <a href=\"/pozycjonowanie-stron-konin.html\">pozycjonowaniem stron w Koninie</a>,\n <a href=\"/kampanie-google-ads.html\">kampaniami Google Ads</a> i <a href=\"/kampanie-meta-ads.html\">Meta Ads</a>.\n Przykłady mojej pracy, opisane jako case study, znajdziesz w <a href=\"/realizacje.html\">realizacjach</a>.\n </p>"
+      "before": "<ul>\n <li><strong>Projekt mobile-first:</strong> większość klientów ogląda stronę na telefonie.</li>\n <li><strong>SEO od pierwszego dnia:</strong> nagłówki, meta dane, dane strukturalne i szybkość ustawione przy wdrożeniu.</li>\n <li><strong>Lekki, szybki kod:</strong> bez zbędnych wtyczek i bibliotek.</li>\n <li><strong>Jedna osoba:</strong> projekt, kod i wdrożenie bez pośredników i podwykonawców.</li>\n <li><strong>Wsparcie po starcie:</strong> drobne zmiany, hosting i domena.</li>\n <li><strong>Jasna wycena:</strong> zakres i cena znane przed rozpoczęciem prac.</li>\n </ul>\n<h3>Jak wygląda współpraca z firmą z Konina</h3>\n<ol>\n <li><strong>Rozmowa i wycena.</strong> Dzwonisz albo wypełniasz formularz, a ja w ciągu 24 godzin podaję zakres i cenę.</li>\n <li><strong>Spotkanie w Twojej firmie.</strong> Przyjeżdżam do Konina i ustalamy, jakie usługi i dla kogo ma pokazać strona.</li>\n <li><strong>Materiały.</strong> Przygotowujesz logo, opis usług, zdjęcia i przykłady stron, które Ci się podobają. Resztę tekstów pomagam ułożyć.</li>\n <li><strong>Projekt i poprawki online.</strong> Pokazuję projekt, nanosimy poprawki, a potem koduję stronę.</li>\n <li><strong>Start.</strong> Domenę rejestruję na Ciebie i przekazuję wszystkie dostępy. Dodaję politykę prywatności i baner cookies, a analityka uruchamia się dopiero po zgodzie odwiedzającego.</li>\n <li><strong>Po starcie.</strong> Drobne poprawki zaraz po uruchomieniu są w cenie, późniejsze zmiany rozliczam po 200 zł/h netto.</li>\n</ol>\n<p>\n Poza stronami zajmuję się też <a href=\"/pozycjonowanie-stron-konin.html\">pozycjonowaniem stron w Koninie</a>,\n <a href=\"/kampanie-google-ads.html\">kampaniami Google Ads</a> i <a href=\"/kampanie-meta-ads.html\">Meta Ads</a>.\n Przykłady mojej pracy, opisane jako case study, znajdziesz w <a href=\"/realizacje.html\">realizacjach</a>.\n </p>"
     },
     {
       "eyebrow": "Opinie",
@@ -259,6 +274,18 @@
         {
           "title": "Czy zajmujesz się też hostingiem i domeną?",
           "html": "<p>Tak. Pomagam skonfigurować domenę, hosting i certyfikat SSL, a po wdrożeniu oferuję opiekę powdrożeniową, żeby strona działała bez przestojów.</p>"
+        },
+        {
+          "title": "Czy domena i strona będą moje?",
+          "html": "<p>Tak. Domenę rejestruję na Ciebie, a po wdrożeniu przekazuję wszystkie dostępy, m.in. do domeny i hostingu. Nie jesteś ode mnie uzależniony.</p>"
+        },
+        {
+          "title": "Mam już starą stronę. Czy po przebudowie stracę pozycje w Google?",
+          "html": "<p>Robię wszystko, żeby nie. Przy przenosinach ustawiam przekierowania 301 ze starych adresów na nowe, a po starcie sprawdzam w Google Search Console, czy wszystkie podstrony są poprawnie indeksowane.</p>"
+        },
+        {
+          "title": "Czy pomożesz też z wizytówką Google i pozycjonowaniem w Koninie?",
+          "html": "<p>Tak. Strona to podstawa, ale klienci z Konina często wybierają firmę prosto z Map Google. Zajmuję się też <a href=\"/pozycjonowanie-stron-konin.html\">pozycjonowaniem stron w Koninie</a> i <a href=\"/pozycjonowanie-lokalne.html\">pozycjonowaniem lokalnym</a>, w tym wizytówką Google, od 850 zł netto miesięcznie.</p>"
         }
       ]
     },

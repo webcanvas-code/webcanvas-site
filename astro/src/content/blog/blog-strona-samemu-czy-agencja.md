@@ -145,7 +145,7 @@
  </p>
  <p>
  Nie masz pewności, które rozwiązanie sprawdzi się w Twoim przypadku?
- Opisz nam, czego potrzebujesz, a doradzimy i wycenimy projekt bez żadnych zobowiązań.
+ Opisz mi, czego potrzebujesz, a doradzę i wycenię projekt bez żadnych zobowiązań.
  </p>
  <a href="/#kontakt">
  Zapytaj o bezpłatną wycenę
@@ -164,7 +164,7 @@
  </ul>
  <p>
  Jeśli chcesz zobaczyć, z czego składa się realna wycena strony przez agencję,
- przeczytaj nasz artykuł o
+ przeczytaj mój artykuł o
  <a href="/blog-ile-kosztuje-strona-internetowa.html">koszcie strony internetowej</a>.
  Znajdziesz tam rozkład cen i wyjaśnienie, co konkretnie wchodzi w skład każdej pozycji.
  </p>
@@ -187,7 +187,7 @@
  dobę. Jeśli Twoja obecna strona tego nie robi, to nie jest kwestia estetyki,
  ale efektywności. Warto to potraktować jak każdą inną inwestycję w firmę.
  Więcej o tym, dlaczego strona to inwestycja, a nie koszt, przeczytasz
- w naszym artykule o
+ w moim artykule o
  <a href="/blog-strona-internetowa-inwestycja-czy-koszt.html">ROI strony www</a>.
  </p>
  <h2>Jak wybrać agencję, jeśli zdecydujesz się zlecić projekt</h2>
@@ -214,9 +214,12 @@
  i budować zaufanie przez lata, profesjonalne wykonanie zwróci się wielokrotnie.
  </p>
  <p>
- Jeśli masz wątpliwości, po której stronie jesteś, napisz do nas. Bezpłatnie
- przeanalizujemy Twoją sytuację i powiemy wprost, czy w Twoim przypadku
+ Jak wygląda profesjonalne wykonanie u mnie, od briefu po opiekę po starcie, opisuję na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
+ </p>
+ <p>
+ Jeśli masz wątpliwości, po której stronie jesteś, napisz do mnie. Bezpłatnie
+ przeanalizuję Twoją sytuację i powiem wprost, czy w Twoim przypadku
  warto zlecić projekt agencji, czy wystarczy inne rozwiązanie.
- <a href="/#kontakt">Skontaktuj się z nami</a>
+ <a href="/#kontakt">Skontaktuj się ze mną</a>
  i zacznijmy od rozmowy bez zobowiązań.
  </p>

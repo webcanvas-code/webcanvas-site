@@ -65,7 +65,9 @@
       "images": [
         {
           "src": "/img/zkzl.webp",
-          "alt": "Pełny widok strony Dworzec Autobusowy Poznań"
+          "alt": "Pełny widok strony Dworzec Autobusowy Poznań",
+          "width": 3061,
+          "height": 1894
         }
       ],
       "url": "live & aktywny · dworzecautobusowy.poznan.pl"

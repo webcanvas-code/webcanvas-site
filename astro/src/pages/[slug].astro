@@ -34,13 +34,23 @@ const serviceSchema = faqSection
       mainEntity: faqSection.items.map((f: any) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plainText(f.a) } })),
     }]
   : d?.schema;
+
+// strony miast: FAQPage z sekcji „Pytania” (to samo, co widać na stronie)
+const cityFaq = d?.kind === 'city' ? (d.sections ?? []).find((s: any) => s.eyebrow === 'Pytania') : null;
+const citySchema = cityFaq
+  ? [...(d.schema ?? []).filter((s: any) => s['@type'] !== 'FAQPage'), {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: cityFaq.items.map((f: any) => ({ '@type': 'Question', name: plainText(f.title), acceptedAnswer: { '@type': 'Answer', text: plainText(f.html) } })),
+    }]
+  : d?.schema;
 ---
 {type === 'page' && d.kind === 'service' ? (
   <Base title={d.title} description={d.description} ogTitle={d.ogTitle} ogImage={d.ogImage} path={d.path} schema={serviceSchema} robots={d.robots}>
     <ServicePage data={d} />
   </Base>
 ) : type === 'page' && d.kind === 'city' ? (
-  <Base title={d.title} description={d.description} ogTitle={d.ogTitle} ogImage={d.ogImage} path={d.path} schema={d.schema} robots={d.robots}>
+  <Base title={d.title} description={d.description} ogTitle={d.ogTitle} ogImage={d.ogImage} path={d.path} schema={citySchema} robots={d.robots}>
     <CityPage data={d} />
   </Base>
 ) : type === 'page' ? (

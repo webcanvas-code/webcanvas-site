@@ -64,13 +64,13 @@
 ---
 
 <p>
- Poniższe pięć etapów to uproszczony, ale realny obraz tego, jak pracujemy przy każdym
+ Poniższe pięć etapów to uproszczony, ale realny obraz tego, jak pracuję przy każdym
  projekcie, niezależnie od tego, czy to prosta wizytówka, czy strona z rezerwacjami
  i integracjami.
  </p>
 <h3>Rozmowa o celu strony</h3>
  <p>
- Zaczynamy od tego, co strona ma osiągnąć: więcej zapytań, sprzedaż online,
+ Zaczynam od tego, co strona ma osiągnąć: więcej zapytań, sprzedaż online,
  wiarygodny wizerunek. Nie od razu od listy funkcji czy cennika. Dopiero
  znając cel, można dobrze zaplanować zakres.
  </p>
@@ -88,14 +88,14 @@
  </p>
  <h3>Kodowanie i testy</h3>
  <p>
- Zatwierdzony projekt zamienia się w działającą stronę. Sprawdzamy ją na różnych
+ Zatwierdzony projekt zamienia się w działającą stronę. Sprawdzam ją na różnych
  urządzeniach i przeglądarkach, zanim trafi na Twoją domenę, żeby pierwsze
  wejście klienta nie było testem na żywym organizmie.
  </p>
  <h3>Wdrożenie i opieka powdrożeniowa</h3>
  <p>
- Strona trafia na serwer, konfigurujemy domenę i certyfikat SSL. Współpraca
- nie kończy się tego dnia. Pomagamy z drobnymi zmianami i utrzymaniem, żeby
+ Strona trafia na serwer, konfiguruję domenę i certyfikat SSL. Współpraca
+ nie kończy się tego dnia. Pomagam z drobnymi zmianami i utrzymaniem, żeby
  strona działała bez przestojów również pół roku później.
  </p>
 <h2>Ile trwa stworzenie strony internetowej</h2>
@@ -105,8 +105,11 @@
  ustalamy już na etapie wyceny, więc znasz go, zanim zdecydujesz się na współpracę.
  </p>
  <p>
- Zobacz, jak ten proces wygląda w praktyce. Każdy projekt w naszym portfolio
- opisujemy jako case study: jakie było wyzwanie i jak je rozwiązaliśmy.
+ Pakiety, ceny i to, co jest w nich zawarte, znajdziesz na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
+ </p>
+ <p>
+ Zobacz, jak ten proces wygląda w praktyce. Każdy projekt w moim portfolio
+ opisuję jako case study: jakie było wyzwanie i jak je rozwiązałem.
  </p>
  <a href="/realizacje.html">
  Zobacz realizacje

@@ -65,7 +65,9 @@
       "images": [
         {
           "src": "/img/szkoleniakierowcy.pl.webp",
-          "alt": "Pełny widok strony internetowej Centrum Szkoleń Kierowców"
+          "alt": "Pełny widok strony internetowej Centrum Szkoleń Kierowców",
+          "width": 1200,
+          "height": 682
         }
       ],
       "url": "szkoleniakierowcy.pl"

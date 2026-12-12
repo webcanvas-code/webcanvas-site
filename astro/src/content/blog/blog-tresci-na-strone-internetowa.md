@@ -1,6 +1,6 @@
 ---
 {
-  "title": "Treści na stronę internetową - jak pisać teksty, które przyciągają klientów | WebCanvas",
+  "title": "Treści na stronę internetową: jak pisać teksty dla klientów | WebCanvas",
   "description": "Dobre treści na stronę internetową to podstawa skutecznej witryny. Dowiedz się, jak pisać teksty na stronę firmową, żeby trafiały do klientów i wspierały pozycjonowanie.",
   "ogTitle": "Treści na stronę internetową - jak pisać teksty, które przyciągają klientów",
   "ogImage": "/img/og-image.png",
@@ -115,10 +115,10 @@
  Każda podstrona usługi powinna odpowiadać na pytania: dla kogo jest ta usługa, jaki problem rozwiązuje, jak wygląda współpraca i ile to kosztuje (choćby orientacyjnie). Jeśli klient po przeczytaniu podstrony nadal nie wie, czy ta oferta jest dla niego, treść nie spełniła swojego zadania.
  </p>
  <p>
- Potrzebujesz tekstów na stronę firmową, ale nie wiesz, od czego zacząć? Pomożemy Ci przygotować treści, które będą pracować na Twoją widoczność w Google.
+ Potrzebujesz tekstów na stronę firmową, ale nie wiesz, od czego zacząć? Pomogę Ci przygotować treści, które będą pracować na Twoją widoczność w Google.
  </p>
  <a href="/#kontakt">
- Skontaktuj się z nami
+ Skontaktuj się ze mną
  </a>
  <h2>Jak pisać treści przyjazne dla SEO</h2>
  <p>
@@ -190,7 +190,10 @@
  Treści na stronę internetową to nie wypełniacz między zdjęciami i przyciskami. To główne narzędzie, które decyduje o tym, czy strona przyciągnie klientów, czy tylko ładnie wygląda. Dobry tekst mówi do konkretnej osoby, odpowiada na jej pytania, buduje zaufanie i prowadzi do działania. W połączeniu z przemyślaną strukturą nagłówków i podstawami SEO daje efekty, które widać zarówno w statystykach Google, jak i w liczbie zapytań od klientów.
  </p>
  <p>
+ Pomoc przy tekstach jest częścią każdego mojego projektu, o czym piszę na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
+ </p>
+ <p>
  Jeśli czujesz, że treści na Twojej stronie nie oddają tego, czym Twoja firma się naprawdę zajmuje, albo jeśli strona wygląda dobrze, ale nie generuje zapytań,
- <a href="/#kontakt">odezwij się do nas</a>.
- Pomożemy ocenić, co warto zmienić, i przygotujemy treści, które będą pracować na Twoją firmę każdego dnia.
+ <a href="/#kontakt">odezwij się do mnie</a>.
+ Pomogę ocenić, co warto zmienić, i przygotuję treści, które będą pracować na Twoją firmę każdego dnia.
  </p>

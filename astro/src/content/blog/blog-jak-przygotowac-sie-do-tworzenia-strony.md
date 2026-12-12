@@ -1,6 +1,6 @@
 ---
 {
-  "title": "Jak przygotować się do tworzenia strony internetowej? Co zebrać przed rozmową z agencją | WebCanvas",
+  "title": "Jak przygotować się do tworzenia strony internetowej? | WebCanvas",
   "description": "Co przygotować przed rozmową z agencją internetową? Brief, materiały, treści, logo, zdjęcia. Praktyczna lista kontrolna dla właścicieli firm, które chcą sprawnie zlecić projekt strony.",
   "ogTitle": "Jak przygotować się do tworzenia strony internetowej? Co zebrać przed rozmową z agencją",
   "ogImage": "/img/og-image.png",
@@ -137,7 +137,7 @@
  Projekt graficzny logo to osobne zadanie, które wpływa na harmonogram i koszt całego projektu.
  </p>
  <p>
- Nie wiesz, od czego zacząć? Napisz do nas, a przeprowadzimy Cię przez cały
+ Nie wiesz, od czego zacząć? Napisz do mnie, a przeprowadzę Cię przez cały
  proces krok po kroku. Bezpłatna rozmowa wstępna nie zobowiązuje do niczego.
  </p>
  <a href="/#kontakt">
@@ -194,7 +194,7 @@
  <p>
  Jeśli prowadzisz firmę z kilkoma odrębnymi usługami, warto rozważyć osobne podstrony
  dla każdej z nich. To pomaga zarówno użytkownikom, jak i SEO. O tym, jak ważna
- jest struktura strony dla widoczności w Google, przeczytasz szerzej na naszej stronie
+ jest struktura strony dla widoczności w Google, przeczytasz szerzej na mojej stronie
  o <a href="/pozycjonowanie-stron.html">pozycjonowaniu SEO</a>.
  </p>
  <h2>6. Inspiracje i przykłady stron, które lubisz</h2>
@@ -268,11 +268,11 @@
  Nie musisz mieć wszystkiego na sto procent przed pierwszą rozmową. Ale im
  więcej masz gotowego, tym szybciej projekt rusza i tym mniej niespodzianek
  pojawia się w trakcie. Jeśli chcesz dowiedzieć się, jak wygląda cały
- proces tworzenia strony od strony agencji, przeczytaj nasz artykuł o
+ proces tworzenia strony od strony agencji, przeczytaj mój artykuł o
  <a href="/blog-proces-tworzenia-strony-internetowej.html">procesie tworzenia strony krok po kroku</a>.
  </p>
  <p>
  Gotowy, żeby zacząć?
- <a href="/#kontakt">Napisz do nas</a>,
- a przeprowadzimy Cię przez kolejne etapy od pierwszej rozmowy do uruchomienia strony.
+ <a href="/#kontakt">Napisz do mnie</a>,
+ a przeprowadzę Cię przez kolejne etapy od pierwszej rozmowy do uruchomienia strony.
  </p>

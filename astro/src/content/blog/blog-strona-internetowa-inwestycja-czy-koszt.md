@@ -213,7 +213,7 @@
  <li>Określ cel strony: zapytania ofertowe, sprzedaż online, wizerunek eksperta?</li>
  <li>Sprawdź konkurencję: wpisz w Google swoją usługę i nazwę miasta, oceń co zobaczysz.</li>
  <li>Przygotuj podstawowe materiały: zdjęcia, logo, listę usług i krótkie opisy.</li>
- <li>Porozmawiaj z kimś, kto się na tym zna. Szczegóły znajdziesz w <a href="/#cennik">naszym cenniku</a>.</li>
+ <li>Porozmawiaj z kimś, kto się na tym zna. Szczegóły znajdziesz w <a href="/#cennik">moim cenniku</a>.</li>
  </ol>
  <h2>Podsumowanie</h2>
  <p>
@@ -225,12 +225,15 @@
  <p>
  Pytanie nie brzmi: „czy mnie na to stać?" Pytanie brzmi: „ile tracę każdego miesiąca
  bez dobrej strony?" Jeśli chcesz to policzyć razem i zobaczyć, co mogłoby się zmienić
- w Twoim przypadku, <a href="/#kontakt">napisz do nas</a>.
+ w Twoim przypadku, <a href="/#kontakt">napisz do mnie</a>.
  Wycena jest bezpłatna i bez zobowiązań.
  </p>
  <p>
+ Co dokładnie dostajesz w każdym pakiecie, opisuję na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
+ </p>
+ <p>
  Chcesz wiedzieć, ile realnie mógłby zarobić Twój biznes z dobrą stroną internetową?
- Opowiedz nam o swoich potrzebach, a bezpłatnie wycenimy projekt i pokażemy,
+ Opowiedz mi o swoich potrzebach, a bezpłatnie wycenię projekt i pokażę,
  co można osiągnąć.
  </p>
  <a href="/#kontakt">

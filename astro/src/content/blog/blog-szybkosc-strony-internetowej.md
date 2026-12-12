@@ -1,6 +1,6 @@
 ---
 {
-  "title": "Dlaczego szybkość strony internetowej ma znaczenie? Wpływ na SEO i pozyskiwanie klientów | WebCanvas",
+  "title": "Szybkość strony internetowej: wpływ na SEO i klientów | WebCanvas",
   "description": "Wolna strona traci klientów i pozycje w Google. Sprawdź, jak czas ładowania strony wpływa na SEO, konwersje i sprzedaż oraz co możesz zrobić, żeby przyspieszyć swoją stronę.",
   "ogTitle": "Dlaczego szybkość strony internetowej ma znaczenie? Wpływ na SEO i pozyskiwanie klientów",
   "ogImage": "/img/og-image.png",
@@ -134,8 +134,8 @@
  jest kluczowe: budownictwo, usługi medyczne, prawo, finanse.
  </p>
  <p>
- Chcesz sprawdzić, jak szybka jest Twoja strona? Napisz do nas, a przeanalizujemy
- ją bezpłatnie i wskażemy, co można poprawić.
+ Chcesz sprawdzić, jak szybka jest Twoja strona? Napisz do mnie, a przeanalizuję
+ ją bezpłatnie i wskażę, co można poprawić.
  </p>
  <a href="/#kontakt">
  Poproś o bezpłatną analizę
@@ -143,7 +143,7 @@
  <h2>Najczęstsze przyczyny wolnych stron internetowych</h2>
  <p>
  Wolna strona to zwykle efekt kilku nakładających się problemów, a nie jednej
- konkretnej przyczyny. Oto najczęstsze z nich, które spotykamy w praktyce.
+ konkretnej przyczyny. Oto najczęstsze z nich, które spotykam w praktyce.
  </p>
  <h3>Niezoptymalizowane zdjęcia</h3>
  <p>
@@ -236,7 +236,7 @@
  wolno lub wyświetla się niezgrabnie, tracisz widoczność w Google i klientów
  przeglądających oferty w drodze, podczas przerwy lub wieczorem na kanapie.
  Więcej o tym, co powinna zawierać dobrze zaprojektowana strona dla lokalnej
- firmy, znajdziesz w naszym artykule o
+ firmy, znajdziesz w moim artykule o
  <a href="/blog-co-powinna-zawierac-strona-internetowa.html">tym, co powinna zawierać strona internetowa</a>.
  </p>
  <h2>Szybkość strony a SEO lokalne</h2>
@@ -264,10 +264,13 @@
  <li>Odsetek tych użytkowników, którzy podejmują kontakt lub dokonują zakupu</li>
  </ul>
  <p>
+ Strony, które robię, piszę lekkim kodem bez zbędnych wtyczek. Więcej o tym na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
+ </p>
+ <p>
  Jeśli nie wiesz, jak szybka jest Twoja strona, to dobry moment, żeby to sprawdzić.
  Wpisz adres w Google PageSpeed Insights i sprawdź wynik dla wersji mobilnej.
  Jeśli wynik jest niski lub chcesz dowiedzieć się, co konkretnie poprawić,
- <a href="/#kontakt">napisz do nas</a>.
+ <a href="/#kontakt">napisz do mnie</a>.
  Bezpłatna analiza nie zajmuje dużo czasu, a może wskazać poprawki, które
  realnie przełożą się na więcej klientów z Twojej strony.
  </p>

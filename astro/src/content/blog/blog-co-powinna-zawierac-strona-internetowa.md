@@ -86,7 +86,7 @@
  </p>
  <p>
  Każda usługa powinna mieć własną podstronę zoptymalizowaną pod konkretną frazę, na
- przykład "strony internetowe Konin" albo "projekty graficzne dla firm". Dlaczego?
+ przykład "<a href="/strony-internetowe-konin.html">strony internetowe Konin</a>" albo "projekty graficzne dla firm". Dlaczego?
  Bo Google indeksuje każdą podstronę osobno i może ją pozycjonować na inne zapytania.
  Jedna podstrona "Usługi" z listą może co najwyżej plasować się na ogólne frazy,
  podczas gdy dziesięć osobnych podstron może każda z osobna przyciągać klientów
@@ -173,10 +173,10 @@
  <!-- CTA BOX -->
  <p>
  Chcesz wiedzieć, co Twoja strona powinna zawierać w konkretnym przypadku?
- Opisz nam swój biznes, a bezpłatnie doradzimy.
+ Opisz mi swój biznes, a bezpłatnie doradzę.
  </p>
  <a href="/#kontakt">
- Napisz do nas
+ Napisz do mnie
  </a>
  <h2>Techniczne fundamenty strony: SSL, szybkość, responsywność i meta tagi</h2>
  <p>
@@ -201,6 +201,6 @@
  Jeśli zastanawiasz się, czy Twoja strona spełnia te kryteria, przeczytaj też
  <a href="/blog-strona-internetowa-inwestycja-czy-koszt.html">artykuł o tym, czy strona internetowa to inwestycja czy koszt</a>.
  A jeśli chcesz zacząć działać, sprawdź
- <a href="/#cennik">nasze pakiety</a>
- i napisz do nas bez zobowiązań.
+ <a href="/#cennik">moje pakiety</a>
+ i napisz do mnie bez zobowiązań.
  </p>

@@ -90,7 +90,7 @@
  zamiast budować pełną stronę firmową dla nowej usługi, możesz najpierw sprawdzić
  landing page'em, czy rynek w ogóle na to reaguje.</li>
  <li><strong>Pozycjonowanie lokalne na jedną frazę:</strong>
- np. „strony internetowe Konin" albo „hydraulik Poznań". Jeden temat, jedna lokalizacja,
+ np. „<a href="/strony-internetowe-konin.html">strony internetowe Konin</a>" albo „hydraulik Poznań". Jeden temat, jedna lokalizacja,
  jedna strona zoptymalizowana pod tę frazę.</li>
  </ul>
  <h2>Czym jest strona firmowa i co buduje</h2>
@@ -176,7 +176,7 @@
  <h2>Strategia łączenia landing page'a ze stroną firmową</h2>
  <p>
  Najczęstszy błąd: traktowanie tych dwóch rzeczy jako alternatyw. W praktyce najlepiej
- działają razem. Oto podejście, które rekomendujemy naszym klientom:
+ działają razem. Oto podejście, które polecam moim klientom:
  </p>
  <ul>
  <li><strong>Etap startu:</strong> jeśli dopiero wchodzisz
@@ -222,13 +222,16 @@
  <p>
  Dobrze zaplanowany ekosystem łączy oba: strona firmowa buduje markę i SEO, landing page'e
  obsługują kampanie i konkretne oferty. Jeśli nie wiesz, od czego zacząć –
- <a href="/#kontakt">napisz do nas</a>,
- opowiemy, które rozwiązanie ma sens na Twoim etapie i jaki byłby koszt wdrożenia.
- Szczegóły cenowe znajdziesz też w <a href="/#cennik">naszym cenniku</a>.
+ <a href="/#kontakt">napisz do mnie</a>,
+ opowiem, które rozwiązanie ma sens na Twoim etapie i jaki byłby koszt wdrożenia.
+ Szczegóły cenowe znajdziesz też w <a href="/#cennik">moim cenniku</a>.
  </p>
  <p>
- Nie jesteś pewien, co będzie lepsze dla Twojego biznesu? Opisz nam swoją sytuację –
- doradzimy bez zobowiązań i bezpłatnie wycenimy projekt.
+ Landing page pod kampanię najczęściej łączę z <a href="/kampanie-google-ads.html">kampanią Google Ads</a>, a stronę firmową z <a href="/tworzenie-stron-internetowych.html">pełnym projektem strony internetowej</a>.
+ </p>
+ <p>
+ Nie jesteś pewien, co będzie lepsze dla Twojego biznesu? Opisz mi swoją sytuację –
+ doradzę bez zobowiązań i bezpłatnie wycenię projekt.
  </p>
  <a href="/#kontakt">
  Zapytaj o wycenę

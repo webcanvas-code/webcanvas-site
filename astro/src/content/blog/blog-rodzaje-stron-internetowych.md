@@ -80,7 +80,7 @@
  </p>
  <h3>Dla kogo</h3>
  <p>
- Strona wizytówka sprawdza się przede wszystkim dla lokalnych firm usługowych, które nie sprzedają online i których klientom wystarczy potwierdzenie, że firma istnieje, czym się zajmuje i jak ją znaleźć. Hydraulicy, elektrycy, kosmetyczki, fotografowie, prawnicy prowadzący jednoosobową kancelarię, lokalni rzemieślnicy. Dla tych branż strona wizytówka jest często w pełni wystarczająca.
+ Strona wizytówka sprawdza się przede wszystkim dla lokalnych firm usługowych, które nie sprzedają online i których klientom wystarczy potwierdzenie, że firma istnieje, czym się zajmuje i jak ją znaleźć. Hydraulicy, elektrycy, kosmetyczki, fotografowie, prawnicy prowadzący jednoosobową kancelarię, lokalni rzemieślnicy. Dla tych branż strona wizytówka jest często w pełni wystarczająca. Co powinna zawierać, opisuję w przewodniku <a href="/blog-strona-internetowa-dla-malej-firmy.html">strona internetowa dla małej firmy</a>.
  </p>
  <h3>Kiedy warto rozważyć coś więcej</h3>
  <p>
@@ -106,7 +106,7 @@
  <a href="/blog-landing-page-vs-strona-firmowa.html">różnicach między landing page a stroną firmową</a>.
  </p>
  <p>
- Nie wiesz, który typ strony będzie dla Ciebie najlepszy? Opisz nam swoją działalność, a doradzimy bez zobowiązań.
+ Nie wiesz, który typ strony będzie dla Ciebie najlepszy? Opisz mi swoją działalność, a doradzę bez zobowiązań.
  </p>
  <a href="/#kontakt">
  Porozmawiajmy o Twoim projekcie
@@ -171,8 +171,11 @@
  Rodzaje stron internetowych różnią się zakresem, kosztem i celem, któremu służą. Strona wizytówka to prosta obecność w sieci. Landing page to narzędzie konwersji dla kampanii płatnych. Rozbudowana strona firmowa buduje widoczność organiczną i wiarygodność. Sklep internetowy umożliwia sprzedaż online. Blog generuje ruch przez content.
  </p>
  <p>
+ Jakie typy stron robię i ile kosztują, opisuję na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>. Sklepy na WooCommerce mają osobną stronę: <a href="/tworzenie-sklepow-internetowych.html">tworzenie sklepów internetowych</a>.
+ </p>
+ <p>
  Żaden z tych typów nie jest z definicji lepszy od pozostałych. Właściwy wybór zależy od Twoich celów, budżetu i tego, jak Twoi klienci szukają usług lub produktów, które oferujesz. Jeśli chcesz omówić, co będzie najlepszym rozwiązaniem w Twoim przypadku,
- <a href="/#kontakt">napisz do nas</a>.
+ <a href="/#kontakt">napisz do mnie</a>.
  Pierwsze spotkanie jest bezpłatne i nie zobowiązuje do niczego.
  </p>
  <p>

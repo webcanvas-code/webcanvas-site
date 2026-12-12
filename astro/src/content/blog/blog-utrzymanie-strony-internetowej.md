@@ -94,10 +94,10 @@
  Wiele firm dowiaduje się o braku działającego backupu dopiero wtedy, gdy go potrzebuje. To zawsze zły moment.
  </p>
  <p>
- Nie masz pewności, kiedy ostatni raz była robiona kopia zapasowa Twojej strony? Sprawdzimy to i ustalimy, co wymaga pilnej uwagi.
+ Nie masz pewności, kiedy ostatni raz była robiona kopia zapasowa Twojej strony? Sprawdzę to i ustalę, co wymaga pilnej uwagi.
  </p>
  <a href="/#kontakt">
- Skontaktuj się z nami
+ Skontaktuj się ze mną
  </a>
  <h2>Monitoring dostępności i błędów technicznych</h2>
  <p>
@@ -164,7 +164,10 @@
  Utrzymanie strony internetowej to zbiór regularnych czynności, które razem decydują o tym, czy strona działa bezpiecznie, szybko i przynosi efekty. Aktualizacje oprogramowania, kopie zapasowe, monitoring dostępności, aktywny certyfikat SSL, kontrola nad domeną i hostingiem oraz regularne uzupełnianie treści to minimum, które powinno być standardem, a nie wyjątkiem.
  </p>
  <p>
+ Zasady opieki po starcie, w tym stawkę za późniejsze zmiany, znajdziesz na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
+ </p>
+ <p>
  Strona, o którą ktoś dba, to strona, która dba o firmę. Jeśli chcesz mieć pewność, że Twoja strona jest bezpieczna i aktualna albo chcesz oddać jej obsługę w dobre ręce,
- <a href="/#kontakt">napisz do nas</a>.
- Pomożemy ocenić aktualny stan i zaproponować model opieki dopasowany do potrzeb Twojej firmy.
+ <a href="/#kontakt">napisz do mnie</a>.
+ Pomogę ocenić aktualny stan i zaproponować model opieki dopasowany do potrzeb Twojej firmy.
  </p>

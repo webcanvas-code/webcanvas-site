@@ -20,7 +20,14 @@ const related = [
 
 // Dane strukturalne budowane z frontmattera (jedno źródło dla wszystkich artykułów)
 const url = `${company.url}/${entry.id}.html`;
-const published = d.datePublished || undefined;
+// Google wymaga daty z godziną i strefą czasową (Polska: +01:00 zimą, +02:00 latem)
+const isoDate = (v?: string) => {
+  if (!v) return undefined;
+  if (v.includes('T')) return v;
+  const m = Number(v.slice(5, 7));
+  return `${v}T09:00:00${m >= 4 && m <= 10 ? '+02:00' : '+01:00'}`;
+};
+const published = isoDate(d.datePublished);
 const schema = [
   {
     '@context': 'https://schema.org',
@@ -30,9 +37,19 @@ const schema = [
     image: `${company.url}${d.ogImage ?? '/img/og-image.png'}`,
     inLanguage: 'pl-PL',
     author: { '@type': 'Person', name: company.person, url: `${company.url}/` },
-    publisher: { '@type': 'ProfessionalService', '@id': `${company.url}/#business`, name: company.name, url: `${company.url}/` },
+    publisher: {
+      '@type': 'ProfessionalService',
+      '@id': `${company.url}/#business`,
+      name: company.name,
+      url: `${company.url}/`,
+      image: `${company.url}/img/og-image.png`,
+      telephone: company.phoneHref.replace('tel:', ''),
+      email: company.email,
+      priceRange: 'od 1500 PLN',
+      address: { '@type': 'PostalAddress', streetAddress: company.street, addressLocality: company.city, postalCode: company.postalCode, addressCountry: 'PL' },
+    },
     datePublished: published,
-    dateModified: d.dateModified || published,
+    dateModified: isoDate(d.dateModified) || published,
     mainEntityOfPage: url,
   },
   {

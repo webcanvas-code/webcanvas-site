@@ -177,17 +177,59 @@
           "html": "<p>Frazy z nazwą „Koło” bywają mylące dla Google, bo to też zwykłe słowo. Dlatego na stronie dokładam kontekst: powiat kolski, kod pocztowy, okoliczne gminy.</p>"
         }
       ],
-      "before": "<p>Koło to najbliższe mi miasto powiatowe. Leży nad Wartą, przy węźle autostrady A2, i od dziesięcioleci kojarzy się z ceramiką. Lokalne firmy to dziś w dużej mierze usługi, handel, transport i budownictwo, a część z nich obsługuje klientów aż po Kłodawę, Dąbie i Przedecz.</p>\n <p>Dla firmy z Koła strona internetowa ma zwykle dwa zadania: przekonać klienta z okolicy, że warto zadzwonić, i pokazać się komuś spoza regionu, kto szuka dostawcy czy podwykonawcy przy A2. Dlatego projektuję ją tak, żeby oferta, obszar działania i kontakt były widoczne od razu, także na telefonie.</p>\n <p>Działasz nie tylko w Kole, ale też w Koninie czy Turku? W artykule <a href=\"/blog-firma-w-kilku-miastach-konin-turek-kolo-slupca.html\">o firmach działających w kilku miastach</a> pokazuję, jak zdobywać klientów z każdej z tych miejscowości bez tworzenia spamowych podstron.</p>\n <p>Firmom budowlanym i instalacyjnym z powiatu kolskiego polecam artykuł o tym, <a href=\"/blog-strona-internetowa-firma-budowlana-oze-konin.html\">co powinna zawierać strona firmy budowlanej i OZE</a>.</p>"
+      "before": "<p>Koło to najbliższe mi miasto powiatowe. Leży nad Wartą, przy węźle autostrady A2, i od dziesięcioleci kojarzy się z ceramiką. Lokalne firmy to dziś w dużej mierze usługi, handel, transport i budownictwo, a część z nich obsługuje klientów aż po Kłodawę, Dąbie i Przedecz.</p>\n <p>Dla firmy z Koła strona internetowa ma zwykle dwa zadania: przekonać klienta z okolicy, że warto zadzwonić, i pokazać się komuś spoza regionu, kto szuka dostawcy czy podwykonawcy przy A2. Dlatego projektuję ją tak, żeby oferta, obszar działania i kontakt były widoczne od razu, także na telefonie.</p>\n <p>Działasz nie tylko w Kole, ale też w Koninie czy Turku? W artykule <a href=\"/blog-firma-w-kilku-miastach-konin-turek-kolo-slupca.html\">o firmach działających w kilku miastach</a> pokazuję, jak zdobywać klientów z każdej z tych miejscowości bez tworzenia spamowych podstron.</p>\n <p>Firmom budowlanym i instalacyjnym z powiatu kolskiego polecam artykuł o tym, <a href=\"/blog-strona-internetowa-firma-budowlana-oze-konin.html\">co powinna zawierać strona firmy budowlanej i OZE</a>.</p>\n <p>Firmom z Koła najczęściej proponuję stronę firmową z osobną podstroną dla każdej usługi (od 2 500 zł netto) albo landing page pod jedną usługę lub kampanię <a href=\"/kampanie-google-ads.html\">Google Ads</a> (od 1 500 zł netto). Przykłady stron, które zaprojektowałem, m.in. dla <a href=\"/case-study-woodbud.html\">zakładu stolarskiego</a> i <a href=\"/case-study-szkolenia-kierowcy.html\">ośrodka szkoleń kierowców</a>, znajdziesz w realizacjach.</p>"
+    },
+    {
+      "eyebrow": "Branże",
+      "h2": "Jakie strony tworzę dla firm z Koła",
+      "intro": [],
+      "items": [
+        {
+          "icon": "truck",
+          "title": "Transport i logistyka",
+          "html": "<p>Flota, zakres przewozów, obszar działania i formularz zapytania. Przy węźle autostrady A2 taka strona pomaga zdobywać zlecenia także od firm spoza powiatu kolskiego.</p>"
+        },
+        {
+          "icon": "home",
+          "title": "Budownictwo i instalacje",
+          "html": "<p>Usługi opisane osobno, realizacje z nazwą miejscowości i formularz wyceny. Więcej w poradniku o <a href=\"/blog-strona-internetowa-firma-budowlana-oze-konin.html\">stronie firmy budowlanej i OZE</a>.</p>"
+        },
+        {
+          "icon": "store",
+          "title": "Handel i usługi lokalne",
+          "html": "<p>Oferta, godziny otwarcia, dojazd i numer telefonu, który klient z Koła, Kłodawy, Dąbia czy Przedecza kliknie od razu na telefonie.</p>"
+        }
+      ]
+    },
+    {
+      "eyebrow": "Opinie",
+      "h2": "Co klienci piszą o współpracy",
+      "intro": [],
+      "items": [
+        {
+          "title": "Sławomir Szczotka",
+          "html": "<p>„Współpracuję z Panem Adamem WebCanvas od kilku lat w sprawie strony internetowej dla mojej firmy. Za każdym razem mogłem liczyć na fachową pomoc, pełen profesjonalizm, bardzo sprawne działanie i super podejście do klienta. Zdecydowanie polecam :)”</p>"
+        },
+        {
+          "title": "Dorota Rosół",
+          "html": "<p>„Bardzo solidna firma. Zawsze dotrzymują terminu. Zawsze pod telefonem, bez względu na to czy jest dzień wolny, czy dzień pracy. Ogromna wiedza, pracowitość i solidność. Szczerze polecam!”</p>"
+        },
+        {
+          "title": "Bartłomiej Stawiarz",
+          "html": "<p>„Profesjonalne i kreatywne podejście, szybkość działania, mega kontakt, reakcja i obsługa nawet po zakończeniu współpracy! Zdecydowanie polecam!!”</p>"
+        }
+      ],
+      "after": "<p><a href=\"https://share.google/e6KXzabuprV7YYIPx\" target=\"_blank\" rel=\"noopener\">Zobacz wszystkie opinie w Google</a> (5,0 na podstawie 7 opinii).</p>"
     },
     {
       "eyebrow": "Dlaczego ja",
-      "h2": "Co dostajesz w WebCanvas",
+      "h2": "Projektowanie stron www dla firm z Koła",
       "intro": [],
       "before": "<ul>\n <li><strong>Projekt mobile-first:</strong> większość klientów ogląda stronę na telefonie.</li>\n <li><strong>SEO od pierwszego dnia:</strong> nagłówki, meta dane, dane strukturalne i szybkość ustawione przy wdrożeniu.</li>\n <li><strong>Lekki, szybki kod:</strong> bez zbędnych wtyczek i bibliotek.</li>\n <li><strong>Jedna osoba:</strong> projekt, kod i wdrożenie bez pośredników i podwykonawców.</li>\n <li><strong>Wsparcie po starcie:</strong> drobne zmiany, hosting i domena.</li>\n <li><strong>Jasna wycena:</strong> zakres i cena znane przed rozpoczęciem prac.</li>\n </ul>\n<p>\n Poza stronami zajmuję się też <a href=\"/pozycjonowanie-lokalne.html\">pozycjonowaniem lokalnym</a>,\n <a href=\"/kampanie-google-ads.html\">kampaniami Google Ads</a> i <a href=\"/kampanie-meta-ads.html\">Meta Ads</a>.\n Przykłady mojej pracy, opisane jako case study, znajdziesz w <a href=\"/realizacje.html\">realizacjach</a>.\n </p>"
     },
     {
       "eyebrow": "Inwestycja",
-      "h2": "Wybierz swój pakiet",
+      "h2": "Ile kosztuje strona internetowa w Kole?",
       "intro": [
         "Przejrzyste zasady współpracy. Wybierz rozwiązanie idealnie dopasowane do Twoich potrzeb biznesowych."
       ],
@@ -217,6 +259,18 @@
         {
           "title": "Czy zajmujesz się też hostingiem i domeną?",
           "html": "<p>Tak. Pomagam skonfigurować domenę, hosting i certyfikat SSL, a po wdrożeniu oferuję opiekę powdrożeniową, żeby strona działała bez przestojów.</p>"
+        },
+        {
+          "title": "Czy domena i strona będą moje?",
+          "html": "<p>Tak. Domenę rejestruję na Ciebie, a po wdrożeniu przekazuję wszystkie dostępy, m.in. do domeny i hostingu. Nie jesteś ode mnie uzależniony.</p>"
+        },
+        {
+          "title": "Mam już starą stronę. Czy po przebudowie stracę pozycje w Google?",
+          "html": "<p>Robię wszystko, żeby nie. Przy przenosinach ustawiam przekierowania 301 ze starych adresów na nowe, a po starcie sprawdzam w Google Search Console, czy wszystkie podstrony są poprawnie indeksowane.</p>"
+        },
+        {
+          "title": "Ile kosztują późniejsze zmiany na stronie?",
+          "html": "<p>Drobne poprawki zaraz po uruchomieniu strony są w cenie. Późniejsze zmiany i rozbudowę rozliczam po 200 zł netto za godzinę, a przed pracą podaję szacunkowy czas.</p>"
         }
       ]
     },

@@ -35,8 +35,8 @@ const serviceSchema = faqSection
     }]
   : d?.schema;
 
-// strony miast: FAQPage z sekcji „Pytania” (to samo, co widać na stronie)
-const cityFaq = d?.kind === 'city' ? (d.sections ?? []).find((s: any) => s.eyebrow === 'Pytania') : null;
+// strony miast i usług w mieście: FAQPage z sekcji „Pytania” (to samo, co widać na stronie)
+const cityFaq = ['city', 'city-service'].includes(d?.kind) ? (d.sections ?? []).find((s: any) => s.eyebrow === 'Pytania') : null;
 const citySchema = cityFaq
   ? [...(d.schema ?? []).filter((s: any) => s['@type'] !== 'FAQPage'), {
       '@context': 'https://schema.org',
@@ -54,7 +54,7 @@ const citySchema = cityFaq
     <CityPage data={d} />
   </Base>
 ) : type === 'page' ? (
-  <Base title={d.title} description={d.description} ogTitle={d.ogTitle} ogImage={d.ogImage} path={d.path} schema={d.schema} robots={d.robots}>
+  <Base title={d.title} description={d.description} ogTitle={d.ogTitle} ogImage={d.ogImage} path={d.path} schema={citySchema} robots={d.robots}>
     <PageHero
       crumbs={d.hero.crumbs}
       h1={d.hero.h1}

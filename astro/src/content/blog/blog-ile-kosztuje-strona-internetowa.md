@@ -77,7 +77,7 @@
  Strona wizytówkowa to najprostszy typ witryny firmowej. Składa się zazwyczaj z jednej do pięciu podstron: strona główna, oferta, o nas, kontakt. Jej zadanie jest proste: powiedzieć, czym zajmuje się firma, jak się z nią skontaktować i zbudować pierwsze zaufanie.
  </p>
  <p>
- W tej cenie dostajesz gotowy projekt graficzny (często oparty na sprawdzonym szablonie, dostosowanym do Twojej branży), wersję mobilną, formularz kontaktowy i podstawową optymalizację SEO. To dobre rozwiązanie dla firm usługowych, rzemieślników, jednoosobowych działalności, które potrzebują profesjonalnej obecności w internecie, ale nie planują rozbudowanego serwisu.
+ W tej cenie dostajesz gotowy projekt graficzny (często oparty na sprawdzonym szablonie, dostosowanym do Twojej branży), wersję mobilną, formularz kontaktowy i podstawową optymalizację SEO. To dobre rozwiązanie dla firm usługowych, rzemieślników, jednoosobowych działalności, które potrzebują profesjonalnej obecności w internecie, ale nie planują rozbudowanego serwisu. Więcej o samej wizytówce, z moimi cenami, piszę w artykule <a href="/blog-strona-wizytowka-cena.html">strona wizytówka: ile kosztuje i co powinna zawierać</a>.
  </p>
  <p>
  Strona wizytówkowa nie oznacza jednak strony niskiej jakości. Dobrze zaprojektowana wizytówka z przemyślanymi treściami może skutecznie przyciągać klientów z Google, zwłaszcza w połączeniu z dobrze uzupełnioną

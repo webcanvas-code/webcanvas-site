@@ -174,7 +174,7 @@
       "eyebrow": "Lokalnie",
       "h2": "Jak klienci z Konina szukają firm w Google",
       "intro": [],
-      "before": "<p>Ktoś, komu zepsuł się samochód albo kto planuje montaż pompy ciepła, wpisuje w telefonie „mechanik Konin” lub „pompy ciepła Konin”. Patrzy na mapę, opinie i pierwsze wyniki, a potem dzwoni. Pozycjonowanie lokalne ma sprawić, żeby Twoja firma była wtedy dobrze widoczna.</p>\n<p>Konin to Stary Konin po południowej stronie Warty, osiedla po północnej i gminy powiatu, w których klienci często wpisują nazwę własnej miejscowości, np. Goliny, Kleczewa czy <a href=\"/strony-internetowe-slesin.html\">Ślesina</a>. Dlatego najpierw ustalam, gdzie naprawdę pracujesz i które usługi chcesz sprzedawać, a dopiero potem dobieram frazy.</p>\n<p>Nie tworzę dziesiątek podstron różniących się tylko nazwą miejscowości, bo takie strony nie pomagają klientom i Google traktuje je jak spam. Więcej o tym piszę w artykule o <a href=\"/blog-firma-w-kilku-miastach-konin-turek-kolo-slupca.html\">firmach działających w kilku miastach</a>.</p>"
+      "before": "<p>Ktoś, komu zepsuł się samochód albo kto planuje montaż pompy ciepła, wpisuje w telefonie „mechanik Konin” lub „pompy ciepła Konin”. Patrzy na mapę, opinie i pierwsze wyniki, a potem dzwoni. Pozycjonowanie lokalne ma sprawić, żeby Twoja firma była wtedy dobrze widoczna.</p>\n<p>Konin to Stary Konin po południowej stronie Warty, osiedla po północnej i gminy powiatu, w których klienci często wpisują nazwę własnej miejscowości, np. Goliny, Kleczewa czy <a href=\"/strony-internetowe-slesin.html\">Ślesina</a>. Dlatego najpierw ustalam, gdzie naprawdę pracujesz i które usługi chcesz sprzedawać, a dopiero potem dobieram frazy.</p>\n<p>Nie tworzę dziesiątek podstron różniących się tylko nazwą miejscowości, bo takie strony nie pomagają klientom i Google traktuje je jak spam. Więcej o tym piszę w artykule o <a href=\"/blog-firma-w-kilku-miastach-konin-turek-kolo-slupca.html\">firmach działających w kilku miastach</a>.</p>\n<p>W praktyce pracuję na trzech rodzajach fraz: usługa z nazwą miasta („elektryk Konin”, „księgowa Konin”), usługa z nazwą gminy lub miejscowości („fotowoltaika Kleczew”) oraz wyszukiwania bez nazwy miasta wpisywane na telefonie w Koninie, przy których Google sam pokazuje firmy z okolicy. Te ostatnie wygrywa się głównie <a href=\"/pozycjonowanie-lokalne.html\">wizytówką Google i opiniami</a>, dwa pierwsze także treścią strony.</p>"
     },
     {
       "eyebrow": "Zakres",
@@ -207,6 +207,12 @@
           "html": "<p>Dostajesz zestawienie pozycji, ruchu z Google, wykonanych prac i planu na kolejny miesiąc, napisane zrozumiałym językiem.</p>"
         }
       ]
+    },
+    {
+      "eyebrow": "Audyt",
+      "h2": "Audyt SEO dla firm z Konina",
+      "intro": [],
+      "before": "<p>Przed rozpoczęciem współpracy robię bezpłatny wstępny audyt: sprawdzam stronę, wizytówkę Google i firmy z Konina, które są dziś wyżej od Ciebie. Na tej podstawie mówię, czy pozycjonowanie ma w Twoim przypadku sens i ile pracy będzie wymagać.</p>\n<p>Jeśli chcesz najpierw tylko diagnozy, bez stałej obsługi, zamów pełny jednorazowy audyt SEO <strong>od 700 zł netto</strong>. Obejmuje:</p>\n<ul>\n<li>audyt techniczny strony: indeksowanie, szybkość na telefonach, tytuły, nagłówki, dane strukturalne,</li>\n<li>analizę fraz, na które strona już się wyświetla, i tych, których brakuje,</li>\n<li>przegląd konkurencji z Konina z pierwszej dziesiątki wyników,</li>\n<li>listę poprawek w kolejności od najważniejszych i omówienie wyników na rozmowie.</li>\n</ul>\n<p>Poprawki z audytu możesz wdrożyć sam, z obecnym wykonawcą strony albo ze mną. Szczegóły audytu dla firm spoza regionu opisuję na stronie o <a href=\"/pozycjonowanie-stron.html\">pozycjonowaniu stron</a>.</p>"
     },
     {
       "eyebrow": "Współpraca",
@@ -350,6 +356,18 @@
         {
           "title": "Czy mogę zrezygnować w dowolnym momencie?",
           "html": "<p>Tak. Rozliczamy się miesięcznie i na start nie podpisujesz długoterminowej umowy.</p>"
+        },
+        {
+          "title": "Czy robisz jednorazowy audyt SEO bez abonamentu?",
+          "html": "<p>Tak. Pełny audyt SEO kosztuje od 700 zł netto. Dostajesz listę poprawek w kolejności od najważniejszych i omawiamy ją na rozmowie. Nie musisz potem zamawiać stałej obsługi.</p>"
+        },
+        {
+          "title": "Czym różnisz się od agencji SEO z Konina?",
+          "html": "<p>Pracuję sam, więc rozmawiasz bezpośrednio z osobą, która robi audyt, poprawia stronę i pisze raport. Nie ma handlowca ani opiekuna klienta po drodze. Rozliczamy się miesięcznie, bez umowy na rok.</p>"
+        },
+        {
+          "title": "Czy muszę mieć nową stronę, żeby zacząć pozycjonowanie?",
+          "html": "<p>Zwykle nie. Większość stron da się poprawić: tytuły, treści, szybkość, dane strukturalne. Jeśli audyt pokaże, że strona jest zbyt przestarzała, powiem to wprost i wycenię <a href=\"/strony-internetowe-konin.html\">nową stronę</a>, ale decyzja należy do Ciebie.</p>"
         }
       ]
     },

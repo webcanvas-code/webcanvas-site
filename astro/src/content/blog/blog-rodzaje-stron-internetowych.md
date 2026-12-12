@@ -80,7 +80,7 @@
  </p>
  <h3>Dla kogo</h3>
  <p>
- Strona wizytówka sprawdza się przede wszystkim dla lokalnych firm usługowych, które nie sprzedają online i których klientom wystarczy potwierdzenie, że firma istnieje, czym się zajmuje i jak ją znaleźć. Hydraulicy, elektrycy, kosmetyczki, fotografowie, prawnicy prowadzący jednoosobową kancelarię, lokalni rzemieślnicy. Dla tych branż strona wizytówka jest często w pełni wystarczająca. Co powinna zawierać, opisuję w przewodniku <a href="/blog-strona-internetowa-dla-malej-firmy.html">strona internetowa dla małej firmy</a>.
+ Strona wizytówka sprawdza się przede wszystkim dla lokalnych firm usługowych, które nie sprzedają online i których klientom wystarczy potwierdzenie, że firma istnieje, czym się zajmuje i jak ją znaleźć. Hydraulicy, elektrycy, kosmetyczki, fotografowie, prawnicy prowadzący jednoosobową kancelarię, lokalni rzemieślnicy. Dla tych branż strona wizytówka jest często w pełni wystarczająca. Ile kosztuje i co musi zawierać, opisuję w artykule <a href="/blog-strona-wizytowka-cena.html">strona wizytówka: cena i zawartość</a>. Co powinna zawierać, opisuję w przewodniku <a href="/blog-strona-internetowa-dla-malej-firmy.html">strona internetowa dla małej firmy</a>.
  </p>
  <h3>Kiedy warto rozważyć coś więcej</h3>
  <p>

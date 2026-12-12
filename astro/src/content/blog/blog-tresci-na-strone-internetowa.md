@@ -1,10 +1,10 @@
 ---
 {
-  "title": "Treści na stronę internetową: jak pisać teksty dla klientów | WebCanvas",
-  "description": "Dobre treści na stronę internetową to podstawa skutecznej witryny. Dowiedz się, jak pisać teksty na stronę firmową, żeby trafiały do klientów i wspierały pozycjonowanie.",
-  "ogTitle": "Treści na stronę internetową - jak pisać teksty, które przyciągają klientów",
+  "title": "Teksty na stronę internetową: jak je pisać, z przykładami | WebCanvas",
+  "description": "Jak pisać teksty na stronę internetową firmy: stronę główną, podstrony usług, „O firmie” i wezwania do kontaktu. Przykłady przed i po oraz zasady SEO.",
+  "ogTitle": "Teksty na stronę internetową: jak je pisać, z przykładami",
   "ogImage": "/img/og-image.png",
-  "h1": "Treści na stronę internetową: jak pisać teksty, które przyciągają klientów",
+  "h1": "Teksty na stronę internetową: jak pisać treści, które przyciągają klientów",
   "lead": [
     "\n Piękny design strony to połowa sukcesu. Druga połowa to treści, które przekonują odwiedzających do działania. Wiele firm zleca projekt graficzny, wstawia zdjęcia stockowe i zapomina o tym, co na stronie jest napisane. A to właśnie tekst decyduje o tym, czy klient zostanie, zrozumie ofertę i w końcu się odezwie. W tym artykule pokazuję, jak pisać treści na stronę firmową, żeby były zrozumiałe, wiarygodne i widoczne w Google.\n "
   ],
@@ -12,8 +12,8 @@
   "dateText": "20 września 2026",
   "readTime": "8 min",
   "datePublished": "2026-09-20",
-  "dateModified": "",
-  "crumb": "Treści na stronę internetową",
+  "dateModified": "2026-12-12",
+  "crumb": "Teksty na stronę internetową",
   "excerpt": "Piękny design to połowa sukcesu. Dowiedz się, jak pisać treści na stronę firmową, żeby były zrozumiałe, wiarygodne i widoczne w Google.",
   "ctaHeading": "Treści na Twojej stronie mogą więcej.",
   "schema": [
@@ -21,7 +21,7 @@
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       "headline": "Treści na stronę internetową - jak pisać teksty, które przyciągają klientów",
-      "description": "Dobre treści na stronę internetową to podstawa skutecznej witryny. Dowiedz się, jak pisać teksty na stronę firmową, żeby trafiały do klientów i wspierały pozycjonowanie.",
+      "description": "Jak pisać teksty na stronę internetową firmy: stronę główną, podstrony usług, „O firmie” i wezwania do kontaktu. Przykłady przed i po oraz zasady SEO.",
       "image": "https://web-canvas.pl/img/og-image.png",
       "author": {
         "@type": "Person",
@@ -120,7 +120,7 @@
  <a href="/#kontakt">
  Skontaktuj się ze mną
  </a>
- <h2>Jak pisać treści przyjazne dla SEO</h2>
+ <h2>Jak pisać teksty na stronę www przyjazne dla SEO</h2>
  <p>
  Pisanie pod SEO nie oznacza upychania słów kluczowych w każdym zdaniu. Tak wyglądało pozycjonowanie piętnaście lat temu i dziś takie podejście przynosi więcej szkody niż pożytku. Współczesne algorytmy Google rozumieją kontekst, synonimy i intencję użytkownika. Liczy się to, żeby treść naturalnie odpowiadała na pytanie, które ktoś wpisał w wyszukiwarkę.
  </p>
@@ -162,9 +162,44 @@
  <p>
  CTA powinno pojawiać się w kilku miejscach na stronie: na górze, w środku treści i na końcu. Nie każdy odwiedzający dotrze do końca strony, więc warto dać mu szansę na kontakt na każdym etapie.
  </p>
+ <h2>Przykłady tekstów na stronę firmową: przed i po</h2>
+ <p>
+ Najłatwiej zobaczyć różnicę na konkretnych zdaniach. Poniżej cztery fragmenty ze strony wymyślonej firmy remontowej z Konina: najpierw wersja, którą spotykam na wielu stronach, potem poprawiona.
+ </p>
+ <h3>Nagłówek na stronie głównej</h3>
+ <ul>
+ <li><strong>Przed:</strong> „Profesjonalizm, jakość, zaufanie”.</li>
+ <li><strong>Po:</strong> „Remonty mieszkań w Koninie pod klucz. Termin i cena ustalone przed startem”.</li>
+ </ul>
+ <p>Druga wersja mówi, co firma robi, gdzie i czym się wyróżnia. Zawiera też frazę, którą klient wpisuje w Google.</p>
+ <h3>Opis usługi</h3>
+ <ul>
+ <li><strong>Przed:</strong> „Oferujemy kompleksowe usługi remontowe na najwyższym poziomie”.</li>
+ <li><strong>Po:</strong> „Remont łazienki zajmuje nam zwykle 10–14 dni roboczych. Przed startem dostajesz kosztorys z podziałem na materiały i robociznę, a codziennie po pracy sprzątamy”.</li>
+ </ul>
+ <p>Konkrety (czas, kosztorys, sprzątanie) odpowiadają na obawy, które klient ma, zanim zadzwoni.</p>
+ <h3>Sekcja „O firmie”</h3>
+ <ul>
+ <li><strong>Przed:</strong> „Jesteśmy dynamicznie rozwijającą się firmą z wieloletnim doświadczeniem”.</li>
+ <li><strong>Po:</strong> „Firmę prowadzę od 2012 roku. Pracujemy w czwórkę, a na każdej budowie jestem osobiście przynajmniej raz dziennie”.</li>
+ </ul>
+ <p>Liczby i imię właściciela budują zaufanie lepiej niż przymiotniki.</p>
+ <h3>Wezwanie do kontaktu</h3>
+ <ul>
+ <li><strong>Przed:</strong> „Zapraszamy do kontaktu”.</li>
+ <li><strong>Po:</strong> „Wyślij zdjęcie pomieszczenia, a w ciągu 2 dni odezwę się z orientacyjną wyceną”.</li>
+ </ul>
+ <p>Klient wie, co ma zrobić i co dostanie w zamian. To zmniejsza opór przed pierwszym kontaktem.</p>
+ <h2>Ile tekstu potrzebuje strona firmowa</h2>
+ <p>
+ Nie ma jednej liczby, ale z mojego doświadczenia wynikają rozsądne widełki. Strona główna to zwykle 300–600 słów: kim jesteś, co robisz, dla kogo, dowody (opinie, realizacje) i kontakt. Podstrona usługi to 400–800 słów, bo musi odpowiedzieć na pytania o zakres, czas, cenę i przebieg współpracy. Strona „O firmie” wystarczy w 200–400 słowach.
+ </p>
+ <p>
+ Długość nie jest celem samym w sobie. Lepiej napisać 400 konkretnych słów niż 1 200 ogólników. Jeśli tekst odpowiada na wszystkie pytania, które klient zadaje przez telefon, ma odpowiednią długość.
+ </p>
  <h2>Najczęstsze błędy w treściach na stronach firmowych</h2>
  <p>
- Część błędów w treściach powtarza się na stronach firm z różnych branż. Pierwszy to kopiowanie tekstów z innych stron, zarówno od konkurencji, jak i z szablonów dostarczanych przez agencje, które nie personalizują treści. Google potrafi wykryć duplikaty i karze za nie obniżeniem pozycji. Ale nawet bez kary skopiowany tekst nie mówi nic o konkretnej firmie.
+ Część błędów w treściach powtarza się na stronach firm z różnych branż. Pierwszy to kopiowanie tekstów z innych stron, zarówno od konkurencji, jak i z szablonów dostarczanych przez agencje, które nie personalizują treści. Google rozpoznaje powielone teksty i zwykle pokazuje w wynikach tylko jedną wersję, najczęściej oryginał. A nawet gdyby było inaczej, skopiowany tekst nie mówi nic o konkretnej firmie.
  </p>
  <p>
  Drugi błąd to pisanie zbyt formalnym, korporacyjnym językiem. Małe i średnie firmy często próbują brzmieć „profesjonalnie", co w praktyce oznacza, że tekst jest sztywny, nienaturalny i trudny do przeczytania. Lepiej pisać tak, jak mówi się do klienta na spotkaniu: prosto, konkretnie i po ludzku.

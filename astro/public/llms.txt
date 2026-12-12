@@ -61,6 +61,7 @@ Ostatnia aktualizacja: 2026-11-28
 
 - [Blog WebCanvas](https://web-canvas.pl/blog.html): Artykuły o stronach internetowych, SEO i marketingu dla właścicieli lokalnych firm
 - [Ile kosztuje strona internetowa?](https://web-canvas.pl/blog-ile-kosztuje-strona-internetowa.html): Przewodnik po czynnikach wpływających na cenę projektu webowego
+- [Strona wizytówka: ile kosztuje i co powinna zawierać](https://web-canvas.pl/blog-strona-wizytowka-cena.html): Ceny wizytówki jednostronicowej i z podstronami, obowiązkowe elementy, kiedy wystarczy
 - [Pozycjonowanie lokalne dla małych firm](https://web-canvas.pl/blog-pozycjonowanie-lokalne-dla-malych-firm.html): Jak działa lokalne SEO i od czego zacząć
 - [Strona www czy Facebook?](https://web-canvas.pl/blog-strona-www-czy-facebook.html): Porównanie narzędzi dla lokalnej firmy w internecie
 - [Proces tworzenia strony internetowej](https://web-canvas.pl/blog-proces-tworzenia-strony-internetowej.html): Etapy współpracy od briefu do wdrożenia

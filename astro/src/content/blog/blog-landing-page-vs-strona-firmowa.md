@@ -3,7 +3,7 @@
   "title": "Landing page vs strona firmowa. Czym się różnią? | WebCanvas",
   "description": "Landing page i strona firmowa to dwa różne narzędzia z różnymi celami. Dowiedz się, czym się różnią, kiedy wybrać każde z nich i jak połączyć oba, żeby maksymalizować efekty.",
   "ogTitle": "Landing page vs strona firmowa | czym się różnią i kiedy wybrać?",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Landing page vs strona firmowa: czym się różnią i kiedy używać każdej z nich",
   "lead": [
     "\n To jedno z pytań, które pojawia się niemal w każdej rozmowie o nowej stronie internetowej.\n Landing page czy strona firmowa? Odpowiedź brzmi: to zależy. Ale nie od budżetu, tylko od celu.\n Poniżej wyjaśniam, czym różnią się oba rozwiązania i jak dobrać właściwe narzędzie do konkretnej sytuacji.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Landing page vs strona firmowa | czym się różnią i kiedy wybrać?",
       "description": "Landing page i strona firmowa to dwa różne narzędzia z różnymi celami. Dowiedz się, czym się różnią, kiedy wybrać każde z nich i jak połączyć oba, żeby maksymalizować efekty.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

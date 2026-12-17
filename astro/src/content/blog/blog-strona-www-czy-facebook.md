@@ -3,7 +3,7 @@
   "title": "Strona www czy Facebook? Co wybrać dla lokalnej firmy | WebCanvas",
   "description": "Profil na Facebooku czy własna strona internetowa? Sprawdź, co daje każde z tych narzędzi i dlaczego lokalna firma z Konina i okolic potrzebuje obu.",
   "ogTitle": "Strona www czy Facebook? Czego potrzebuje lokalna firma w internecie",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Strona www czy Facebook? Czego potrzebuje lokalna firma w internecie",
   "lead": [
     "\n Większość właścicieli lokalnych firm trafia w pewnym momencie na to samo pytanie: czy profil\n na Facebooku to wystarczająca obecność w internecie? Odpowiedź jest prosta, ale nieoczywista:\n nie, ale nie dlatego, że Facebook jest zły. Dlatego, że te dwa narzędzia robią zupełnie inne rzeczy.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Strona www czy Facebook? Czego potrzebuje lokalna firma w internecie",
       "description": "Profil na Facebooku czy własna strona internetowa? Sprawdź, co daje każde z tych narzędzi i dlaczego lokalna firma z Konina i okolic potrzebuje obu.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

@@ -34,7 +34,7 @@ const schema = [
     '@type': 'BlogPosting',
     headline: d.h1,
     description: d.description || d.excerpt || undefined,
-    image: `${company.url}${d.ogImage ?? '/img/og-image.png'}`,
+    image: `${company.url}${d.ogImage ?? '/img/og-webcanvas-2026.png'}`,
     inLanguage: 'pl-PL',
     author: { '@type': 'Person', name: company.person, url: `${company.url}/` },
     publisher: {
@@ -42,7 +42,7 @@ const schema = [
       '@id': `${company.url}/#business`,
       name: company.name,
       url: `${company.url}/`,
-      image: `${company.url}/img/og-image.png`,
+      image: `${company.url}/img/og-webcanvas-2026.png`,
       telephone: company.phoneHref.replace('tel:', ''),
       email: company.email,
       priceRange: 'od 1500 PLN',

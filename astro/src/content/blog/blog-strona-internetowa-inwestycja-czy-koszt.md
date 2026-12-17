@@ -3,7 +3,7 @@
   "title": "Czy warto mieć stronę internetową? Zwrot z inwestycji | WebCanvas",
   "description": "Czy warto inwestować w stronę internetową? Sprawdź, jak strona www zwraca się dla małej firmy z Konina i okolic — konkretne przykłady ROI i realne liczby.",
   "ogTitle": "Czy warto mieć stronę internetową? Zwrot z inwestycji w praktyce",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Strona internetowa dla firmy: inwestycja czy koszt?",
   "lead": [
     "\n Wydajesz pieniądze na wizytówki, baner nad wejściem do firmy, może na reklamę w lokalnej\n gazecie. A potem zastanawiasz się, czy strona internetowa to kolejny wydatek, na który\n Cię nie stać. Czas zmienić perspektywę. Dobrze zrobiona strona to jedyne narzędzie\n marketingowe, które pracuje na Twój biznes całą dobę bez przerwy.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Czy warto mieć stronę internetową? Zwrot z inwestycji w praktyce",
       "description": "Czy warto inwestować w stronę internetową? Sprawdź, jak strona www zwraca się dla małej firmy z Konina i okolic — konkretne przykłady ROI i realne liczby.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

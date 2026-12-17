@@ -3,7 +3,7 @@
   "title": "Firma w kilku miastach: klienci z Konina, Turku, Koła i Słupcy | WebCanvas",
   "description": "Jak firma z Konina może zdobywać klientów w Turku, Kole i Słupcy. Obszar obsługi w wizytówce Google, podstrony dla miast, opinie i reklamy lokalne bez ryzyka kar od Google.",
   "ogTitle": "Firma działająca w kilku miastach: jak zdobywać klientów z Konina, Turku, Koła i Słupcy",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Firma działająca w kilku miastach: jak zdobywać klientów z Konina, Turku, Koła i Słupcy",
   "lead": [
     "\n Masz siedzibę w Koninie, ale jeździsz do klientów w Turku, Kole, Słupcy i okolicznych gminach? To bardzo częsta sytuacja w Wielkopolsce wschodniej. Problem w tym, że Google zwykle pokazuje Cię tylko w mieście, w którym masz adres. W tym artykule wyjaśniam, jak zbudować widoczność w każdym mieście, w którym naprawdę pracujesz, i nie wpaść przy tym w pułapki, za które Google karze.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Firma działająca w kilku miastach: jak zdobywać klientów z Konina, Turku, Koła i Słupcy",
       "description": "Jak firma z Konina może zdobywać klientów w Turku, Kole i Słupcy. Obszar obsługi w wizytówce Google, podstrony dla miast, opinie i reklamy lokalne bez ryzyka kar od Google.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

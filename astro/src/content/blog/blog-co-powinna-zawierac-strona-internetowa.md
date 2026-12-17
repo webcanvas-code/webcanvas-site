@@ -3,7 +3,7 @@
   "title": "Co powinna zawierać strona internetowa firmy? | WebCanvas",
   "description": "Co musi być na stronie firmowej, żeby przyciągała klientów? Sprawdź kompletną listę elementów skutecznej strony internetowej dla małej i średniej firmy.",
   "ogTitle": "Co powinna zawierać strona internetowa firmy?",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Co powinna zawierać strona internetowa firmy?",
   "lead": [
     "\n Wiele firm ma stronę internetową, ale niewielu właścicieli wie, co ta strona powinna robić.\n Lista funkcji to jedno. Lista elementów, które realnie przekonują klientów do kontaktu,\n to zupełnie co innego. Poniżej opisuję, co powinno znaleźć się na stronie firmowej\n i dlaczego każdy z tych elementów ma znaczenie.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Co powinna zawierać strona internetowa firmy?",
       "description": "Co musi być na stronie firmowej, żeby przyciągała klientów? Sprawdź kompletną listę elementów skutecznej strony internetowej dla małej i średniej firmy.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

@@ -3,7 +3,7 @@
   "title": "Jak wygląda proces tworzenia strony internetowej? | WebCanvas",
   "description": "Od pierwszej rozmowy do wdrożenia. Co dzieje się na każdym etapie współpracy przy tworzeniu strony internetowej i czego się spodziewać.",
   "ogTitle": "Jak wygląda proces zamawiania strony internetowej krok po kroku",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Jak wygląda proces zamawiania strony internetowej krok po kroku",
   "lead": [
     "\n Jeśli nigdy wcześniej nie zamawiałeś strony internetowej, największą niewiadomą bywa sam\n proces: ile razy trzeba się spotkać, co się dzieje „w tle\" i na czym właściwie polega\n Twoja rola. Rozkładam to na konkretne etapy.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Jak wygląda proces zamawiania strony internetowej krok po kroku",
       "description": "Od pierwszej rozmowy do wdrożenia. Co dzieje się na każdym etapie współpracy przy tworzeniu strony internetowej.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

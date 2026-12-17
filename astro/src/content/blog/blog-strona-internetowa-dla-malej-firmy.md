@@ -3,7 +3,7 @@
   "title": "Strona internetowa dla małej firmy. Przewodnik od A do Z | WebCanvas",
   "description": "Czy mała firma potrzebuje strony internetowej? Dowiedz się, ile kosztuje, co powinna zawierać i jak wybrać wykonawcę. Praktyczny przewodnik dla właścicieli małych firm.",
   "ogTitle": "Strona internetowa dla małej firmy. Przewodnik od A do Z",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Strona internetowa dla małej firmy. Od czego zacząć?",
   "lead": [
     "\n Wielu właścicieli małych firm odkłada decyzję o stronie internetowej, bo nie wie, ile to kosztuje,\n jak to działa i czy w ogóle ma sens. Poniżej odpowiadam na każde z tych pytań i pokazuję,\n od czego zacząć, żeby strona rzeczywiście przynosiła klientów, a nie tylko zajmowała miejsce w internecie.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Strona internetowa dla małej firmy. Przewodnik od A do Z",
       "description": "Czy mała firma potrzebuje strony internetowej? Dowiedz się, ile kosztuje, co powinna zawierać i jak wybrać wykonawcę. Praktyczny przewodnik dla właścicieli małych firm.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

@@ -3,7 +3,7 @@
   "title": "Najczęstsze błędy przy tworzeniu strony internetowej - jak ich uniknąć | WebCanvas",
   "description": "Poznaj najczęstsze błędy przy tworzeniu strony internetowej i dowiedz się, jak ich uniknąć, żeby nie tracić pieniędzy i klientów od samego początku.",
   "ogTitle": "Najczęstsze błędy przy tworzeniu strony internetowej - jak ich uniknąć",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Najczęstsze błędy przy tworzeniu strony internetowej i jak ich uniknąć",
   "lead": [
     "\n Większość firm popełnia te same błędy przy tworzeniu strony internetowej. Część z nich widać gołym okiem od razu po uruchomieniu, inne ujawniają się dopiero po kilku miesiącach, kiedy strona nie przynosi zapytań ani ruchu z Google. Dobra wiadomość jest taka, że znając te błędy z wyprzedzeniem, można ich uniknąć i oszczędzić czas, pieniądze i frustrację.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Najczęstsze błędy przy tworzeniu strony internetowej - jak ich uniknąć",
       "description": "Poznaj najczęstsze błędy przy tworzeniu strony internetowej i dowiedz się, jak ich uniknąć, żeby nie tracić pieniędzy i klientów od samego początku.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

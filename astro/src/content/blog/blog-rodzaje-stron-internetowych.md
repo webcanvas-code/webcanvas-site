@@ -3,7 +3,7 @@
   "title": "Rodzaje stron internetowych — która sprawdzi się dla Twojej firmy? | WebCanvas",
   "description": "Wizytówka, landing page, sklep internetowy, a może rozbudowana strona firmowa? Sprawdź, jakie są rodzaje stron internetowych i która opcja najlepiej pasuje do Twojej działalności.",
   "ogTitle": "Rodzaje stron internetowych — która sprawdzi się dla Twojej firmy?",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Rodzaje stron internetowych — która sprawdzi się dla Twojej firmy?",
   "lead": [
     "\n Strona wizytówka, landing page, rozbudowany serwis firmowy, sklep internetowy. Każdy z tych typów stron służy czemuś innemu i sprawdza się w innych sytuacjach. Zanim zdecydujesz, co chcesz zamówić, warto zrozumieć różnice, bo wybór nieodpowiedniego rodzaju strony to jeden z najczęstszych błędów popełnianych przez właścicieli firm przy pierwszej inwestycji w obecność w sieci.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Rodzaje stron internetowych — która sprawdzi się dla Twojej firmy?",
       "description": "Wizytówka, landing page, sklep internetowy, a może rozbudowana strona firmowa? Sprawdź, jakie są rodzaje stron internetowych i która opcja najlepiej pasuje do Twojej działalności.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

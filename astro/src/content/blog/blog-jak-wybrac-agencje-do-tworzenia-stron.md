@@ -3,7 +3,7 @@
   "title": "Jak wybrać agencję do tworzenia stron www? | WebCanvas",
   "description": "Na co zwrócić uwagę przy wyborze agencji webowej? Sprawdź listę pytań, czerwone flagi i kryteria, które odróżniają dobrą agencję od średniej.",
   "ogTitle": "Jak wybrać agencję do tworzenia stron internetowych?",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Jak wybrać agencję do tworzenia stron internetowych?",
   "lead": [
     "\n Ofert jest mnóstwo. Ceny wahają się od kilkuset do kilkudziesięciu tysięcy złotych.\n Każda firma twierdzi, że robi \"nowoczesne i profesjonalne strony\". Jak to rozróżnić\n zanim podpiszesz umowę i zapłacisz zaliczkę? Poniżej zebrałem kryteria, które\n naprawdę mają znaczenie.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Jak wybrać agencję do tworzenia stron internetowych?",
       "description": "Na co zwrócić uwagę przy wyborze agencji webowej? Sprawdź listę pytań, czerwone flagi i kryteria, które odróżniają dobrą agencję od średniej.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

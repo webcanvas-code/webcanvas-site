@@ -3,7 +3,7 @@
   "title": "Jak przygotować się do tworzenia strony internetowej? | WebCanvas",
   "description": "Co przygotować przed rozmową z agencją internetową? Brief, materiały, treści, logo, zdjęcia. Praktyczna lista kontrolna dla właścicieli firm, które chcą sprawnie zlecić projekt strony.",
   "ogTitle": "Jak przygotować się do tworzenia strony internetowej? Co zebrać przed rozmową z agencją",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Jak przygotować się do tworzenia strony internetowej? Co zebrać przed rozmową z agencją",
   "lead": [
     "\n Projekty stron internetowych opóźniają się najczęściej nie z winy agencji, ale\n dlatego że klient nie wie, czego chce albo nie ma przygotowanych materiałów.\n Dobra współpraca zaczyna się jeszcze przed pierwszą rozmową. Poniżej znajdziesz\n konkretną listę tego, co warto mieć gotowe, żeby projekt ruszył sprawnie i zakończył się\n stroną, z której będziesz zadowolony za rok, a nie za tydzień.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Jak przygotować się do tworzenia strony internetowej? Co zebrać przed rozmową z agencją",
       "description": "Co przygotować przed rozmową z agencją internetową? Brief, materiały, treści, logo, zdjęcia. Praktyczna lista kontrolna dla właścicieli firm, które chcą sprawnie zlecić projekt strony.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

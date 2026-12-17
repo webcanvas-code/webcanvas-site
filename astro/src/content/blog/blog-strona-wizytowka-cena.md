@@ -3,7 +3,7 @@
   "title": "Strona wizytówka: ile kosztuje i co powinna zawierać | WebCanvas",
   "description": "Ile kosztuje strona wizytówka dla firmy, co musi się na niej znaleźć i kiedy wystarczy, a kiedy lepsza będzie strona z podstronami usług. Konkretne ceny i przykłady.",
   "ogTitle": "Strona wizytówka: ile kosztuje i co powinna zawierać",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Strona wizytówka dla firmy: ile kosztuje i co powinna zawierać",
   "lead": [
     "Strona wizytówka to najprostszy sposób, żeby firma była w internecie: jedna lub kilka podstron z ofertą, opiniami i kontaktem. W tym artykule piszę, ile realnie kosztuje, co musi się na niej znaleźć, żeby klienci dzwonili, i kiedy warto od razu zrobić coś więcej."

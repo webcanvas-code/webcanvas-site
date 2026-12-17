@@ -3,7 +3,7 @@
   "title": "Google Moja Firma: jak uzupełnić wizytówkę krok po kroku | WebCanvas",
   "description": "Jak poprawnie uzupełnić wizytówkę Google Moja Firma, żeby pojawiać się wyżej w lokalnych wynikach wyszukiwania. Praktyczny poradnik dla właścicieli firm.",
   "ogTitle": "Google Moja Firma: jak uzupełnić wizytówkę krok po kroku",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Google Moja Firma: jak uzupełnić wizytówkę krok po kroku",
   "lead": [
     "\n Wizytówka Google to często pierwszy kontakt potencjalnego klienta z Twoją firmą.\n Pojawia się zanim wejdzie na stronę, zanim zobaczy ofertę i zanim zdecyduje, czy\n w ogóle zadzwoni. Poniżej pokazuję, jak ją uzupełnić tak, żeby pracowała na Twoją\n korzyść każdego dnia.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Google Moja Firma: jak uzupełnić wizytówkę krok po kroku",
       "description": "Jak poprawnie uzupełnić wizytówkę Google Moja Firma, żeby pojawiać się wyżej w lokalnych wynikach wyszukiwania. Praktyczny poradnik dla właścicieli firm.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

@@ -3,7 +3,7 @@
   "title": "Teksty na stronę internetową: jak je pisać, z przykładami | WebCanvas",
   "description": "Jak pisać teksty na stronę internetową firmy: stronę główną, podstrony usług, „O firmie” i wezwania do kontaktu. Przykłady przed i po oraz zasady SEO.",
   "ogTitle": "Teksty na stronę internetową: jak je pisać, z przykładami",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Teksty na stronę internetową: jak pisać treści, które przyciągają klientów",
   "lead": [
     "\n Piękny design strony to połowa sukcesu. Druga połowa to treści, które przekonują odwiedzających do działania. Wiele firm zleca projekt graficzny, wstawia zdjęcia stockowe i zapomina o tym, co na stronie jest napisane. A to właśnie tekst decyduje o tym, czy klient zostanie, zrozumie ofertę i w końcu się odezwie. W tym artykule pokazuję, jak pisać treści na stronę firmową, żeby były zrozumiałe, wiarygodne i widoczne w Google.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Treści na stronę internetową - jak pisać teksty, które przyciągają klientów",
       "description": "Jak pisać teksty na stronę internetową firmy: stronę główną, podstrony usług, „O firmie” i wezwania do kontaktu. Przykłady przed i po oraz zasady SEO.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

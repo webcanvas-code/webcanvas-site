@@ -3,7 +3,7 @@
   "title": "Jak mierzyć skuteczność strony internetowej? | WebCanvas",
   "description": "Co śledzić w Google Analytics 4 i Google Search Console, jak ustawić konwersje i wyciągać wnioski z danych. Praktyczny przewodnik dla właścicieli firm.",
   "ogTitle": "Jak mierzyć skuteczność strony internetowej? Google Analytics i konwersje",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Jak mierzyć skuteczność strony internetowej? Google Analytics, konwersje i co tak naprawdę śledzić",
   "lead": [
     "\n Większość właścicieli firm wie, że ma stronę internetową. Niewielu wie, czy ta strona\n w ogóle działa. Ruch, czas na stronie, bounce rate, konwersje, te słowa pojawiają\n się w każdej rozmowie o analityce, ale co z nimi zrobić? Poniżej znajdziesz\n praktyczny przewodnik: co mierzyć, czym i jak wyciągać z tego wnioski.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Jak mierzyć skuteczność strony internetowej? Google Analytics, konwersje i co tak naprawdę śledzić",
       "description": "Co śledzić w Google Analytics 4 i Google Search Console, jak ustawić konwersje i wyciągać wnioski z danych. Praktyczny przewodnik dla właścicieli firm.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

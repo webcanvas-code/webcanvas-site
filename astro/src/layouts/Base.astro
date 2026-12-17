@@ -17,7 +17,7 @@ interface Props {
   ogType?: string;
 }
 
-const { title, description, path, ogTitle, ogImage = '/img/og-image.png', schema, robots, ogType = 'website' } = Astro.props;
+const { title, description, path, ogTitle, ogImage = '/img/og-webcanvas-2026.png', schema, robots, ogType = 'website' } = Astro.props;
 const canonical = new URL(path, company.url).href;
 const ogImageUrl = new URL(ogImage, company.url).href;
 const schemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];

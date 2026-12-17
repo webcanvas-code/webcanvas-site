@@ -3,7 +3,7 @@
   "title": "Pozycjonowanie lokalne dla małych firm | WebCanvas",
   "description": "Jak działa pozycjonowanie lokalne dla małej firmy, od czego zacząć i kiedy pojawiają się pierwsze efekty w wynikach Google. Praktyczny przewodnik.",
   "ogTitle": "Pozycjonowanie lokalne dla małych firm. Co to jest i kiedy widać efekty?",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Pozycjonowanie lokalne dla małych firm. Co to jest i kiedy widać efekty?",
   "lead": [
     "\n Kiedy potencjalny klient wpisuje w Google \"hydraulik Konin\" lub \"fryzjer Słupca\",\n lista wyników, którą widzi, nie jest przypadkowa. Decydują o niej konkretne czynniki,\n na które możesz wpływać już dziś. Poniżej tłumaczę, jak działa pozycjonowanie lokalne\n i od czego naprawdę warto zacząć.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Pozycjonowanie lokalne dla małych firm. Co to jest i kiedy widać efekty?",
       "description": "Jak działa pozycjonowanie lokalne dla małej firmy, od czego zacząć i kiedy pojawiają się pierwsze efekty w wynikach Google.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

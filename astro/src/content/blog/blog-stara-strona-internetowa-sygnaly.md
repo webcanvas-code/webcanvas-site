@@ -2,7 +2,7 @@
 {
   "title": "5 sygnałów, że strona internetowa wymaga przebudowy | WebCanvas",
   "description": "Strona działa, ale klienci z niej nie dzwonią? Pięć sygnałów, że strona internetowa wymaga przebudowy: telefon, szybkość, kontakt, wygląd i widoczność w Google.",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "5 sygnałów, że Twoja stara strona internetowa odstrasza klientów",
   "lead": [
     "\n Strona, która „technicznie działa\" i jeszcze się otwiera, wcale nie znaczy, że dobrze\n pracuje na Twoją firmę. Oto pięć sygnałów, które warto sprawdzić, zanim uznasz, że\n z Twoją stroną wszystko w porządku.\n "

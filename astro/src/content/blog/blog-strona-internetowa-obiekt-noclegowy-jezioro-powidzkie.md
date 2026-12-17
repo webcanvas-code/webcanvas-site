@@ -3,7 +3,7 @@
   "title": "Strona internetowa dla obiektu noclegowego nad Jeziorem Powidzkim | WebCanvas",
   "description": "Jak zrobić stronę dla agroturystyki, domków lub pensjonatu nad Jeziorem Powidzkim i w okolicach Słupcy, żeby zdobywać rezerwacje bezpośrednie bez prowizji portali.",
   "ogTitle": "Strona internetowa dla obiektu noclegowego nad Jeziorem Powidzkim",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Strona internetowa dla obiektu noclegowego nad Jeziorem Powidzkim",
   "lead": [
     "\n Okolice Powidza, Ostrowitego i Orchowa co sezon przyciągają turystów z Poznania, Łodzi i Warszawy. Większość obiektów polega na portalach rezerwacyjnych i oddaje im kilkanaście procent od każdej rezerwacji. Własna strona tego nie zastąpi w stu procentach, ale może przejąć sporą część gości.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Strona internetowa dla obiektu noclegowego nad Jeziorem Powidzkim",
       "description": "Jak zrobić stronę dla agroturystyki, domków lub pensjonatu nad Jeziorem Powidzkim i w okolicach Słupcy, żeby zdobywać rezerwacje bezpośrednie bez prowizji portali.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

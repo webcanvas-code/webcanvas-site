@@ -3,7 +3,7 @@
   "title": "Jak promować lokalną firmę w internecie: poradnik krok po kroku | WebCanvas",
   "description": "Poradnik promocji lokalnej firmy w internecie: wizytówka Google, opinie, social media, katalogi i reklamy. Kolejność działań na przykładach z Konina i okolic.",
   "ogTitle": "Jak promować lokalną firmę w internecie: poradnik krok po kroku",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Jak promować lokalną firmę w internecie: poradnik krok po kroku",
   "lead": [
     "\n Prowadzisz lokalną firmę i zastanawiasz się, jak dotrzeć do klientów przez internet? W tym poradniku pokazuję konkretny plan działania, na przykładach z Konina, Turku, Koła i Słupcy. Bez teorii, bez żargonu. Tylko sprawdzone kanały i metody, które realnie przynoszą zapytania od klientów z Twojej okolicy.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Jak promować lokalną firmę w internecie: poradnik krok po kroku",
       "description": "Poradnik promocji lokalnej firmy w internecie: wizytówka Google, opinie, social media, katalogi i reklamy. Kolejność działań na przykładach z Konina i okolic.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

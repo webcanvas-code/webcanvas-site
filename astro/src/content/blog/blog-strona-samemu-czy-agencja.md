@@ -3,7 +3,7 @@
   "title": "Strona internetowa samemu czy przez agencję? Kiedy Wix wystarczy | WebCanvas",
   "description": "Wix, WordPress czy agencja? Sprawdź, kiedy samodzielne tworzenie strony ma sens, a kiedy lepiej zlecić to profesjonalistom. Praktyczne kryteria wyboru.",
   "ogTitle": "Strona internetowa samemu czy przez agencję? Kiedy Wix wystarczy",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Strona internetowa samemu czy przez agencję? Kiedy Wix wystarczy, a kiedy potrzebujesz profesjonalisty",
   "lead": [
     "\n Wix, WordPress, Squarespace, Webflow, a może zlecenie agencji? Każda z tych opcji\n ma swoje miejsce. Problem zaczyna się wtedy, kiedy ktoś wybiera narzędzie niedopasowane\n do swoich realnych potrzeb i możliwości. Poniżej znajdziesz praktyczne kryteria,\n które pomogą podjąć decyzję bez żałowania jej po roku.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Strona internetowa samemu czy przez agencję? Kiedy Wix wystarczy, a kiedy potrzebujesz profesjonalisty",
       "description": "Wix, WordPress czy agencja? Sprawdź, kiedy samodzielne tworzenie strony ma sens, a kiedy lepiej zlecić to profesjonalistom. Praktyczne kryteria wyboru.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

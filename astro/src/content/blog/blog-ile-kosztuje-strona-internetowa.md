@@ -3,7 +3,7 @@
   "title": "Ile kosztuje strona internetowa? Realne ceny stron www w 2026 roku | WebCanvas",
   "description": "Ile kosztuje strona internetowa w 2026 roku? Sprawdź realne ceny stron www dla firm. Od prostej wizytówki po rozbudowany sklep internetowy. Konkretne kwoty i co na nie wpływa.",
   "ogTitle": "Ile kosztuje strona internetowa? Realne ceny stron www w 2026 roku",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Ile kosztuje strona internetowa? Realne ceny stron www w 2026 roku",
   "lead": [
     "\n „Ile kosztuje strona internetowa?\" to pytanie, które słyszę najczęściej. Odpowiedź brzmi: to zależy. Ale to nie znaczy, że nie da się podać konkretnych kwot. W tym artykule rozkładam na części składowe koszty tworzenia stron www, pokazuję realne widełki cenowe na 2026 rok i tłumaczę, co tak naprawdę wpływa na finalną cenę. Bez ogólników i bez zaniżonych stawek, które potem rosną na fakturze.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Ile kosztuje strona internetowa? Realne ceny stron www w 2026 roku",
       "description": "Ile kosztuje strona internetowa w 2026 roku? Sprawdź realne ceny stron www dla firm. Od prostej wizytówki po rozbudowany sklep internetowy. Konkretne kwoty i co na nie wpływa.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

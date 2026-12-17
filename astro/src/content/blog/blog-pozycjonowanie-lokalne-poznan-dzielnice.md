@@ -3,7 +3,7 @@
   "title": "Pozycjonowanie lokalne w Poznaniu: jak mała firma może wygrać z dużymi | WebCanvas",
   "description": "Jak mała firma z Poznania może być widoczna w Google mimo dużej konkurencji. Frazy z dzielnicą, gminy powiatu poznańskiego, wizytówka Google i treści lokalne.",
   "ogTitle": "Pozycjonowanie lokalne w Poznaniu: jak mała firma może wygrać z dużymi",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Pozycjonowanie lokalne w Poznaniu: jak mała firma może wygrać z dużymi",
   "lead": [
     "\n Firma usługowa z Poznania, która próbuje pozycjonować się na frazę „usługa + Poznań”, walczy z setkami konkurentów i dużymi budżetami. Jest prostsza droga: zacząć od obszaru, w którym naprawdę działasz, i wygrywać lokalnie, dzielnica po dzielnicy.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Pozycjonowanie lokalne w Poznaniu: jak mała firma może wygrać z dużymi",
       "description": "Jak mała firma z Poznania może być widoczna w Google mimo dużej konkurencji. Frazy z dzielnicą, gminy powiatu poznańskiego, wizytówka Google i treści lokalne.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

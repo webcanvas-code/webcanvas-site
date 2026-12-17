@@ -3,7 +3,7 @@
   "title": "Ile trwa stworzenie strony internetowej? Realny harmonogram projektu | WebCanvas",
   "description": "Ile czasu zajmuje zbudowanie strony internetowej? Sprawdź realistyczny harmonogram projektu: od briefu, przez projekt graficzny, po wdrożenie i testy.",
   "ogTitle": "Ile trwa stworzenie strony internetowej? Realny harmonogram projektu",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Ile trwa stworzenie strony internetowej? Realny harmonogram projektu",
   "lead": [
     "\n To jedno z najczęstszych pytań, które słyszę od klientów zaraz po rozmowie o cenie. I słusznie, bo czas realizacji bezpośrednio wpływa na planowanie. Jeśli otwierasz nowy punkt usługowy za sześć tygodni, potrzebujesz wiedzieć, czy strona internetowa zdąży. Krótka odpowiedź: to zależy. Długa odpowiedź jest poniżej.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Ile trwa stworzenie strony internetowej? Realny harmonogram projektu",
       "description": "Ile czasu zajmuje zbudowanie strony internetowej? Sprawdź realistyczny harmonogram projektu: od briefu, przez projekt graficzny, po wdrożenie i testy.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

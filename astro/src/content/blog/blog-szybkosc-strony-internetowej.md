@@ -3,7 +3,7 @@
   "title": "Szybkość strony internetowej: wpływ na SEO i klientów | WebCanvas",
   "description": "Wolna strona traci klientów i pozycje w Google. Sprawdź, jak czas ładowania strony wpływa na SEO, konwersje i sprzedaż oraz co możesz zrobić, żeby przyspieszyć swoją stronę.",
   "ogTitle": "Dlaczego szybkość strony internetowej ma znaczenie? Wpływ na SEO i pozyskiwanie klientów",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Dlaczego szybkość strony internetowej ma znaczenie? Wpływ na SEO i pozyskiwanie klientów",
   "lead": [
     "\n Użytkownicy rezygnują ze strony, która ładuje się zbyt długo. Google obniża\n pozycje stron, które działają wolno. Jeśli Twoja strona potrzebuje więcej niż\n kilku sekund, żeby się wyświetlić, tracisz potencjalnych klientów, zanim\n zdążą przeczytać choćby jedno zdanie. Oto co warto wiedzieć o szybkości strony\n i co możesz z tym zrobić.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Dlaczego szybkość strony internetowej ma znaczenie? Wpływ na SEO i pozyskiwanie klientów",
       "description": "Wolna strona traci klientów i pozycje w Google. Sprawdź, jak czas ładowania strony wpływa na SEO, konwersje i sprzedaż oraz co możesz zrobić, żeby przyspieszyć swoją stronę.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

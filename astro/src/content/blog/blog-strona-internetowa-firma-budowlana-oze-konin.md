@@ -3,7 +3,7 @@
   "title": "Strona internetowa dla firmy budowlanej i OZE z Konina, Turku i Koła | WebCanvas",
   "description": "Jak zaprojektować stronę dla firmy budowlanej, fotowoltaicznej lub montującej pompy ciepła z Konina, Turku i Koła, żeby dawała zapytania z okolicy. Praktyczny poradnik.",
   "ogTitle": "Strona internetowa dla firmy budowlanej i OZE z Konina, Turku i Koła",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Strona internetowa dla firmy budowlanej i OZE z Konina, Turku i Koła",
   "lead": [
     "\n Po zakończeniu wydobycia węgla wokół Konina i Turku powstało mnóstwo firm budowlanych, instalacyjnych i OZE. Konkurencja rośnie, a klienci przed telefonem prawie zawsze sprawdzają firmę w Google. Pokazuję, jak zbudować stronę, która w tej branży naprawdę przynosi zapytania.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Strona internetowa dla firmy budowlanej i OZE z Konina, Turku i Koła",
       "description": "Jak zaprojektować stronę dla firmy budowlanej, fotowoltaicznej lub montującej pompy ciepła z Konina, Turku i Koła, żeby dawała zapytania z okolicy. Praktyczny poradnik.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

@@ -3,7 +3,7 @@
   "title": "Responsywna strona internetowa - co to jest i dlaczego ważna dla firmy | WebCanvas",
   "description": "Responsywna strona internetowa poprawnie wyświetla się na każdym urządzeniu. Sprawdź, dlaczego to standard, który bezpośrednio wpływa na SEO i konwersję.",
   "ogTitle": "Responsywna strona internetowa - co to jest i dlaczego ważna dla firmy",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Responsywna strona internetowa: co to jest i dlaczego każda firma jej potrzebuje",
   "lead": [
     "\n Ponad połowa ruchu w internecie pochodzi dziś ze smartfonów. Jeśli Twoja strona wygląda dobrze tylko na komputerze, tracisz połowę potencjalnych klientów już w pierwszych sekundach. Responsywna strona internetowa to nie luksus ani opcjonalny dodatek. To podstawa, bez której trudno mówić o skutecznej obecności w sieci.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Responsywna strona internetowa - co to jest i dlaczego ważna dla firmy",
       "description": "Responsywna strona internetowa poprawnie wyświetla się na każdym urządzeniu. Sprawdź, dlaczego to standard, który bezpośrednio wpływa na SEO i konwersję.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

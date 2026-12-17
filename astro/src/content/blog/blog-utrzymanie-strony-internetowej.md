@@ -3,7 +3,7 @@
   "title": "Utrzymanie strony internetowej - jak dbać o stronę po uruchomieniu | WebCanvas",
   "description": "Uruchomienie strony to dopiero początek. Dowiedz się, jak dbać o stronę internetową, żeby działała bezpiecznie, szybko i przynosiła efekty przez lata.",
   "ogTitle": "Utrzymanie strony internetowej - jak dbać o stronę po uruchomieniu",
-  "ogImage": "/img/og-image.png",
+  "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Utrzymanie strony internetowej: jak dbać o stronę po jej uruchomieniu",
   "lead": [
     "\n Wiele firm traktuje stronę internetową jak jednorazową inwestycję: zleca projekt, odbiera gotowy produkt i zapomina o nim na lata. To błąd, który ma realne konsekwencje: strona zaczyna tracić pozycje w Google, staje się wolniejsza, przestaje wyglądać aktualnie i w końcu przestaje działać tak, jak powinna. Regularna opieka nad stroną to nie fanaberia, ale konieczność, jeśli ma ona przynosić efekty przez więcej niż rok.\n "
@@ -22,7 +22,7 @@
       "@type": "BlogPosting",
       "headline": "Utrzymanie strony internetowej - jak dbać o stronę po uruchomieniu",
       "description": "Uruchomienie strony to dopiero początek. Dowiedz się, jak dbać o stronę internetową, żeby działała bezpiecznie, szybko i przynosiła efekty przez lata.",
-      "image": "https://web-canvas.pl/img/og-image.png",
+      "image": "https://web-canvas.pl/img/og-webcanvas-2026.png",
       "author": {
         "@type": "Person",
         "name": "Adam, WebCanvas"

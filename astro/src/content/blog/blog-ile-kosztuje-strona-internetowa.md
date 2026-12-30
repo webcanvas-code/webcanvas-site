@@ -12,7 +12,7 @@
   "dateText": "18 października 2026",
   "readTime": "8 min",
   "datePublished": "2026-10-18",
-  "dateModified": "2026-11-23",
+  "dateModified": "2026-12-30",
   "crumb": "Ile kosztuje strona internetowa",
   "excerpt": "Co realnie wpływa na cenę i dlaczego nie da się podać jednej kwoty bez rozmowy o zakresie projektu.",
   "ctaHeading": "Poznaj koszt strony dla Twojej firmy.",
@@ -33,7 +33,7 @@
         "url": "https://web-canvas.pl/"
       },
       "datePublished": "2026-10-18",
-      "dateModified": "2026-11-23",
+      "dateModified": "2026-12-30",
       "mainEntityOfPage": "https://web-canvas.pl/blog-ile-kosztuje-strona-internetowa.html"
     },
     {
@@ -72,12 +72,12 @@
  Strona wizytówkowa na trzy podstrony to zupełnie inny projekt niż rozbudowany serwis firmowy z blogiem, formularzami, integracjami i systemem zarządzania treścią. Każdy z tych projektów wymaga innej ilości pracy, innego poziomu planowania i innych kompetencji. Dlatego zanim zaczniesz porównywać oferty, musisz wiedzieć, czego potrzebujesz. O tym, jak to ustalić, piszę w artykule o
  <a href="/blog-jak-przygotowac-sie-do-tworzenia-strony.html">przygotowaniu do tworzenia strony</a>.
  </p>
- <h2>Strona wizytówkowa: od 3 000 do 5 000 zł</h2>
+ <h2>Strona wizytówkowa: od 1 500 do 5 000 zł</h2>
  <p>
  Strona wizytówkowa to najprostszy typ witryny firmowej. Składa się zazwyczaj z jednej do pięciu podstron: strona główna, oferta, o nas, kontakt. Jej zadanie jest proste: powiedzieć, czym zajmuje się firma, jak się z nią skontaktować i zbudować pierwsze zaufanie.
  </p>
  <p>
- W tej cenie dostajesz gotowy projekt graficzny (często oparty na sprawdzonym szablonie, dostosowanym do Twojej branży), wersję mobilną, formularz kontaktowy i podstawową optymalizację SEO. To dobre rozwiązanie dla firm usługowych, rzemieślników, jednoosobowych działalności, które potrzebują profesjonalnej obecności w internecie, ale nie planują rozbudowanego serwisu. Więcej o samej wizytówce, z moimi cenami, piszę w artykule <a href="/blog-strona-wizytowka-cena.html">strona wizytówka: ile kosztuje i co powinna zawierać</a>.
+ W tej cenie dostajesz projekt graficzny dopasowany do Twojej branży, wersję mobilną, formularz kontaktowy i podstawową optymalizację SEO. To dobre rozwiązanie dla firm usługowych, rzemieślników, jednoosobowych działalności, które potrzebują profesjonalnej obecności w internecie, ale nie planują rozbudowanego serwisu. Więcej o samej wizytówce, z moimi cenami, piszę w artykule <a href="/blog-strona-wizytowka-cena.html">strona wizytówka: ile kosztuje i co powinna zawierać</a>.
  </p>
  <p>
  Strona wizytówkowa nie oznacza jednak strony niskiej jakości. Dobrze zaprojektowana wizytówka z przemyślanymi treściami może skutecznie przyciągać klientów z Google, zwłaszcza w połączeniu z dobrze uzupełnioną
@@ -193,7 +193,7 @@
  Poniżej zestawienie orientacyjnych cen, które odzwierciedlają realia polskiego rynku w 2026 roku. Kwoty dotyczą profesjonalnego wykonania, z indywidualnym podejściem do projektu.
  </p>
  <ul>
- <li><strong>Strona wizytówkowa (1 do 5 podstron):</strong> od 3 000 do 5 000 zł</li>
+ <li><strong>Strona wizytówkowa (1 do 5 podstron):</strong> od 1 500 do 5 000 zł</li>
  <li><strong>Rozbudowana strona firmowa (5 do 20 podstron, blog, CMS):</strong> od 5 000 do 15 000 zł</li>
  <li><strong>Sklep internetowy (WooCommerce, Shopify):</strong> od 8 000 do 30 000 zł</li>
  <li><strong>Dedykowany serwis lub aplikacja webowa:</strong> od 20 000 zł w górę</li>

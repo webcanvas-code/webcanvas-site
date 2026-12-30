@@ -1,18 +1,18 @@
 ---
 {
-  "title": "Strona wizytówka: ile kosztuje i co powinna zawierać | WebCanvas",
-  "description": "Ile kosztuje strona wizytówka dla firmy, co musi się na niej znaleźć i kiedy wystarczy, a kiedy lepsza będzie strona z podstronami usług. Konkretne ceny i przykłady.",
-  "ogTitle": "Strona wizytówka: ile kosztuje i co powinna zawierać",
+  "title": "Strona wizytówka: cena od 1 500 zł i co powinna zawierać",
+  "description": "Strona wizytówka dla firmy kosztuje u mnie od 1 500 zł netto, z podstronami od 2 500 zł. Zobacz, co wpływa na cenę i co musi się na niej znaleźć.",
+  "ogTitle": "Strona wizytówka: cena i co powinna zawierać",
   "ogImage": "/img/og-webcanvas-2026.png",
   "h1": "Strona wizytówka dla firmy: ile kosztuje i co powinna zawierać",
   "lead": [
-    "Strona wizytówka to najprostszy sposób, żeby firma była w internecie: jedna lub kilka podstron z ofertą, opiniami i kontaktem. W tym artykule piszę, ile realnie kosztuje, co musi się na niej znaleźć, żeby klienci dzwonili, i kiedy warto od razu zrobić coś więcej."
+    "Strona wizytówka dla firmy kosztuje u mnie od 1 500 zł netto, a w wersji z kilkoma podstronami od 2 500 zł netto. To najprostszy sposób, żeby firma była w internecie: jedna lub kilka podstron z ofertą, opiniami i kontaktem. W tym artykule piszę, ile realnie kosztuje, co musi się na niej znaleźć, żeby klienci dzwonili, i kiedy warto od razu zrobić coś więcej."
   ],
   "category": "Poradnik",
   "dateText": "12 grudnia 2026",
   "readTime": "7 min",
   "datePublished": "2026-12-12",
-  "dateModified": "",
+  "dateModified": "2026-12-30",
   "crumb": "Strona wizytówka: cena",
   "excerpt": "Ile kosztuje strona wizytówka, co musi na niej być i kiedy wystarczy dla Twojej firmy.",
   "ctaHeading": "Sprawdź, ile kosztowałaby Twoja wizytówka.",
@@ -53,6 +53,16 @@
  <p>
  Ceny na rynku są bardzo rozstrzelone, bo pod nazwą „wizytówka” kryją się zupełnie różne rzeczy: od szablonu w kreatorze po projekt robiony od zera. Żeby łatwiej było porównać oferty, rozbijam to na trzy warianty.
  </p>
+ <table>
+ <thead>
+ <tr><th>Wariant</th><th>Cena</th><th>Czas realizacji</th><th>Dla kogo</th></tr>
+ </thead>
+ <tbody>
+ <tr><td>Kreator stron</td><td>kilkadziesiąt zł miesięcznie</td><td>zależy od Twojego czasu</td><td>na start, gdy chcesz zrobić stronę samodzielnie</td></tr>
+ <tr><td>Jednostronicowa wizytówka</td><td>od 1 500 zł netto</td><td>5–10 dni roboczych</td><td>jedna główna usługa</td></tr>
+ <tr><td>Wizytówka z podstronami</td><td>od 2 500 zł netto</td><td>10–15 dni roboczych</td><td>kilka usług i SEO lokalne</td></tr>
+ </tbody>
+ </table>
  <h3>Kreator stron: kilkadziesiąt złotych miesięcznie</h3>
  <p>
  Wix, WordPress.com i podobne narzędzia pozwalają złożyć stronę samodzielnie z gotowych bloków. Płacisz abonament, a w zamian poświęcasz własny czas na teksty, zdjęcia i ustawienia. To rozsądne wyjście na start, jeśli masz czas i wyczucie. Plusy i minusy opisuję w artykule <a href="/blog-strona-samemu-czy-agencja.html">strona samemu czy przez agencję</a>.
@@ -68,6 +78,13 @@
  <p>
  Do każdego wariantu dolicz domenę i hosting, czyli zwykle kilkaset złotych rocznie. Szerzej o cenach wszystkich rodzajów stron piszę w artykule <a href="/blog-ile-kosztuje-strona-internetowa.html">ile kosztuje strona internetowa</a>, a aktualne pakiety znajdziesz na stronie o <a href="/tworzenie-stron-internetowych.html">tworzeniu stron internetowych</a>.
  </p>
+ <h2>Co wpływa na cenę strony wizytówki</h2>
+ <ul>
+ <li><strong>Liczba podstron:</strong> jedna przewijana strona to mniej pracy niż osobne strony dla oferty, realizacji i kontaktu.</li>
+ <li><strong>Teksty i zdjęcia:</strong> gotowe materiały od Ciebie skracają pracę, ich przygotowanie ją wydłuża.</li>
+ <li><strong>Panel do edycji:</strong> jeśli chcesz sam zmieniać treści, potrzebny jest system taki jak WordPress.</li>
+ <li><strong>Dodatkowe funkcje:</strong> rezerwacje, płatności czy druga wersja językowa to osobne elementy wyceny.</li>
+ </ul>
  <h2>Co powinna zawierać strona wizytówka</h2>
  <p>
  Nawet najprostsza strona musi odpowiedzieć na pytania, które klient zadałby Ci przez telefon. Z mojego doświadczenia te elementy są obowiązkowe:

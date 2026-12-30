@@ -42,7 +42,6 @@ const schema = [
     sameAs: [company.socials.facebook, company.socials.instagram, company.googleReviews],
     priceRange: 'od 1500 PLN',
     address: { '@type': 'PostalAddress', streetAddress: company.street, addressLocality: company.city, postalCode: company.postalCode, addressCountry: 'PL' },
-    aggregateRating: { '@type': 'AggregateRating', ratingValue: '5.0', reviewCount: String(company.reviewCount) },
   },
   {
     '@context': 'https://schema.org',
